@@ -1,6 +1,6 @@
-PWD c:\capstone-latex-main\capstone-latex
+PWD c:\capstone-latex
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\MiKTeX\miktex\data\le\xetex\xelatex.fmt
-INPUT c:\capstone-latex-main\capstone-latex\main.tex
+INPUT c:\capstone-latex\main.tex
 OUTPUT main.log
 INPUT .\research.cls
 INPUT research.cls
