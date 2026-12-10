@@ -34,21 +34,22 @@
 \contentsline {section}{\numberline {3.4}System Design and Plans for the Prototype}{32}{}%
 \contentsline {section}{\numberline {3.5}Perceived Acceptability of the Proposed System }{33}{}%
 \contentsline {section}{\numberline {3.6}Extent of Software Evaluation Testing Result}{34}{}%
-\contentsline {subsection}{\numberline {3.6.1}Functionality Survey Results}{34}{}%
-\contentsline {subsection}{\numberline {3.6.2}User Acceptance Testing Results}{36}{}%
-\contentsline {subsubsection}{System Usefulness}{37}{}%
-\contentsline {subsubsection}{Information Quality}{38}{}%
+\contentsline {subsection}{\numberline {3.6.1}Respondent Profile of Evaluation System}{34}{}%
+\contentsline {subsection}{\numberline {3.6.2}Functionality Survey Results}{35}{}%
+\contentsline {subsection}{\numberline {3.6.3}User Acceptance Testing Results}{37}{}%
+\contentsline {subsubsection}{System Usefulness}{38}{}%
+\contentsline {subsubsection}{Information Quality}{39}{}%
 \contentsline {subsubsection}{Interface Quality}{39}{}%
-\contentsline {subsubsection}{Overall User Acceptance Testing Results}{39}{}%
-\contentsline {chapter}{\numberline {4}Summary of Findings, Conclusions, and Recommendations}{40}{}%
-\contentsline {section}{\numberline {4.1}Summary of Findings}{40}{}%
-\contentsline {section}{\numberline {4.2}Conclusions}{42}{}%
-\contentsline {section}{\numberline {4.3}Recommendations}{42}{}%
-\contentsline {chapter}{References}{44}{}%
-\contentsline {chapter}{Appendices}{50}{}%
-\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{50}{}%
-\contentsline {section}{Appendix B: Letter of Informed Consent}{52}{}%
-\contentsline {section}{Appendix C: Survey Questionnaire}{54}{}%
-\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{59}{}%
-\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{61}{}%
-\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{63}{}%
+\contentsline {subsubsection}{Overall User Acceptance Testing Results}{40}{}%
+\contentsline {chapter}{\numberline {4}Summary of Findings, Conclusions, and Recommendations}{41}{}%
+\contentsline {section}{\numberline {4.1}Summary of Findings}{41}{}%
+\contentsline {section}{\numberline {4.2}Conclusions}{43}{}%
+\contentsline {section}{\numberline {4.3}Recommendations}{43}{}%
+\contentsline {chapter}{References}{45}{}%
+\contentsline {chapter}{Appendices}{51}{}%
+\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{51}{}%
+\contentsline {section}{Appendix B: Letter of Informed Consent}{53}{}%
+\contentsline {section}{Appendix C: Survey Questionnaire}{55}{}%
+\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{60}{}%
+\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{62}{}%
+\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{64}{}%
