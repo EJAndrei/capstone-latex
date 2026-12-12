@@ -91,8 +91,8 @@
       \strng{authornamehash}{16d685b068043a2a86d26eb629ba17a2}
       \strng{authorfullhash}{16d685b068043a2a86d26eb629ba17a2}
       \strng{authorfullhashraw}{16d685b068043a2a86d26eb629ba17a2}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Telehealth Medicine Today}
@@ -118,8 +118,8 @@
       \strng{authornamehash}{acb393d286788e2ce1e3501e88d09983}
       \strng{authorfullhash}{acb393d286788e2ce1e3501e88d09983}
       \strng{authorfullhashraw}{acb393d286788e2ce1e3501e88d09983}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Philippine Journal of Primary Care}
@@ -156,8 +156,8 @@
       \strng{authornamehash}{9a30ae05f90b49b5128d40e61ef7a992}
       \strng{authorfullhash}{9a30ae05f90b49b5128d40e61ef7a992}
       \strng{authorfullhashraw}{9a30ae05f90b49b5128d40e61ef7a992}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Philippine Journal of Health Informatics}
@@ -199,8 +199,8 @@
       \strng{authornamehash}{3e86fd2f53f95b95dda4eabf1bbed474}
       \strng{authorfullhash}{ae3d78d0737986b801c943a773e65ba8}
       \strng{authorfullhashraw}{ae3d78d0737986b801c943a773e65ba8}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Medical Sciences Research Journal}
@@ -227,8 +227,8 @@
       \strng{authornamehash}{4c349949c887d05756e1c79ca64d968b}
       \strng{authorfullhash}{4c349949c887d05756e1c79ca64d968b}
       \strng{authorfullhashraw}{4c349949c887d05756e1c79ca64d968b}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Asian Journal of Health Information Management}
@@ -258,8 +258,8 @@
       \strng{authornamehash}{e12bcc9ee672c1fdc8c57059f8c8d02f}
       \strng{authorfullhash}{e12bcc9ee672c1fdc8c57059f8c8d02f}
       \strng{authorfullhashraw}{e12bcc9ee672c1fdc8c57059f8c8d02f}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Medical Informatics}
@@ -298,8 +298,8 @@
       \strng{authornamehash}{9c75a9e69383906b1d433e2e8d07790e}
       \strng{authorfullhash}{9c75a9e69383906b1d433e2e8d07790e}
       \strng{authorfullhashraw}{9c75a9e69383906b1d433e2e8d07790e}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Telemedicine and Telecare}
@@ -354,8 +354,8 @@
       \strng{authornamehash}{08795ff5b308291a35efd66ff6dd353a}
       \strng{authorfullhash}{9a7ebfbe0b4aa15698161933a9a1273f}
       \strng{authorfullhashraw}{9a7ebfbe0b4aa15698161933a9a1273f}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Rural Health}
@@ -385,8 +385,8 @@
       \strng{authornamehash}{1bb6b57aa1d0b7e61fd9819c9cb53b48}
       \strng{authorfullhash}{1bb6b57aa1d0b7e61fd9819c9cb53b48}
       \strng{authorfullhashraw}{1bb6b57aa1d0b7e61fd9819c9cb53b48}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Rural Health Information Hub Case Study}
@@ -411,8 +411,8 @@
       \strng{authornamehash}{3fd37a7f3a99f95a94a1f3891da6e6e7}
       \strng{authorfullhash}{3fd37a7f3a99f95a94a1f3891da6e6e7}
       \strng{authorfullhashraw}{3fd37a7f3a99f95a94a1f3891da6e6e7}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Cureus}
@@ -467,8 +467,8 @@
       \strng{authornamehash}{4e8715574f2e2cfeb88bc45fd1b99ab0}
       \strng{authorfullhash}{1517b209abce3575d78cbc20d1ad85cb}
       \strng{authorfullhashraw}{1517b209abce3575d78cbc20d1ad85cb}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -500,8 +500,8 @@
       \strng{authornamehash}{95f6bfe8cc99074c53786f356fbb70c8}
       \strng{authorfullhash}{95f6bfe8cc99074c53786f356fbb70c8}
       \strng{authorfullhashraw}{95f6bfe8cc99074c53786f356fbb70c8}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Family Medicine and Community Health}
@@ -655,8 +655,8 @@
       \strng{authornamehash}{c0ad7018dc4890a43c50d9149c912b3e}
       \strng{authorfullhash}{c0ad7018dc4890a43c50d9149c912b3e}
       \strng{authorfullhashraw}{c0ad7018dc4890a43c50d9149c912b3e}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Annals of Emergency Medicine}
@@ -696,8 +696,8 @@
       \strng{authornamehash}{0d45207be3530bd0edbaef0c59bff2e7}
       \strng{authorfullhash}{0d45207be3530bd0edbaef0c59bff2e7}
       \strng{authorfullhashraw}{0d45207be3530bd0edbaef0c59bff2e7}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Primary Care and Community Health}
@@ -731,8 +731,8 @@
       \strng{authornamehash}{0506ed93e589ee166f56a0d1d3200863}
       \strng{authorfullhash}{0506ed93e589ee166f56a0d1d3200863}
       \strng{authorfullhashraw}{0506ed93e589ee166f56a0d1d3200863}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{BMC Health Services Research}
@@ -772,8 +772,8 @@
       \strng{authornamehash}{d145938ba8fcc86b44799ac96c72c8da}
       \strng{authorfullhash}{d145938ba8fcc86b44799ac96c72c8da}
       \strng{authorfullhashraw}{d145938ba8fcc86b44799ac96c72c8da}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Medical Informatics}
@@ -807,8 +807,8 @@
       \strng{authornamehash}{a1783a57b36bbe1da6c8b42d76839230}
       \strng{authorfullhash}{a1783a57b36bbe1da6c8b42d76839230}
       \strng{authorfullhashraw}{a1783a57b36bbe1da6c8b42d76839230}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{BMJ Open}
@@ -838,8 +838,8 @@
       \strng{authornamehash}{fa20af167265953827f699c24b8c8503}
       \strng{authorfullhash}{fa20af167265953827f699c24b8c8503}
       \strng{authorfullhashraw}{fa20af167265953827f699c24b8c8503}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -871,8 +871,8 @@
       \strng{authornamehash}{ee3eec3bb4d655a461d675e3fa6e61ab}
       \strng{authorfullhash}{ee3eec3bb4d655a461d675e3fa6e61ab}
       \strng{authorfullhashraw}{ee3eec3bb4d655a461d675e3fa6e61ab}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{BMC Health Services Research}
@@ -902,8 +902,8 @@
       \strng{authornamehash}{db1e4834e2342115ff1b54a9382e8df5}
       \strng{authorfullhash}{db1e4834e2342115ff1b54a9382e8df5}
       \strng{authorfullhashraw}{db1e4834e2342115ff1b54a9382e8df5}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Philippine Journal of Allied Health Sciences}
@@ -940,8 +940,8 @@
       \strng{authornamehash}{bb3db486d6654285b2ad1364bbca73da}
       \strng{authorfullhash}{bb3db486d6654285b2ad1364bbca73da}
       \strng{authorfullhashraw}{bb3db486d6654285b2ad1364bbca73da}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Philippine Journal of Health Research and Development}
@@ -973,8 +973,8 @@
       \strng{authornamehash}{19b3c3f7c02d9de5845cc5293faa902d}
       \strng{authorfullhash}{19b3c3f7c02d9de5845cc5293faa902d}
       \strng{authorfullhashraw}{19b3c3f7c02d9de5845cc5293faa902d}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Health Affairs Scholar}
@@ -1014,8 +1014,8 @@
       \strng{authornamehash}{0962e5fcad54a039456c077a0fe392a4}
       \strng{authorfullhash}{0962e5fcad54a039456c077a0fe392a4}
       \strng{authorfullhashraw}{0962e5fcad54a039456c077a0fe392a4}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Telemedicine and Telecare}
@@ -1042,8 +1042,8 @@
       \strng{authornamehash}{57f8460080134cede0c7fe2c4e11760e}
       \strng{authorfullhash}{57f8460080134cede0c7fe2c4e11760e}
       \strng{authorfullhashraw}{57f8460080134cede0c7fe2c4e11760e}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Asian Journal of Technology and Innovation}
@@ -1098,8 +1098,8 @@
       \strng{authornamehash}{94137c94642e9e530d549b4a95dfd76f}
       \strng{authorfullhash}{1bb50fe9a5e3251ff0c5f52ab588adb3}
       \strng{authorfullhashraw}{1bb50fe9a5e3251ff0c5f52ab588adb3}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{BMJ Open}
@@ -1154,8 +1154,8 @@
       \strng{authornamehash}{7d437ba3a72078ed946f6d9efed431c2}
       \strng{authorfullhash}{1d2936f2ae64f33fd7bac1a9bc6ac453}
       \strng{authorfullhashraw}{1d2936f2ae64f33fd7bac1a9bc6ac453}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Medical Informatics}
@@ -1186,8 +1186,8 @@
       \strng{authornamehash}{f8d0a40952e00e7013b45d933ed45600}
       \strng{authorfullhash}{f8d0a40952e00e7013b45d933ed45600}
       \strng{authorfullhashraw}{f8d0a40952e00e7013b45d933ed45600}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Frontiers in Digital Health}
@@ -1226,8 +1226,8 @@
       \strng{authornamehash}{9381b8f6e8f2ff63828c171e900e331b}
       \strng{authorfullhash}{9381b8f6e8f2ff63828c171e900e331b}
       \strng{authorfullhashraw}{9381b8f6e8f2ff63828c171e900e331b}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Healthcare}
@@ -1267,8 +1267,8 @@
       \strng{authornamehash}{a7861666ccdf82682fd12aa17ec0c7ed}
       \strng{authorfullhash}{a7861666ccdf82682fd12aa17ec0c7ed}
       \strng{authorfullhashraw}{a7861666ccdf82682fd12aa17ec0c7ed}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Health Science Reports}
@@ -1313,8 +1313,8 @@
       \strng{authornamehash}{f989041ceb89c00c30637c33d269c94e}
       \strng{authorfullhash}{2698849d5b30d9b4c6c991785e6f663d}
       \strng{authorfullhashraw}{2698849d5b30d9b4c6c991785e6f663d}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Decision Support Systems}
@@ -1358,8 +1358,8 @@
       \strng{authornamehash}{47ac8068c1f333a6b1f0da104e6688a0}
       \strng{authorfullhash}{ae29d2593a180576791d9996aaf3cb74}
       \strng{authorfullhashraw}{ae29d2593a180576791d9996aaf3cb74}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Health Policy}
@@ -1413,8 +1413,8 @@
       \strng{authornamehash}{feacc095d084ff25e349e0b1800debb4}
       \strng{authorfullhash}{f9f20c3803bc0e54a9e11d2016e6ff53}
       \strng{authorfullhashraw}{f9f20c3803bc0e54a9e11d2016e6ff53}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Practice-based population health: Information technology to support transformation to proactive primary care}
@@ -1447,8 +1447,8 @@
       \strng{authornamehash}{dd9cc8c9723b56cb2de5c4d57ad25129}
       \strng{authorfullhash}{dd9cc8c9723b56cb2de5c4d57ad25129}
       \strng{authorfullhashraw}{dd9cc8c9723b56cb2de5c4d57ad25129}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Acta Medica Philippina}
@@ -1485,8 +1485,8 @@
       \strng{authornamehash}{ceeccb5190081d084fb24e72718baf34}
       \strng{authorfullhash}{ceeccb5190081d084fb24e72718baf34}
       \strng{authorfullhashraw}{ceeccb5190081d084fb24e72718baf34}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Health Information Science and Systems}
@@ -1518,8 +1518,8 @@
       \strng{authornamehash}{c1952a8e86c71a1a9c0daf0a7ff229e4}
       \strng{authorfullhash}{c1952a8e86c71a1a9c0daf0a7ff229e4}
       \strng{authorfullhashraw}{c1952a8e86c71a1a9c0daf0a7ff229e4}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{DIGITAL HEALTH}
@@ -1558,8 +1558,8 @@
       \strng{authornamehash}{f6449de3a2945866194f2147ed98bbee}
       \strng{authorfullhash}{f6449de3a2945866194f2147ed98bbee}
       \strng{authorfullhashraw}{f6449de3a2945866194f2147ed98bbee}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Health Planning and Management}
@@ -1594,8 +1594,8 @@
       \strng{authornamehash}{656c0dd4d62319ae56e9909377d62008}
       \strng{authorfullhash}{656c0dd4d62319ae56e9909377d62008}
       \strng{authorfullhashraw}{656c0dd4d62319ae56e9909377d62008}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Health Information Management Journal}
@@ -1650,8 +1650,8 @@
       \strng{authornamehash}{ce04e6cab64a772dae63cccadf8f460c}
       \strng{authorfullhash}{5454573fdc688197faa688c920bc5167}
       \strng{authorfullhashraw}{5454573fdc688197faa688c920bc5167}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{JAMA Internal Medicine}
@@ -1701,8 +1701,8 @@
       \strng{authornamehash}{a6d91c4b19ef84589045abd442c9ae02}
       \strng{authorfullhash}{f6e8c8db46a2404719696d0b9bdfd487}
       \strng{authorfullhashraw}{f6e8c8db46a2404719696d0b9bdfd487}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal for Quality in Health Care}
@@ -1732,8 +1732,8 @@
       \strng{authornamehash}{8c79c1c5357897123a315b7a8f90b33e}
       \strng{authorfullhash}{8c79c1c5357897123a315b7a8f90b33e}
       \strng{authorfullhashraw}{8c79c1c5357897123a315b7a8f90b33e}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Philippine Journal of Public Health}
@@ -1762,8 +1762,8 @@
       \strng{authornamehash}{547f177703876e4be009fa691c2ea45b}
       \strng{authorfullhash}{547f177703876e4be009fa691c2ea45b}
       \strng{authorfullhashraw}{547f177703876e4be009fa691c2ea45b}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{JMIR Mental Health}
@@ -1808,8 +1808,8 @@
       \strng{authornamehash}{85e65b110de95435531bf5e09ae62a2e}
       \strng{authorfullhash}{3bf2b418fbbbed272c7e2d2b35f85d90}
       \strng{authorfullhashraw}{3bf2b418fbbbed272c7e2d2b35f85d90}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -1850,8 +1850,8 @@
       \strng{authornamehash}{8ea2e102d05115bdf949864a073e2aec}
       \strng{authorfullhash}{3dcba4b9f1252e814fd39947ccf2da2b}
       \strng{authorfullhashraw}{3dcba4b9f1252e814fd39947ccf2da2b}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{PLOS Global Public Health}
@@ -1880,8 +1880,8 @@
       \strng{authornamehash}{3b242b66dfe956017e7e4b5d73d0c164}
       \strng{authorfullhash}{3b242b66dfe956017e7e4b5d73d0c164}
       \strng{authorfullhashraw}{3b242b66dfe956017e7e4b5d73d0c164}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.cdc.gov/rural-health/php/about/index.html}}
@@ -1919,8 +1919,8 @@
       \strng{authornamehash}{6835bb21a4825e3520a8dc70703fef24}
       \strng{authorfullhash}{953a5701ce830d586b42a4f16cbe72b6}
       \strng{authorfullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{JMIR Formative Research}
@@ -1977,8 +1977,8 @@
       \strng{authorfullhash}{6bd1584a16c802aeb61708fd932073b0}
       \strng{authorfullhashraw}{6bd1584a16c802aeb61708fd932073b0}
       \field{extraname}{1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Technology in Society}
@@ -2017,8 +2017,8 @@
       \strng{authornamehash}{4f11a49e941af6a62543a8f5f3bf39f2}
       \strng{authorfullhash}{4f11a49e941af6a62543a8f5f3bf39f2}
       \strng{authorfullhashraw}{4f11a49e941af6a62543a8f5f3bf39f2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Gerontology and Geriatric Medicine}
@@ -2048,8 +2048,8 @@
       \strng{authornamehash}{c98d4404789d18d0aad0f5443d2696b6}
       \strng{authorfullhash}{c98d4404789d18d0aad0f5443d2696b6}
       \strng{authorfullhashraw}{c98d4404789d18d0aad0f5443d2696b6}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -2093,8 +2093,8 @@
       \strng{authornamehash}{0b26886cabde4f6202af5174b37a09ec}
       \strng{authorfullhash}{351ae157ea0a91979a50c6d707ea0d83}
       \strng{authorfullhashraw}{351ae157ea0a91979a50c6d707ea0d83}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://pmc.ncbi.nlm.nih.gov/articles/PMC11923472/}}
@@ -2116,8 +2116,8 @@
       \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
       \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
       \strng{authorfullhashraw}{7058e4bd76f877c52b621c942b30613c}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.iso.org/standard/77520.html}}
@@ -2138,8 +2138,8 @@
       \strng{authornamehash}{2e41db1ea6786c1f22c87f3e4df4e13e}
       \strng{authorfullhash}{2e41db1ea6786c1f22c87f3e4df4e13e}
       \strng{authorfullhashraw}{2e41db1ea6786c1f22c87f3e4df4e13e}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://s-pro.io/blog/telemedicine-system-components-architecture}}
@@ -2163,8 +2163,8 @@
       \strng{authorfullhash}{ffb9f0fdf450734bbcc4dbaf307be52f}
       \strng{authorfullhashraw}{ffb9f0fdf450734bbcc4dbaf307be52f}
       \field{extraname}{1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Human-Computer Interaction}
@@ -2195,8 +2195,8 @@
       \strng{authorfullhash}{ffb9f0fdf450734bbcc4dbaf307be52f}
       \strng{authorfullhashraw}{ffb9f0fdf450734bbcc4dbaf307be52f}
       \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{International Journal of Human-Computer Interaction}
@@ -2237,8 +2237,8 @@
       \strng{authornamehash}{84ea59a40928d7cd0aff15ab456685d4}
       \strng{authorfullhash}{84ea59a40928d7cd0aff15ab456685d4}
       \strng{authorfullhashraw}{84ea59a40928d7cd0aff15ab456685d4}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{edition}{2nd}
@@ -2269,8 +2269,8 @@
       \strng{authornamehash}{2b347b447a484a0ec7d6382a2e1dcd18}
       \strng{authorfullhash}{2b347b447a484a0ec7d6382a2e1dcd18}
       \strng{authorfullhashraw}{2b347b447a484a0ec7d6382a2e1dcd18}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Implementation Science Communications}
@@ -2298,8 +2298,8 @@
       \strng{authornamehash}{478cafcf1011161d7201d7eeef5e6740}
       \strng{authorfullhash}{478cafcf1011161d7201d7eeef5e6740}
       \strng{authorfullhashraw}{478cafcf1011161d7201d7eeef5e6740}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://rdc5.gov.ph/bicol-regional-development-plan-rdp-2023-2028/}}
@@ -2333,8 +2333,8 @@
       \strng{authornamehash}{3134118b0bcfc97169884df84b6cd7a0}
       \strng{authorfullhash}{3134118b0bcfc97169884df84b6cd7a0}
       \strng{authorfullhashraw}{3134118b0bcfc97169884df84b6cd7a0}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -2367,8 +2367,8 @@
       \strng{authornamehash}{b74268599f0d1a7b2ac012dcf3cf06cb}
       \strng{authorfullhash}{b74268599f0d1a7b2ac012dcf3cf06cb}
       \strng{authorfullhashraw}{b74268599f0d1a7b2ac012dcf3cf06cb}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{AIDS and Behavior}
