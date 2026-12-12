@@ -40,10 +40,11 @@
 \usepackage[
     backend=biber,
     style=numeric,
-    sorting=none
+    sorting=none,
+    sortcites=true
 ]{biblatex}
-
 \addbibresource{references.bib}
+\renewcommand*{\multicitedelim}{\bibclosebracket\allowbreak\bibopenbracket}
 
 % Title Page Command
 \newcommand{\researchtitlepage}{%
