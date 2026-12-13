@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  13 DEC 2026 14:02
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  13 DEC 2026 15:11
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -581,28 +581,48 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-)
-\@quotelevel=\count442
-\@quotereset=\count443
+) (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.sty
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+ (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-xetex.sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+\l__fontspec_script_int=\count442
+\l__fontspec_language_int=\count443
+\l__fontspec_strnum_int=\count444
+\l__fontspec_tmp_int=\count445
+\l__fontspec_tmpa_int=\count446
+\l__fontspec_tmpb_int=\count447
+\l__fontspec_tmpc_int=\count448
+\l__fontspec_em_int=\count449
+\l__fontspec_emdef_int=\count450
+\l__fontspec_strong_int=\count451
+\l__fontspec_strongdef_int=\count452
+\l__fontspec_tmpa_dim=\dimen261
+\l__fontspec_tmpb_dim=\dimen262
+\l__fontspec_tmpc_dim=\dimen263
+ (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+) (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.cfg)))
+\@quotelevel=\count453
+\@quotereset=\count454
  (main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -652,14 +672,71 @@ Package biblatex Info: Automatic encoding selection.
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
  (main.bbl)
-Package biblatex Info: Reference section=0 on input line 36.
-Package biblatex Info: Reference segment=0 on input line 36.
+Package biblatex Info: Reference section=0 on input line 37.
+Package biblatex Info: Reference segment=0 on input line 37.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 37.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 37.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 37.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 37.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 37.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 37.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 37.
+LaTeX Font Info:    Redeclaring math accent \check on input line 37.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 37.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 37.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 37.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 37.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 37.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 37.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 37.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 37.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 37.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 37.
  [1
 
 ]
-Overfull \hbox (2.60799pt too wide) in paragraph at lines 81--85
+Overfull \hbox (2.60799pt too wide) in paragraph at lines 82--86
 [][]  
  []
 
@@ -669,7 +746,7 @@ Overfull \hbox (2.60799pt too wide) in paragraph at lines 81--85
 ] [3] [4
 
 ]
-Overfull \hbox (10.03276pt too wide) in paragraph at lines 130--131
+Overfull \hbox (10.03276pt too wide) in paragraph at lines 131--132
 \TU/lmr/bx/n/12 DREI J. VILLAMER \TU/lmr/m/n/12 entitled \TU/lmr/bx/n/12 “E-HEALTH FOR ALL: A USER-CENTERED
  []
 
@@ -680,7 +757,7 @@ Overfull \hbox (10.03276pt too wide) in paragraph at lines 130--131
 ] [5
 
 ] (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd) (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 227--227
+Underfull \hbox (badness 10000) in paragraph at lines 228--228
 []|\TU/lmr/bx/n/10.95 Host/Accrediting
  []
 
@@ -711,12 +788,12 @@ Chapter 1.
 
 
 ]
-Overfull \hbox (4.85901pt too wide) in paragraph at lines 278--279
+Overfull \hbox (4.85901pt too wide) in paragraph at lines 279--280
 []\TU/lmr/m/n/12 Research shows that telemedicine consultations promote better clinical decision-
  []
 
 [2]
-Overfull \hbox (3.18388pt too wide) in paragraph at lines 293--294
+Overfull \hbox (3.18388pt too wide) in paragraph at lines 294--295
 []\TU/lmr/m/n/12 In the Philippines, EMR adoption shows both progress and challenges. COVID-
  []
 
@@ -729,7 +806,7 @@ File: ConceptualParadigm1.jpg Graphic file (type bmp)
  [7] [8] [9] [10] [11]
 Chapter 2.
 
-Overfull \hbox (6.37766pt too wide) in paragraph at lines 455--456
+Overfull \hbox (6.37766pt too wide) in paragraph at lines 456--457
 \TU/lmr/m/n/12 current healthcare practices, identify operational challenges, and develop a telemedicine
  []
 
@@ -737,12 +814,12 @@ Overfull \hbox (6.37766pt too wide) in paragraph at lines 455--456
 
 
 ]
-Overfull \hbox (11.99634pt too wide) in paragraph at lines 477--481
+Overfull \hbox (11.99634pt too wide) in paragraph at lines 478--482
 []\TU/lmr/bx/n/12 Preparation Phase. \TU/lmr/m/n/12 The researchers secured formal permissions from barangay
  []
 
 [13] [14] [15]
-Overfull \hbox (37.7771pt too wide) in paragraph at lines 658--669
+Overfull \hbox (37.7771pt too wide) in paragraph at lines 659--670
  [][] 
  []
 
@@ -769,12 +846,12 @@ File: E-Health_for_All_System_design_Architecture.jpg Graphic file (type bmp)
  [24] [25] [26]
 Chapter 3.
 
-Overfull \hbox (7.86009pt too wide) in paragraph at lines 905--961
+Overfull \hbox (7.86009pt too wide) in paragraph at lines 906--962
  [][] 
  []
 
 
-Overfull \hbox (7.23773pt too wide) in paragraph at lines 900--961
+Overfull \hbox (7.23773pt too wide) in paragraph at lines 901--962
 []\TU/lmr/m/n/12 These demographics align with the Task–Technology Fit (TTF) theory’s premise
  []
 
@@ -782,7 +859,7 @@ Overfull \hbox (7.23773pt too wide) in paragraph at lines 900--961
 
 
 ] [28]
-Overfull \hbox (11.89296pt too wide) in paragraph at lines 966--966
+Overfull \hbox (11.89296pt too wide) in paragraph at lines 967--967
 |[]\TU/lmr/bx/n/17.28 Current Practices of Rural Healthcare Providers| 
  []
 
@@ -792,7 +869,7 @@ Chapter 4.
 
 
 ] [42] [43] [44]
-Overfull \hbox (8.9393pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (8.9393pt too wide) in paragraph at lines 1486--1486
 []\TU/lmr/m/n/12 R. S. Domingo, A. B. Santos, and L. M. Reyes. “Offline capabilities in telemedicine
  []
 
@@ -800,32 +877,32 @@ Overfull \hbox (8.9393pt too wide) in paragraph at lines 1485--1485
 
 
 ] [46]
-Overfull \hbox (2.12354pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (2.12354pt too wide) in paragraph at lines 1486--1486
 []\TU/lmr/m/n/12 J. Adler-Milstein and E. Pfeifer. “Pre-pandemic assessment: A decade of progress
  []
 
 [47]
-Overfull \hbox (3.02066pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (3.02066pt too wide) in paragraph at lines 1486--1486
 \TU/lmr/m/it/12 HEALTH \TU/lmr/m/n/12 10 (2024), p. 20552076231224605. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
 [48]
-Overfull \hbox (3.63152pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (3.63152pt too wide) in paragraph at lines 1486--1486
 [][][][][] [] [] [] [] [][] [][][] [] [][] [] [][][][] [] [][][][][][][][][][][][] [][] [][][][][][] [][] [][][][][][][][][][] [][] [][][][][][][][][][][][]$\TU/lmr/m/n/12 .
  []
 
 
-Overfull \hbox (1.92067pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (1.92067pt too wide) in paragraph at lines 1486--1486
 \TU/lmr/m/it/12 Computer Interaction \TU/lmr/m/n/12 7.1 (1995), pp. 57–78. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
 
-Overfull \hbox (2.85284pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (2.85284pt too wide) in paragraph at lines 1486--1486
 \TU/lmr/m/n/12 MAiBest project”. In: \TU/lmr/m/it/12 Implementation Science Communications \TU/lmr/m/n/12 5.1 (2024), p. 74.
  []
 
 
-Overfull \hbox (1.95953pt too wide) in paragraph at lines 1485--1485
+Overfull \hbox (1.95953pt too wide) in paragraph at lines 1486--1486
 \TU/lmr/m/it/12 gional Development Plan 2023–2028\TU/lmr/m/n/12 . $[][][][][] [] [] [] [][][][] [] [][][] [] [][] [] [][][][][] [][] [][][][][][][][] [][]
  []
 
@@ -844,25 +921,24 @@ Overfull \hbox (1.95953pt too wide) in paragraph at lines 1485--1485
 \cvphotogap=\skip158
 \cvdatewidth=\skip159
 \cvdatewidthshort=\skip160
-LaTeX Font Info:    Trying to load font information for TU+ptm on input line 1596.
-LaTeX Font Info:    No file TUptm.fd. on input line 1596.
+File: Nica Pic.jpeg Graphic file (type bmp)
+<Nica Pic.jpeg>
+
+Underfull \hbox (badness 10000) in paragraph at lines 1621--1622
+[]\TU/lmr/m/n/12 Dedicated and
+ []
 
 
-LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
-(Font)              using `TU/lmr/m/n' instead on input line 1596.
+Underfull \hbox (badness 10000) in paragraph at lines 1623--1624
+[]\TU/lmr/m/n/12 Collaboration and
+ []
 
-
-LaTeX Font Warning: Font shape `TU/ptm/b/n' undefined
-(Font)              using `TU/ptm/m/n' instead on input line 1598.
-
-File: EJ Pic.jpeg Graphic file (type bmp)
-<EJ Pic.jpeg>
 [51
 
 
 ]
-File: Karla Pic.jpeg Graphic file (type bmp)
-<Karla Pic.jpeg>
+File: EJ Pic.jpeg Graphic file (type bmp)
+<EJ Pic.jpeg>
  [52
 
 ]
@@ -871,27 +947,17 @@ File: Ian Pic.jpeg Graphic file (type bmp)
  [53
 
 ]
-Overfull \hbox (66.54597pt too wide) in paragraph at lines 1750--1750
-[][] 
+Underfull \hbox (badness 10000) in paragraph at lines 1759--1759
+[]\TU/lmr/bx/n/20 KRISTINE CARLA I.
  []
 
-File: Nica Pic.jpeg Graphic file (type bmp)
-<Nica Pic.jpeg>
-
-Underfull \hbox (badness 10000) in paragraph at lines 1772--1773
-[]\TU/ptm/b/n/12 Dedicated and
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 1774--1775
-[]\TU/ptm/b/n/12 Collaboration and
- []
-
+File: Karla Pic.jpeg Graphic file (type bmp)
+<Karla Pic.jpeg>
 [54
 
 ]
-\c@appxgroup=\count444
-\c@appxitem=\count445
+\c@appxgroup=\count455
+\c@appxitem=\count456
 File: 1.jpg Graphic file (type bmp)
 <1.jpg>
 File: 2.jpg Graphic file (type bmp)
@@ -938,21 +1004,17 @@ File: System Usefulness2.png Graphic file (type bmp)
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
-
-
-LaTeX Font Warning: Some font shapes were not available, defaults substituted.
-
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 15366 strings out of 402807
- 281301 string characters out of 5443272
- 1144301 words of memory out of 5000000
- 44070 multiletter control sequences out of 15000+600000
- 635765 words of font info for 91 fonts, out of 8000000 for 9000
+ 17688 strings out of 402807
+ 365739 string characters out of 5443272
+ 1266139 words of memory out of 5000000
+ 46376 multiletter control sequences out of 15000+600000
+ 635789 words of font info for 94 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  75i,12n,80p,1199b,4936s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (81 pages, 1257644 bytes).
+Output written on main.xdv (81 pages, 1258180 bytes).

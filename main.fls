@@ -138,6 +138,15 @@ INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\graphics-c
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\graphics\mathcolor.ltx
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\graphics\mathcolor.ltx
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec.sty
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec.sty
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec-xetex.sty
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec-xetex.sty
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\base\fontenc.sty
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\base\fontenc.sty
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec.cfg
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec.cfg
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\fontspec\fontspec.cfg
 INPUT .\main.aux
 INPUT .\main.aux
 INPUT main.aux
@@ -152,9 +161,6 @@ INPUT .\main.bbl
 INPUT .\main.bbl
 INPUT main.bbl
 OUTPUT main.xdv
-INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr10.tfm
-INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr8.tfm
-INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr6.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi8.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi6.tfm
@@ -176,15 +182,18 @@ INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex\latex\amsfonts\u
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr10.tfm
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr8.tfm
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr6.tfm
 INPUT .\main.toc
 INPUT .\main.toc
 INPUT main.toc
-INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr12.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmmi12.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmsy10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmex10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\cm\cmr12.tfm
 OUTPUT main.toc
 INPUT .\main.lof
 INPUT .\main.lof
@@ -221,14 +230,14 @@ INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\ams
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
 INPUT C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm5.tfm
-INPUT .\EJ Pic.jpeg
-INPUT .\EJ Pic.jpeg
-INPUT .\Karla Pic.jpeg
-INPUT .\Karla Pic.jpeg
-INPUT .\Ian Pic.jpeg
-INPUT .\Ian Pic.jpeg
 INPUT .\Nica Pic.jpeg
 INPUT .\Nica Pic.jpeg
+INPUT .\EJ Pic.jpeg
+INPUT .\EJ Pic.jpeg
+INPUT .\Ian Pic.jpeg
+INPUT .\Ian Pic.jpeg
+INPUT .\Karla Pic.jpeg
+INPUT .\Karla Pic.jpeg
 INPUT .\1.jpg
 INPUT .\1.jpg
 INPUT .\2.jpg

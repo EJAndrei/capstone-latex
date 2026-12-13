@@ -23,6 +23,7 @@
 \usepackage{indentfirst}
 \usepackage{tabularx}
 \usepackage{xcolor}
+\usepackage{fontspec}
 
 \usepackage{etoolbox}
 \makeatletter
@@ -1494,7 +1495,7 @@ Based on the findings and conclusions of the study, the following recommendation
 %==========================================================
 % SETTINGS (edit these)
 %==========================================================
-\newcommand{\cvfamily}{\fontfamily{ptm}\selectfont}   % Times New Roman look
+\newcommand{\cvfamily}{\normalfont}
 
 \newcommand{\cvfs}{12}        % body text size (pt)
 \newcommand{\cvnamefs}{20}    % name size (pt)
@@ -1582,11 +1583,11 @@ Based on the findings and conclusions of the study, the following recommendation
   \noindent%
   \begin{minipage}[c]{\dimexpr\textwidth-\cvphotosize-\cvphotogap\relax}
     {\fontsize{\cvnamefs}{\cvnamels}\selectfont\bfseries\color{cvnavy} #2}\par\vspace{\cvnamegap}
-    \begin{tabular}{@{}l@{\hspace{8pt}}l@{}}
+      \begin{tabularx}{\linewidth}{@{}l@{\hspace{8pt}}X@{}}
       Phone:   & #3 \\[\cvcontactgap]
       Email:   & #4 \\[\cvcontactgap]
       Address: & #5
-    \end{tabular}
+        \end{tabularx}
   \end{minipage}%
   \hfill
   \begin{minipage}[c]{\cvphotosize}\cvphoto{#1}\end{minipage}\par
@@ -1595,7 +1596,55 @@ Based on the findings and conclusions of the study, the following recommendation
 
 \begin{cvpage}
 
-\cvheader{EJ Pic.jpeg}{EJ ANDREI J. VILLAMER}{09XX XXX XXXX}{your.email@gmail.com}{Your Address, Naga City}
+\cvheader{Nica Pic.jpeg}{DOMINICA SL. NARVATO}{09386490799}{dnarvato@gbox.ncf.edu.ph}{182 San Antonio St. Zone 4, Cagbunga, Gainza, Camarines Sur}
+
+\cvsect{Education}
+\cventry{Bachelor of Science in Information Systems}{2021 -- Present}
+\cvline{Naga College Foundation, Inc.}
+\cvline{Consistent Dean's Lister}
+
+\cvsect{Skills}
+\noindent
+\begin{minipage}[t]{\cvskillleft\textwidth}
+  {\bfseries Technical Skills}
+  \begin{cvitems}
+    \item Mobile/Web Application Development
+    \item Business Process Management Tools
+    \item System Analysis and Design
+    \item Software Proficiency (Microsoft Office Suite, Google Workspace)
+  \end{cvitems}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\cvskillright\textwidth}
+  {\bfseries Soft Skills}
+  \begin{cvitems}
+    \item Dedicated and Strong Work Ethic
+    \item Leadership and Initiative
+    \item Collaboration and Adaptability
+    \item Problem-Solving
+  \end{cvitems}
+\end{minipage}
+
+\cvsect{Projects}
+\cventrylong{E-Health for All: A User-Centered Telemedicine System}{2026}
+\cvline{\textbf{Role:} Team Leader, Data Analyst, Documentation}
+\begin{cvitems}
+  \item Led a team in developing a telemedicine system for Barangay Panicuason Rural Health Unit, with a mobile app for residents and a web interface for health workers. It features online booking with doctor-set availability, video consultation with in-call chat, e-prescription, offline synchronization, and role-based access.
+  \item Analyzed survey and functionality testing data to identify system improvements, prepared the research documentation, and verified the accuracy of system data.
+\end{cvitems}
+
+\cvsect{Certifications}
+\cvcert{Test on Practical Competency in IT (TOPCIT) Level 2}{IITP}{December, 2025}
+\cvgap
+\cvcert{Community Involvement in Research Training}{CCTS}{May, 2026}
+
+\end{cvpage}
+
+\clearpage
+
+\begin{cvpage}
+
+\cvheader{EJ Pic.jpeg}{EJ ANDREI J. VILLAMER}{09948894285}{ejandreivillamer250@gmail.com}{ Lourdes Village Zone 5, San Jose, Pili Camarines Sur}
 
 \cvsect{Education}
 \cventry{Bachelor of Science in Information Systems}{2023 -- Present}
@@ -1659,47 +1708,6 @@ Based on the findings and conclusions of the study, the following recommendation
 
 \begin{cvpage}
 
-\cvheader{Karla Pic.jpeg}{KRISTINE CARLA I. PARAISO}{0991 9357 418}{carlaparaiso771@gmail.com}{Zone 1, Camaligan, Camarines Sur}
-
-\cvsect{Education}
-\cventry{Bachelor of Science in Information Systems}{2026 -- Present}
-\cvline{Naga College Foundation, Inc.}
-
-\cvsect{Skills}
-\noindent
-\begin{minipage}[t]{\cvskillleft\textwidth}
-  {\bfseries Technical Skills}
-  \begin{cvitems}
-    \item Risk Management
-    \item System \& Network Administration
-    \item Database Management (MySQL)
-  \end{cvitems}
-\end{minipage}%
-\hfill
-\begin{minipage}[t]{\cvskillright\textwidth}
-  {\bfseries Soft Skills}
-  \begin{cvitems}
-    \item Communication
-    \item Collaboration
-    \item Critical-thinking
-    \item Time Management
-  \end{cvitems}
-\end{minipage}
-
-\cvsect{Project}
-\cventrylong{E-Health For All: A User-Centered Telemedicine System}{2026}
-\cvline{\textbf{Role:} Researcher}
-\begin{cvitems}
-  \item Provides assistance in gathering research data and conducting survey for overall systems satisfaction   % <-- not in the file you sent, fill in
-  
-\end{cvitems}
-
-\end{cvpage}
-
-\clearpage
-
-\begin{cvpage}
-
 \cvheader{Ian Pic.jpeg}{IAN V. BRUZO}{09275107516}{iabruzo@gbox.ncf.edu.ph}{Goa, Camarines sur}
 
 \cvsect{Education}
@@ -1745,51 +1753,46 @@ Based on the findings and conclusions of the study, the following recommendation
 
 \end{cvpage}
 \clearpage
+
 \begin{cvpage}
 
-\cvheader{Nica Pic.jpeg}{DOMINICA SL. NARVATO}{09386490799}{dnarvato@gbox.ncf.edu.ph}{182 San Antonio St. Zone 4, Cagbunga, Gainza, Camarines Sur}
+\cvheader{Karla Pic.jpeg}{KRISTINE CARLA I. PARAISO}{0991 9357 418}{carlaparaiso771@gmail.com}{Zone 1, Camaligan, Camarines Sur}
 
 \cvsect{Education}
-\cventry{Bachelor of Science in Information Systems}{2021 -- Present}
+\cventry{Bachelor of Science in Information Systems}{2026 -- Present}
 \cvline{Naga College Foundation, Inc.}
-\cvline{Consistent Dean's Lister}
 
 \cvsect{Skills}
 \noindent
 \begin{minipage}[t]{\cvskillleft\textwidth}
   {\bfseries Technical Skills}
   \begin{cvitems}
-    \item Mobile/Web Application Development
-    \item Business Process Management Tools
-    \item System Analysis and Design
-    \item Software Proficiency (Microsoft Office Suite, Google Workspace)
+    \item Risk Management
+    \item System \& Network Administration
+    \item Database Management (MySQL)
   \end{cvitems}
 \end{minipage}%
 \hfill
 \begin{minipage}[t]{\cvskillright\textwidth}
   {\bfseries Soft Skills}
   \begin{cvitems}
-    \item Dedicated and Strong Work Ethic
-    \item Leadership and Initiative
-    \item Collaboration and Adaptability
-    \item Problem-Solving
+    \item Communication
+    \item Collaboration
+    \item Critical-thinking
+    \item Time Management
   \end{cvitems}
 \end{minipage}
 
-\cvsect{Projects}
-\cventrylong{E-Health for All: A User-Centered Telemedicine System}{2026}
-\cvline{\textbf{Role:} Team Leader, Data Analyst, Documentation}
+\cvsect{Project}
+\cventrylong{E-Health For All: A User-Centered Telemedicine System}{2026}
+\cvline{\textbf{Role:} Researcher}
 \begin{cvitems}
-  \item Led a team in developing a telemedicine system for Barangay Panicuason Rural Health Unit, with a mobile app for residents and a web interface for health workers. It features online booking with doctor-set availability, video consultation with in-call chat, e-prescription, offline synchronization, and role-based access.
-  \item Analyzed survey and functionality testing data to identify system improvements, prepared the research documentation, and verified the accuracy of system data.
+  \item Provides assistance in gathering research data and conducting survey for overall systems satisfaction   % <-- not in the file you sent, fill in
+  
 \end{cvitems}
 
-\cvsect{Certifications}
-\cvcert{Test on Practical Competency in IT (TOPCIT) Level 2}{IITP}{December, 2025}
-\cvgap
-\cvcert{Community Involvement in Research Training}{CCTS}{May, 2026}
-
 \end{cvpage}
+
 
 \clearpage
 
