@@ -174,6 +174,8 @@
 
 \clearpage
 
+\pagenumbering{roman}
+\setcounter{page}{5}
 % ---------- Acknowledgement ----------
 \begin{center}
   \textbf{ACKNOWLEDGEMENT}
@@ -203,9 +205,36 @@
 \end{flushright}
 
 \clearpage
+% ---------- Abstract ----------
+\begin{center}
+  \textbf{ABSTRACT}
+\end{center}
+\vspace{0.1in}
 
-\pagenumbering{roman}    % switch to i, ii, iii...
-\setcounter{page}{6}     % start at v
+{\small
+\setlength{\parindent}{0.5in}
+\renewcommand{\arraystretch}{1.3}
+\noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}p{1.75in}>{\raggedright\arraybackslash}X@{}}
+Title:                     & \textbf{E-Health for All: A User-Centered Telemedicine System} \\
+Researcher:                & Ian V. Bruzo, Dominnica SL. Narvato, Kristine Carla I. Paraiso, and EJ Andrei J. Villamer \\
+Type of Document:          & Unpublished Undergraduate Capstone Project (2027) \\
+Host/Accrediting School:   & Naga College Foundation, Inc. \\
+City:                      & Naga City \\
+Region:                    & Region V \\
+Year of Completion:        & 2027 \\
+Adviser:                   & Fritzgerald Enric T. Imperial, MIT \\
+Keywords:                  & Telemedicine, E-Health, Rural Healthcare, Patient Records Management, Appointment Scheduling, PSSUQ \\
+\end{tabularx}
+
+\vspace{0.15in}
+
+Limited access to healthcare in rural Philippine communities is worsened by manual handling of patient records, doctor schedules, and appointments. This study developed E-Health for All, a user-centered telemedicine system for the Barangay Panicuason Rural Health Unit in Naga City, using a developmental-descriptive design. A needs assessment survey involved 93 respondents (13 health facility personnel and 80 residents). The system was built with Dart, Flutter, and Supabase, with a mobile app for residents and a web interface for health workers. It was evaluated by 40 testers (8 health facility personnel and 32 residents) through functionality testing and user acceptance testing using the Post-Study System Usability Questionnaire (PSSUQ). Data were analyzed using frequency, percentage, and weighted mean.
+
+Records management was practiced Often (WM = 3.43), while scheduling (WM = 3.22) and appointments (WM = 3.13) were practiced only Sometimes. Appointment challenges were the most severe (WM = 3.58, Often), led by the lack of an organized tracking system and double-bookings. Respondents rated all five proposed features Very Important (WM = 4.67). The system's overall functionality rating was Agree (WM = 3.63), with Reliability and Offline Capability rated lowest (WM = 3.18). The PSSUQ mean was 2.80 (Somewhat Agree), close to the norm of 2.82. E-Health for All is a feasible solution to the Rural Health Unit's records, scheduling, and appointment problems, but slot blocking, error-free operation, offline synchronization, error messages, and screen layout need improvement before full deployment.
+}
+
+
+\clearpage
 
 
 \tableofcontents
@@ -1455,6 +1484,312 @@ Based on the findings and conclusions of the study, the following recommendation
 \nocite{*}
 \printbibliography[heading=bibintoc,title={References}]
 
+
+\clearpage
+
+% ---------- Curriculum Vitae ----------
+\chapter*{Curriculum Vitae}
+\addcontentsline{toc}{chapter}{Curriculum Vitae}
+
+%==========================================================
+% SETTINGS (edit these)
+%==========================================================
+\newcommand{\cvfamily}{\fontfamily{ptm}\selectfont}   % Times New Roman look
+
+\newcommand{\cvfs}{12}        % body text size (pt)
+\newcommand{\cvnamefs}{20}    % name size (pt)
+\newcommand{\cvsectfs}{12}    % section title size (pt)
+
+\newlength{\cvphotosize}      % photo width and height
+\setlength{\cvphotosize}{1.5in}
+
+%==========================================================
+% STYLES (no need to edit below this line)
+%==========================================================
+\definecolor{cvnavy}{RGB}{11,61,122}
+
+% line spacing = font size + 2 pt (change the 2 to loosen or tighten)
+\newcommand{\cvls}{\the\numexpr\cvfs+2\relax}
+\newcommand{\cvnamels}{\the\numexpr\cvnamefs+2\relax}
+\newcommand{\cvsectls}{\the\numexpr\cvsectfs+2\relax}
+
+% spacing
+\newlength{\cvsectabove}  \setlength{\cvsectabove}{14pt}
+\newlength{\cvruleoffset} \setlength{\cvruleoffset}{2pt}
+\newlength{\cvsectbelow}  \setlength{\cvsectbelow}{5pt}
+\newlength{\cventrygap}   \setlength{\cventrygap}{4pt}
+\newlength{\cvheadergap}  \setlength{\cvheadergap}{2pt}
+\newlength{\cvnamegap}    \setlength{\cvnamegap}{5pt}
+\newlength{\cvcontactgap} \setlength{\cvcontactgap}{1pt}
+\newlength{\cvlisttop}    \setlength{\cvlisttop}{1pt}
+\newlength{\cvitemsep}    \setlength{\cvitemsep}{0pt}
+\newlength{\cvindent}     \setlength{\cvindent}{1.1em}
+\newcommand{\cvarraystretch}{1.1}
+
+% layout
+\newlength{\cvphotogap}       \setlength{\cvphotogap}{0.4cm}
+\newlength{\cvdatewidth}      \setlength{\cvdatewidth}{3.4cm}
+\newlength{\cvdatewidthshort} \setlength{\cvdatewidthshort}{1.5cm}
+\newcommand{\cvskillleft}{0.68}
+\newcommand{\cvskillright}{0.27}
+
+\newcommand{\cvgap}{\vspace{\cventrygap}}
+
+\newcommand{\cvsect}[1]{%
+  \par\nointerlineskip\vspace{\cvsectabove}%
+  \noindent{\fontsize{\cvsectfs}{\cvsectls}\selectfont\bfseries\color{cvnavy}\MakeUppercase{#1}}\par
+  \nointerlineskip\vspace{\cvruleoffset}%
+  \noindent{\color{cvnavy}\rule{\textwidth}{0.6pt}}\par
+  \nointerlineskip\vspace{\cvsectbelow}}
+
+\newcommand{\cventry}[2]{%
+  \noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}X>{\bfseries\raggedleft\arraybackslash}p{\cvdatewidth}@{}}
+    #1 & \mbox{#2}
+  \end{tabularx}\par}
+
+\newcommand{\cventrylong}[2]{%
+  \noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}X>{\bfseries\raggedleft\arraybackslash}p{\cvdatewidthshort}@{}}
+    #1 & \mbox{#2}
+  \end{tabularx}\par}
+
+\newcommand{\cvcert}[3]{%
+  \noindent\begin{tabularx}{\textwidth}{@{}X>{\bfseries}r@{}}
+    \textbf{#1}%
+    \if\relax\detokenize{#2}\relax\else\ \textbf{\textbar}\ #2\fi
+    & \mbox{#3}
+  \end{tabularx}\par}
+
+\newcommand{\cvline}[1]{\noindent #1\par}
+
+\newenvironment{cvitems}
+  {\begin{itemize}[leftmargin=\cvindent,itemsep=\cvitemsep,topsep=\cvlisttop,parsep=0pt,partopsep=0pt]}
+  {\end{itemize}}
+
+\newenvironment{cvpage}
+  {\begingroup\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}%
+   \renewcommand{\baselinestretch}{1}%
+   \renewcommand{\arraystretch}{\cvarraystretch}%
+   \cvfamily\fontsize{\cvfs}{\cvls}\selectfont}
+  {\endgroup}
+
+\newcommand{\cvphoto}[1]{%
+  \IfFileExists{#1}%
+    {\includegraphics[width=\cvphotosize,height=\cvphotosize,keepaspectratio]{#1}}%
+    {\setlength{\fboxsep}{0pt}%
+     \fbox{\parbox[c][\cvphotosize][c]{\cvphotosize}{\centering Add photo}}}}
+
+\newcommand{\cvheader}[5]{%
+  \noindent%
+  \begin{minipage}[c]{\dimexpr\textwidth-\cvphotosize-\cvphotogap\relax}
+    {\fontsize{\cvnamefs}{\cvnamels}\selectfont\bfseries\color{cvnavy} #2}\par\vspace{\cvnamegap}
+    \begin{tabular}{@{}l@{\hspace{8pt}}l@{}}
+      Phone:   & #3 \\[\cvcontactgap]
+      Email:   & #4 \\[\cvcontactgap]
+      Address: & #5
+    \end{tabular}
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[c]{\cvphotosize}\cvphoto{#1}\end{minipage}\par
+  \nointerlineskip\vspace{\cvheadergap}}
+
+
+\begin{cvpage}
+
+\cvheader{EJ Pic.jpeg}{EJ ANDREI J. VILLAMER}{09XX XXX XXXX}{your.email@gmail.com}{Your Address, Naga City}
+
+\cvsect{Education}
+\cventry{Bachelor of Science in Information Systems}{2023 -- Present}
+\cvline{Naga College Foundation, Inc. \textbar\ Fourth Year}
+
+\cvsect{Skills}
+\noindent
+\begin{minipage}[t]{\cvskillleft\textwidth}
+  {\bfseries Technical Skills}
+  \begin{cvitems}
+    \item Mobile Development (Flutter, Dart, Android)
+    \item Backend \& Database (Supabase, PostgreSQL)
+    \item On-device Machine Learning (TensorFlow Lite)
+    \item Test Automation (Playwright, JavaScript)
+    \item Test Design (Equivalence Partitioning, Boundary Value Analysis)
+    \item Version Control (Git, GitHub)
+  \end{cvitems}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\cvskillright\textwidth}
+  {\bfseries Soft Skills}
+  \begin{cvitems}
+    \item Communication
+    \item Collaboration
+    \item Problem Solving
+    \item Time Management
+  \end{cvitems}
+\end{minipage}
+
+\cvsect{Projects}
+\cventrylong{E-Health for All (Health Connect) -- Telemedicine App for Barangay Panicuason, Naga City}{2026}
+\cvline{\textbf{Role:} Flutter Mobile Developer (Capstone Project)}
+\begin{cvitems}
+  \item Built an Android telemedicine app in Flutter with four user roles: patient, barangay health worker, doctor, and admin.
+  \item Added an on-device skin infection checker (TensorFlow Lite, EfficientNet-B3, 8 classes) that works without a cloud API.
+  \item Built appointment booking, doctor availability badges, vitals history, and secure prescription verification.
+  \item Worked with the CS team's Supabase backend; passed 10 functional test cases on a physical Android 15 device.
+\end{cvitems}
+\cvgap
+\cventrylong{QA Automation Capstone -- Automated Testing of automationexercise.com}{2026}
+\cvline{\textbf{Role:} QA Team Member (Algorithmic Test Automation)}
+\begin{cvitems}
+  \item Wrote the test plan and test cases for an e-commerce web app.
+  \item Automated test scripts using Playwright and JavaScript, then ran them and wrote bug reports.
+\end{cvitems}
+\cvgap
+\cventrylong{Digital Branding Audit -- Bigg's Diner}{2026}
+\cvline{\textbf{Role:} Member, TEAM BICOL BOYS (Algorithmic Branding)}
+\begin{cvitems}
+  \item Audited the digital branding of Bigg's Diner as a group final project.
+\end{cvitems}
+
+% ---- Optional: Certifications (uncomment to use) ----
+% \cvsect{Certifications}
+% \cvcert{Certificate Name}{Issuing Organization}{2025}
+% \cvgap
+% \cvcert{Another Certificate}{}{2024}
+
+\end{cvpage}
+\clearpage
+
+\begin{cvpage}
+
+\cvheader{Karla Pic.jpeg}{KRISTINE CARLA I. PARAISO}{0991 9357 418}{carlaparaiso771@gmail.com}{Zone 1, Camaligan, Camarines Sur}
+
+\cvsect{Education}
+\cventry{Bachelor of Science in Information Systems}{2026 -- Present}
+\cvline{Naga College Foundation, Inc.}
+
+\cvsect{Skills}
+\noindent
+\begin{minipage}[t]{\cvskillleft\textwidth}
+  {\bfseries Technical Skills}
+  \begin{cvitems}
+    \item Risk Management
+    \item System \& Network Administration
+    \item Database Management (MySQL)
+  \end{cvitems}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\cvskillright\textwidth}
+  {\bfseries Soft Skills}
+  \begin{cvitems}
+    \item Communication
+    \item Collaboration
+    \item Critical-thinking
+    \item Time Management
+  \end{cvitems}
+\end{minipage}
+
+\cvsect{Project}
+\cventrylong{E-Health For All: A User-Centered Telemedicine System}{2026}
+\cvline{\textbf{Role:} Researcher}
+\begin{cvitems}
+  \item Provides assistance in gathering research data and conducting survey for overall systems satisfaction   % <-- not in the file you sent, fill in
+  
+\end{cvitems}
+
+\end{cvpage}
+
+\clearpage
+
+\begin{cvpage}
+
+\cvheader{Ian Pic.jpeg}{IAN V. BRUZO}{09275107516}{iabruzo@gbox.ncf.edu.ph}{Goa, Camarines sur}
+
+\cvsect{Education}
+\cventry{Bachelor of Science in Information Systems}{2023 -- Present}
+\cvline{Naga College Foundation, Inc. \textbar\ Fourth Year}
+
+\cvsect{Skills}
+\noindent
+\begin{minipage}[t]{\cvskillleft\textwidth}
+  {\bfseries Technical Skills}
+  \begin{cvitems}
+    \item System Analysis and Design
+    \item Creating Test Cases
+    \item Bug Tracking
+    \item Test Automation (Playwright, JavaScript)
+    \item Test Design (Equivalence Partitioning, Boundary Value Analysis)
+    \item Version Control (Git, GitHub)
+  \end{cvitems}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\cvskillright\textwidth}
+  {\bfseries Soft Skills}
+  \begin{cvitems}
+    \item Communication
+    \item Collaboration
+    \item Problem Solving
+    \item Time Management
+  \end{cvitems}
+\end{minipage}
+
+\cvsect{Projects}
+\cventrylong{E-Health for All (Health Connect) -- Telemedicine App for Barangay Panicuason, Naga City}{2026}
+\cvline{\textbf{Role:} Documentation Lead (Capstone Project)}
+
+\cvgap
+\cventrylong{QA Automation Capstone -- Automated Testing of automationexercise.com}{2026}
+\cvline{\textbf{Role:} QA Team Member (Algorithmic Test Automation)}
+\begin{cvitems}
+  \item Wrote the test plan and test cases for an e-commerce web app.
+  \item Automated test scripts using Playwright and JavaScript, then ran them and wrote bug reports.
+\end{cvitems}
+
+
+\end{cvpage}
+\clearpage
+\begin{cvpage}
+
+\cvheader{Nica Pic.jpeg}{DOMINICA SL. NARVATO}{09386490799}{dnarvato@gbox.ncf.edu.ph}{182 San Antonio St. Zone 4, Cagbunga, Gainza, Camarines Sur}
+
+\cvsect{Education}
+\cventry{Bachelor of Science in Information Systems}{2021 -- Present}
+\cvline{Naga College Foundation, Inc.}
+\cvline{Consistent Dean's Lister}
+
+\cvsect{Skills}
+\noindent
+\begin{minipage}[t]{\cvskillleft\textwidth}
+  {\bfseries Technical Skills}
+  \begin{cvitems}
+    \item Mobile/Web Application Development
+    \item Business Process Management Tools
+    \item System Analysis and Design
+    \item Software Proficiency (Microsoft Office Suite, Google Workspace)
+  \end{cvitems}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{\cvskillright\textwidth}
+  {\bfseries Soft Skills}
+  \begin{cvitems}
+    \item Dedicated and Strong Work Ethic
+    \item Leadership and Initiative
+    \item Collaboration and Adaptability
+    \item Problem-Solving
+  \end{cvitems}
+\end{minipage}
+
+\cvsect{Projects}
+\cventrylong{E-Health for All: A User-Centered Telemedicine System}{2026}
+\cvline{\textbf{Role:} Team Leader, Data Analyst, Documentation}
+\begin{cvitems}
+  \item Led a team in developing a telemedicine system for Barangay Panicuason Rural Health Unit, with a mobile app for residents and a web interface for health workers. It features online booking with doctor-set availability, video consultation with in-call chat, e-prescription, offline synchronization, and role-based access.
+  \item Analyzed survey and functionality testing data to identify system improvements, prepared the research documentation, and verified the accuracy of system data.
+\end{cvitems}
+
+\cvsect{Certifications}
+\cvcert{Test on Practical Competency in IT (TOPCIT) Level 2}{IITP}{December, 2025}
+\cvgap
+\cvcert{Community Involvement in Research Training}{CCTS}{May, 2026}
+
+\end{cvpage}
 
 \clearpage
 

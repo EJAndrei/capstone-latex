@@ -46,10 +46,11 @@
 \contentsline {section}{\numberline {4.2}Conclusions}{43}{}%
 \contentsline {section}{\numberline {4.3}Recommendations}{43}{}%
 \contentsline {chapter}{References}{45}{}%
-\contentsline {chapter}{Appendices}{51}{}%
-\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{51}{}%
-\contentsline {section}{Appendix B: Letter of Informed Consent}{53}{}%
-\contentsline {section}{Appendix C: Survey Questionnaire}{55}{}%
-\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{60}{}%
-\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{62}{}%
-\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{64}{}%
+\contentsline {chapter}{Curriculum Vitae}{51}{}%
+\contentsline {chapter}{Appendices}{55}{}%
+\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{55}{}%
+\contentsline {section}{Appendix B: Letter of Informed Consent}{57}{}%
+\contentsline {section}{Appendix C: Survey Questionnaire}{59}{}%
+\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{64}{}%
+\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{66}{}%
+\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{68}{}%
