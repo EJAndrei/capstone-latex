@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  14 DEC 2026 12:15
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  14 DEC 2026 18:33
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -948,7 +948,7 @@ File: Ian Pic.jpeg Graphic file (type bmp)
  [54
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1778--1778
+Underfull \hbox (badness 10000) in paragraph at lines 1765--1765
 []\TU/lmr/bx/n/20 KRISTINE CARLA I.
  []
 
@@ -1018,4 +1018,4 @@ Here is how much of TeX's memory you used:
  1348 hyphenation exceptions out of 8191
  75i,12n,80p,1199b,4936s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (82 pages, 1258060 bytes).
+Output written on main.xdv (82 pages, 1253360 bytes).
