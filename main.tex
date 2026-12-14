@@ -30,7 +30,21 @@
 \patchcmd{\@chapter}{\addtocontents{lof}{\protect\addvspace{10\p@}}}{}{}{}
 \patchcmd{\@chapter}{\addtocontents{lot}{\protect\addvspace{10\p@}}}{}{}{}
 \makeatother
+% ---- Table style: left-aligned, label above the title ----
+\captionsetup[table]{
+  labelsep=newline,
+  labelfont=bf,
+  textfont=normalfont,
+  justification=raggedright,
+  singlelinecheck=false,
+  aboveskip=4pt,
+  belowskip=6pt
+}
 
+\floatstyle{plaintop}
+\restylefloat{table}
+
+\AtBeginEnvironment{table}{\let\centering\raggedright}
 
 \graphicspath{{./}{./figures/}}
 
@@ -1309,6 +1323,11 @@ Overall, these findings suggest that confidence in technical security mechanisms
 \subsection{User Acceptance Testing Results}
 
 \indent This part presents the results of the Software Evaluation Questionnaire administered to the testers to assess the system in terms of System Usefulness, Information Quality, and Interface Quality, using a 7-point Likert scale (1 = Strongly Agree, 7 = Strongly Disagree, so a lower mean is better). The instrument was adapted from the PSSUQ, which allows the results to be compared with the reference norms in Table~\ref{tab:pssuq_norms}.
+
+\subsubsection{System Usefulness}
+
+Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. The category mean of 2.68 falls under Agree and is lower (better) than the PSSUQ reference norm of 2.80 for SYSUSE. System Usefulness was the most favorably rated of the three categories. Testers rated ease of learning (Item 2.5) most favorably at 2.00, followed by simplicity of use (2.2) and overall satisfaction with ease of use (2.1), each at 2.25, and the belief that they could become productive quickly (2.6) at 2.63, all rated Agree. Quick task completion (2.3) was rated Somewhat Agree at 3.08, and comfort of use (2.4) had the least favorable mean at 3.90 (Neutral), with 13 of 40 testers (32.5\%) rating it 5 or 6. These results suggest that testers found the system easy to learn and use, but some did not feel fully comfortable using it, which points to a need for a short guided tutorial and a simpler flow for everyday tasks.
+
 \begin{table}[H]
 \centering
 \renewcommand{\arraystretch}{1.1}
@@ -1333,9 +1352,10 @@ I believe I could become productive quickly using this system. & 2.63 & Agree \\
 \end{table}
 
 \vspace{-1.5\baselineskip}
-\subsubsection{System Usefulness}
 
-Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. The category mean of 2.68 falls under Agree and is lower (better) than the PSSUQ reference norm of 2.80 for SYSUSE. System Usefulness was the most favorably rated of the three categories. Testers rated ease of learning (Item 2.5) most favorably at 2.00, followed by simplicity of use (2.2) and overall satisfaction with ease of use (2.1), each at 2.25, and the belief that they could become productive quickly (2.6) at 2.63, all rated Agree. Quick task completion (2.3) was rated Somewhat Agree at 3.08, and comfort of use (2.4) had the least favorable mean at 3.90 (Neutral), with 13 of 40 testers (32.5\%) rating it 5 or 6. These results suggest that testers found the system easy to learn and use, but some did not feel fully comfortable using it, which points to a need for a short guided tutorial and a simpler flow for everyday tasks.
+\subsubsection{Information Quality}
+
+Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Quality. The category mean of 3.02 falls under Somewhat Agree and is equal to the PSSUQ reference norm of 3.02 for INFOQUAL. This was the least favorably rated category. Easy recovery from mistakes (2.8) received the strongest rating at 2.25 (Agree), with 27 of 40 testers (67.5\%) rating it 1 or 2, followed by the clarity of the information provided with the system (2.9, 2.55) and the usefulness of the information in completing tasks (2.11, 2.70), both rated Agree. Ease of finding needed information (2.10, 3.15) was rated Somewhat Agree. The clarity of error messages in telling users how to fix problems (2.7, 3.58) and the clarity of screen organization (2.12, 3.88) were rated Neutral, and 12 and 13 of 40 testers (30.0\% and 32.5\%), respectively, rated them 5 or higher. This points to the error messages and screen layout as areas for refinement. Overall, testers found the system's information fairly clear and helpful, but the wording of error messages and the organization of screens need improvement.
 
 \begin{table}[H]
 \centering
@@ -1361,9 +1381,10 @@ The organization of information on the screens was clear. & 3.88 & Neutral \\
 \end{table}
 
 \vspace{-1.5\baselineskip}
-\subsubsection{Information Quality}
 
-Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Quality. The category mean of 3.02 falls under Somewhat Agree and is equal to the PSSUQ reference norm of 3.02 for INFOQUAL. This was the least favorably rated category. Easy recovery from mistakes (2.8) received the strongest rating at 2.25 (Agree), with 27 of 40 testers (67.5\%) rating it 1 or 2, followed by the clarity of the information provided with the system (2.9, 2.55) and the usefulness of the information in completing tasks (2.11, 2.70), both rated Agree. Ease of finding needed information (2.10, 3.15) was rated Somewhat Agree. The clarity of error messages in telling users how to fix problems (2.7, 3.58) and the clarity of screen organization (2.12, 3.88) were rated Neutral, and 12 and 13 of 40 testers (30.0\% and 32.5\%), respectively, rated them 5 or higher. This points to the error messages and screen layout as areas for refinement. Overall, testers found the system's information fairly clear and helpful, but the wording of error messages and the organization of screens need improvement.
+\subsubsection{Interface Quality}
+
+Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. The category mean of 2.87 falls under Somewhat Agree and is higher (less favorable) than the PSSUQ reference norm of 2.49 for INTERQUAL. Testers found the interface pleasant (2.13, 2.52, Agree), but liking the interface (2.14, 3.25) and having the functions and capabilities they expect (2.15, 2.85) were rated Somewhat Agree. Only 9 of 40 testers (22.5\%) rated liking the interface 1 or 2, which makes it the weakest item in this category. Overall satisfaction with the system (2.16), which is part of the Overall score and is not counted in the Interface Quality mean, was rated Agree at 1.98, with 29 of 40 testers (72.5\%) rating it 1 or 2. This indicates that although testers were satisfied with the system overall, the interface design and available features did not fully meet their expectations and should be refined.
 
 \begin{table}[H]
 \centering
@@ -1387,9 +1408,10 @@ Overall, I am satisfied with this system. & 1.98 & Agree \\
 \end{table}
 
 \vspace{-1.5\baselineskip}
-\subsubsection{Interface Quality}
 
-Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. The category mean of 2.87 falls under Somewhat Agree and is higher (less favorable) than the PSSUQ reference norm of 2.49 for INTERQUAL. Testers found the interface pleasant (2.13, 2.52, Agree), but liking the interface (2.14, 3.25) and having the functions and capabilities they expect (2.15, 2.85) were rated Somewhat Agree. Only 9 of 40 testers (22.5\%) rated liking the interface 1 or 2, which makes it the weakest item in this category. Overall satisfaction with the system (2.16), which is part of the Overall score and is not counted in the Interface Quality mean, was rated Agree at 1.98, with 29 of 40 testers (72.5\%) rating it 1 or 2. This indicates that although testers were satisfied with the system overall, the interface design and available features did not fully meet their expectations and should be refined.
+\subsubsection{Overall User Acceptance Testing Results}
+
+Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The overall mean for usability was 2.80, interpreted as Somewhat Agree, which is about the same as the PSSUQ overall norm of 2.82 (lower, or better, by only 0.02). System Usefulness was the most favorably rated category (2.68, Agree), followed by Interface Quality (2.87) and Information Quality (3.02), both Somewhat Agree. Compared with the PSSUQ norms, System Usefulness was better than the norm (2.80), Information Quality was equal to the norm (3.02), and Interface Quality was less favorable than the norm (2.49). Overall satisfaction with the system (2.16) received a mean of 1.98 (Agree), with 29 of 40 testers (72.5\%) rating it 1 or 2. These results indicate a moderately favorable perception of the system's usability, with the interface and the information provided as the areas with the most room for improvement.
 
 \begin{table}[H]
 \centering
@@ -1412,9 +1434,6 @@ Interface Quality & 2.87 & Somewhat Agree \\
 \end{table}
 
 \vspace{-1.5\baselineskip}
-\subsubsection{Overall User Acceptance Testing Results}
-
-Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The overall mean for usability was 2.80, interpreted as Somewhat Agree, which is about the same as the PSSUQ overall norm of 2.82 (lower, or better, by only 0.02). System Usefulness was the most favorably rated category (2.68, Agree), followed by Interface Quality (2.87) and Information Quality (3.02), both Somewhat Agree. Compared with the PSSUQ norms, System Usefulness was better than the norm (2.80), Information Quality was equal to the norm (3.02), and Interface Quality was less favorable than the norm (2.49). Overall satisfaction with the system (2.16) received a mean of 1.98 (Agree), with 29 of 40 testers (72.5\%) rating it 1 or 2. These results indicate a moderately favorable perception of the system's usability, with the interface and the information provided as the areas with the most room for improvement.
 
 \clearpage
 
@@ -1489,7 +1508,7 @@ Based on the findings and conclusions of the study, the following recommendation
 \clearpage
 
 % ---------- Curriculum Vitae ----------
-\chapter*{Curriculum Vitae}
+\chapter*{CURRICULUM VITAE}
 \addcontentsline{toc}{chapter}{Curriculum Vitae}
 
 %==========================================================
@@ -1596,7 +1615,7 @@ Based on the findings and conclusions of the study, the following recommendation
 
 \begin{cvpage}
 
-\cvheader{Nica Pic.jpeg}{DOMINICA SL. NARVATO}{09386490799}{dnarvato@gbox.ncf.edu.ph}{182 San Antonio St. Zone 4, Cagbunga, Gainza, Camarines Sur}
+\cvheader{Nica Pic.jpeg}{DOMINNICA SL. NARVATO}{09386490799}{dnarvato@gbox.ncf.edu.ph}{182 San Antonio St. Zone 4, Cagbunga, Gainza, Camarines Sur}
 
 \cvsect{Education}
 \cventry{Bachelor of Science in Information Systems}{2021 -- Present}
