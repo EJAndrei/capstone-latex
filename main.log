@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  15 DEC 2026 18:30
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  15 DEC 2026 22:28
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -788,12 +788,12 @@ Chapter 1.
 
 
 ]
-Overfull \hbox (4.85901pt too wide) in paragraph at lines 299--300
+Overfull \hbox (4.85901pt too wide) in paragraph at lines 301--302
 []\TU/lmr/m/n/12 Research shows that telemedicine consultations promote better clinical decision-
  []
 
 [2]
-Overfull \hbox (3.18388pt too wide) in paragraph at lines 314--315
+Overfull \hbox (3.18388pt too wide) in paragraph at lines 316--317
 []\TU/lmr/m/n/12 In the Philippines, EMR adoption shows both progress and challenges. COVID-
  []
 
@@ -805,21 +805,16 @@ File: ConceptualParadigm1.jpg Graphic file (type bmp)
 <ConceptualParadigm1.jpg>
  [7] [8] [9] [10] [11]
 Chapter 2.
-
-Overfull \hbox (6.37766pt too wide) in paragraph at lines 476--477
-\TU/lmr/m/n/12 current healthcare practices, identify operational challenges, and develop a telemedicine
- []
-
 [12
 
 
 ]
-Overfull \hbox (11.99634pt too wide) in paragraph at lines 498--502
+Overfull \hbox (11.99634pt too wide) in paragraph at lines 503--507
 []\TU/lmr/bx/n/12 Preparation Phase. \TU/lmr/m/n/12 The researchers secured formal permissions from barangay
  []
 
 [13] [14] [15]
-Overfull \hbox (40.17706pt too wide) in paragraph at lines 679--690
+Overfull \hbox (40.17706pt too wide) in paragraph at lines 683--694
 [][]  
  []
 
@@ -840,9 +835,7 @@ File: dfd_level0.png Graphic file (type bmp)
 <dfd_level0.png>
  [23
 
-] [24
-
-]
+] [24]
 File: dfd_level1_fixed.png Graphic file (type bmp)
 <dfd_level1_fixed.png>
  [25
@@ -867,12 +860,12 @@ File: E-Health_for_All_System_design_Architecture.jpg Graphic file (type bmp)
 ] [31] [32]
 Chapter 3.
 
-Overfull \hbox (9.46007pt too wide) in paragraph at lines 949--1005
+Overfull \hbox (9.46007pt too wide) in paragraph at lines 958--1014
 [][]  
  []
 
 
-Overfull \hbox (7.23773pt too wide) in paragraph at lines 944--1005
+Overfull \hbox (7.23773pt too wide) in paragraph at lines 953--1014
 []\TU/lmr/m/n/12 These demographics align with the Task–Technology Fit (TTF) theory’s premise
  []
 
@@ -883,54 +876,66 @@ Overfull \hbox (7.23773pt too wide) in paragraph at lines 944--1005
 Overfull \vbox (70.2434pt too high) has occurred while \output is active []
 
  [34]
-Overfull \hbox (11.89296pt too wide) in paragraph at lines 1010--1010
+Overfull \hbox (11.89296pt too wide) in paragraph at lines 1019--1019
 |[]\TU/lmr/bx/n/17.28 Current Practices of Rural Healthcare Providers| 
  []
 
-[35] [36] [37] [38] [39] [40] [41] [42] [43] [44] [45] [46] [47] [48]
+[35] [36] [37] [38]
+
+LaTeX Warning: Citation 'REPLACE_ME' on page 39 undefined on input line 1154.
+
+[39] [40] [41] [42] [43] [44]
+
+Package caption Warning: \label without proper reference on input line 1345.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `tab:functionality' on page 45 undefined on input line 1337.
+
+[45] [46] [47] [48] [49] [50]
 Chapter 4.
-[49
+[51
 
 
-] [50] [51] [52]
-Overfull \hbox (8.9393pt too wide) in paragraph at lines 1537--1537
+] [52] [53] [54]
+Overfull \hbox (8.9393pt too wide) in paragraph at lines 1588--1588
 []\TU/lmr/m/n/12 R. S. Domingo, A. B. Santos, and L. M. Reyes. “Offline capabilities in telemedicine
  []
 
-[53
+[55
 
 
-] [54]
-Overfull \hbox (2.12354pt too wide) in paragraph at lines 1537--1537
+] [56]
+Overfull \hbox (2.12354pt too wide) in paragraph at lines 1588--1588
 []\TU/lmr/m/n/12 J. Adler-Milstein and E. Pfeifer. “Pre-pandemic assessment: A decade of progress
  []
 
-[55]
-Overfull \hbox (3.02066pt too wide) in paragraph at lines 1537--1537
+[57]
+Overfull \hbox (3.02066pt too wide) in paragraph at lines 1588--1588
 \TU/lmr/m/it/12 HEALTH \TU/lmr/m/n/12 10 (2024), p. 20552076231224605. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
-[56]
-Overfull \hbox (3.63152pt too wide) in paragraph at lines 1537--1537
+[58]
+Overfull \hbox (3.63152pt too wide) in paragraph at lines 1588--1588
 [][][][][] [] [] [] [] [][] [][][] [] [][] [] [][][][] [] [][][][][][][][][][][][] [][] [][][][][][] [][] [][][][][][][][][][] [][] [][][][][][][][][][][][]$\TU/lmr/m/n/12 .
  []
 
 
-Overfull \hbox (1.92067pt too wide) in paragraph at lines 1537--1537
+Overfull \hbox (1.92067pt too wide) in paragraph at lines 1588--1588
 \TU/lmr/m/it/12 Computer Interaction \TU/lmr/m/n/12 7.1 (1995), pp. 57–78. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
 
-Overfull \hbox (2.85284pt too wide) in paragraph at lines 1537--1537
+Overfull \hbox (2.85284pt too wide) in paragraph at lines 1588--1588
 \TU/lmr/m/n/12 MAiBest project”. In: \TU/lmr/m/it/12 Implementation Science Communications \TU/lmr/m/n/12 5.1 (2024), p. 74.
  []
 
 
-Overfull \hbox (1.95953pt too wide) in paragraph at lines 1537--1537
+Overfull \hbox (1.95953pt too wide) in paragraph at lines 1588--1588
 \TU/lmr/m/it/12 gional Development Plan 2023–2028\TU/lmr/m/n/12 . $[][][][][] [] [] [] [][][][] [] [][][] [] [][] [] [][][][][] [][] [][][][][][][][] [][]
  []
 
-[57] [58]
+[59] [60]
 \cvphotosize=\skip147
 \cvsectabove=\skip148
 \cvruleoffset=\skip149
@@ -948,36 +953,36 @@ Overfull \hbox (1.95953pt too wide) in paragraph at lines 1537--1537
 File: Nica Pic.jpeg Graphic file (type bmp)
 <Nica Pic.jpeg>
 
-Underfull \hbox (badness 10000) in paragraph at lines 1672--1673
+Underfull \hbox (badness 10000) in paragraph at lines 1723--1724
 []\TU/lmr/m/n/12 Dedicated and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1674--1675
+Underfull \hbox (badness 10000) in paragraph at lines 1725--1726
 []\TU/lmr/m/n/12 Collaboration and
  []
 
-[59
+[61
 
 
 ]
 File: EJ Pic.jpeg Graphic file (type bmp)
 <EJ Pic.jpeg>
- [60
+ [62
 
 ]
 File: Ian Pic.jpeg Graphic file (type bmp)
 <Ian Pic.jpeg>
- [61
+ [63
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1797--1797
+Underfull \hbox (badness 10000) in paragraph at lines 1848--1848
 []\TU/lmr/bx/n/20 KRISTINE CARLA I.
  []
 
 File: Karla Pic.jpeg Graphic file (type bmp)
 <Karla Pic.jpeg>
-[62
+[64
 
 ]
 \c@appxgroup=\count455
@@ -986,7 +991,7 @@ File: 1.jpg Graphic file (type bmp)
 <1.jpg>
 File: 2.jpg Graphic file (type bmp)
 <2.jpg>
- [63
+ [65
 
 
 ]
@@ -994,51 +999,60 @@ File: 3.jpg Graphic file (type bmp)
 <3.jpg>
 File: 4.jpg Graphic file (type bmp)
 <4.jpg>
- [64] [65]
+ [66] [67]
 File: 1 survey(2).png Graphic file (type bmp)
 <1 survey(2).png>
 File: 2 survey(3).png Graphic file (type bmp)
 <2 survey(3).png>
- [66]
+ [68]
 File: 3 survey(4).png Graphic file (type bmp)
 <3 survey(4).png>
- [67]
+ [69]
 File: 4 survey(5).png Graphic file (type bmp)
 <4 survey(5).png>
- [68]
+ [70]
 File: 5 survey(6).png Graphic file (type bmp)
 <5 survey(6).png>
- [69] [70]
+ [71] [72]
 File: 12.jpg Graphic file (type bmp)
 <12.jpg>
 File: 13.jpg Graphic file (type bmp)
 <13.jpg>
- [71] [72]
+ [73] [74]
 File: functionality.png Graphic file (type bmp)
 <functionality.png>
 File: functionality2.png Graphic file (type bmp)
 <functionality2.png>
- [73] [74]
+ [75] [76]
 File: System Usefulness.png Graphic file (type bmp)
 <System Usefulness.png>
 File: System Usefulness2.png Graphic file (type bmp)
 <System Usefulness2.png>
- [75] [76] [77] (main.aux)
+ [77] [78] [79] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+Package biblatex Warning: Please (re)run Biber on the file:
+(biblatex)                main
+(biblatex)                and rerun LaTeX afterwards.
+
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 17702 strings out of 402807
- 366071 string characters out of 5443272
- 1266334 words of memory out of 5000000
- 46390 multiletter control sequences out of 15000+600000
- 635789 words of font info for 94 fonts, out of 8000000 for 9000
+ 17713 strings out of 402807
+ 366266 string characters out of 5443272
+ 1266893 words of memory out of 5000000
+ 46400 multiletter control sequences out of 15000+600000
+ 635797 words of font info for 95 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 75i,12n,80p,1199b,4936s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,80p,1493b,4936s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (89 pages, 1267836 bytes).
+Output written on main.xdv (91 pages, 1323552 bytes).
