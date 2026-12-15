@@ -25,6 +25,7 @@
 \usepackage{xcolor}
 \usepackage{fontspec}
 
+
 \usepackage{etoolbox}
 \makeatletter
 \patchcmd{\@chapter}{\addtocontents{lof}{\protect\addvspace{10\p@}}}{}{}{}
@@ -53,28 +54,26 @@
 % Generate Title Page
 \thispagestyle{empty}
 \begin{center}
-  \vspace*{1in}
-  {\Huge\bfseries E-Health for All: A User-Centered Telemedicine System \par}
-  \vspace{1in}
-  A Capstone Project\\
-  Presented to the Faculty of the\\
-  College of Computer Studies\\
-  Naga College Foundation, Inc.\\
-  Naga City\\
-  \vspace{1in}
-  In Partial Fulfillment of\\
-  The Requirements for the Degree\\
-  Bachelor of Science in Information Systems\\
-  \vspace{0.5in}
-  Dominica SL. Narvato\\
-  EJ Andrei J. Villamer\\
-  Ian V. Bruzo\\
-  Kristine Carla I. Paraiso\\
-   \vspace*{0.8in}
+  {\huge \bfseries E-Health for All: A User-Centered Telemedicine System\par}
+  \vfill
+  A Capstone Project \\
+  presented to the Faculty of the \\
+  College of Computer Studies \\
+  Naga College Foundation, Inc. \\
+  Naga City \\
+  \vfill
+  In partial fulfillment of \\
+  the requirement for the degree \\
+  Bachelor of Science in Information Systems \\
+  \vfill
+  Ian V. Bruzo \\
+  Dominnica SL. Narvato \\
+  Kristine Carla I. Paraiso \\
+  EJ Andrei J. Villamer \\
+  \vfill
   2027
 \end{center}
 
-\clearpage
 \clearpage
 % ---------- Approval Sheet ----------
 \newcommand{\sig}[2]{\begin{center}\textbf{#1}\\#2\end{center}\vspace{0.15in}}
@@ -360,7 +359,7 @@ The Input-Process-Output (IPO) Framework, added with Feedback loop as the fourth
 \begin{figure}[H]
     \centering
     \includegraphics[
-        height=0.5\textheight,
+        height=0.6\textheight,
         keepaspectratio
     ]{ConceptualParadigm1}
 
@@ -800,12 +799,14 @@ administrators. All actors can register and log in to the system. Patients and d
 utilize a mobile application, while system administrators access a dedicated website 
 application.
 
+\clearpage
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.80\textwidth]{UseCaseDiagram.jpg}
+    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth,height=0.9\textheight,keepaspectratio]{UseCaseDiagram.jpg}}
     \caption{Use Case Diagram}
     \label{fig:use_case_diagram}
 \end{figure}
+\clearpage
 
 \subsubsection{System Workflows}
 
@@ -813,10 +814,11 @@ The system workflows illustrate the sequential processes and decision points for
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.85\textwidth]{System_Workflows}
+    \includegraphics[width=\textwidth,height=0.88\textheight,keepaspectratio]{System_Workflows}
     \caption{System Workflow Diagram}
     \label{fig:workflows}
 \end{figure}
+\clearpage
 
 \textbf{Patient Flow.} The patient workflow begins with login or registration. After authentication, patients select services through a color-coded appointment calendar that shows only open dates and times. They then confirm a booking, whose professional fee stays hidden until the provider accepts the request and then appears only in the in-app chat. Once the booking is accepted, patients receive a pop-up notification to join the video consultation directly, with an in-call chat box showing join and waiting status messages. This streamlined process ensures efficient, transparent, and timely access to healthcare services.
 
@@ -828,23 +830,29 @@ The system workflows illustrate the sequential processes and decision points for
 
 The Context Diagram shows the entire data flow of the E-Health for All Telemedicine System, where four external entities --- Patient, Doctor, BHW, and Admin exchange certain data with the system. This diagram serves as a foundation for designing the system. The data coming into and out of the system is clearly represented.
 
+\clearpage
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth]{dfd_level0}
+    \makebox[\textwidth][c]{\includegraphics[width=1.3\textwidth,height=0.92\textheight,keepaspectratio]{dfd_level0}}
     \caption{DFD Level 0}
     \label{fig:dfd_level0}
 \end{figure}
+\clearpage
 
 \subsubsection{DFD Level 1}
 
 The DFD Level 1 data flow diagram further breaks down the system into its main functions. For now we're comprising eight major processes that Health Connect features on its web and mobile platforms, which included Registration \& Authentication, Appointment Management, Video Consultation, Medical Record Management, e-Prescription, Vitals Management, Notification Management, and Audit \& Security. The processes outline the movement of information among the various external entities and databases within the Video Consultation process, call sessions are pop-up notified and logged with status tags waiting, joined, and in-call that populate the call history, while the e-Prescription process supports one-at-a-time prescription release together with pharmacist or Pharmacy Assistant input notes.
 
+\clearpage
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth]{dfd_level1_fixed}
-    \caption{DFD Level 1}
-    \label{fig:dfd_level1}
+    \makebox[\textwidth][c]{%
+        \rotatebox{90}{\parbox{0.9\textheight}{\captionsetup{justification=raggedright,singlelinecheck=false}\captionof{figure}{DFD Level 1}\label{fig:dfd_level1}}}%
+        \hspace{0.5em}%
+        \includegraphics[width=0.9\textheight,height=1.15\textwidth,keepaspectratio,angle=90]{dfd_level1_fixed}%
+    }
 \end{figure}
+\clearpage
 
 % \section{Software Development Process}
 
@@ -852,33 +860,47 @@ The DFD Level 1 data flow diagram further breaks down the system into its main f
 
 The ERD visualizes each entity within the database design of the system, which is characterized by nine (9) entities, namely Users, Doctors, Appointments, Medical Records, Prescriptions, Vitals, Notifications, Audit Logs, and Medical Files. It further shows how these entities are linked through their relationships and foreign keys, thus representing the logical arrangement of the database within the system.
 
+\clearpage
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth]{User-DrivenHealthcare}
-    \caption{Entity Relationship Diagram}
-    \label{fig:erd}
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \makebox[\textwidth][c]{%
+        \rotatebox{90}{\parbox{0.9\textheight}{\captionof{figure}{Entity Relationship Diagram}\label{fig:erd}}}%
+        \hspace{0.5em}%
+        \includegraphics[width=0.9\textheight,height=1.15\textwidth,keepaspectratio,angle=90]{User-DrivenHealthcare}%
+    }
 \end{figure}
+\clearpage
 
 \subsubsection{Data Schema}
 The Data Schema presents the complete database structure of the E-Health for All Telemedicine System, detailing the tables, fields, data types, and constraints that define how data is stored and managed within the system. It complements the ERD by providing a more technical view of the database design, showing the specific attributes and relationships that support the system's core functionalities.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth]{data schema}
-    \caption{Data Schema}
-    \label{fig:dataschema}
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \makebox[\textwidth][c]{%
+        \rotatebox{90}{\parbox{0.9\textheight}{\captionof{figure}{Data Schema}\label{fig:dataschema}}}%
+        \hspace{0.5em}%
+        \includegraphics[width=0.9\textheight,height=1.15\textwidth,keepaspectratio,angle=90]{data schema}%
+    }
 \end{figure}
+\clearpage
 
 \subsection{System Architecture}	
 
 \indent The E-Health for All Telemedicine System architecture, shown in Figure 5, connects three stakeholder groups healthcare providers, rural residents, and system administrators through a layered structure spanning user devices, connectivity, application services, integration, and data storage. The system is built around three core components in the Application Layer: (1) a web-based platform for healthcare providers, offering secure login, patient records management, clinical documentation, and digital prescription and certificate generation; (2) a mobile application for rural residents, enabling appointment scheduling through a color-coded availability calendar, medical record access, pop-up-notified video consultations with an in-call chat box and status-tagged call history, conditional professional-fee display, SMS reminders, health education content, and emergency contacts; and (3) a doctor and health worker scheduling system, maintaining provider profiles including specializations, availability, and consultation details 
 
+
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.95\textwidth]{E-Health_for_All_System_design_Architecture}
-    \caption {System Design Architecture of E-Health for All System}
-    \label{fig:architecture}
+    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \makebox[\textwidth][c]{%
+        \rotatebox{90}{\parbox{0.9\textheight}{\captionof{figure}{System Design Architecture of E-Health for All System}\label{fig:architecture}}}%
+        \hspace{0.5em}%
+        \includegraphics[width=1.15\textwidth,height=0.9\textheight,keepaspectratio]{E-Health_for_All_System_design_Architecture}%
+    }
 \end{figure}
+
 
 % \subsection{Data Flow Diagrams}
 

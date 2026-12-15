@@ -20,37 +20,37 @@
 \contentsline {section}{\numberline {2.5}Statistical Tools}{15}{}%
 \contentsline {subsubsection}{Descriptive Statistics}{15}{}%
 \contentsline {section}{\numberline {2.6}System Design and Architecture}{18}{}%
-\contentsline {subsubsection}{System Workflows}{20}{}%
+\contentsline {subsubsection}{System Workflows}{21}{}%
 \contentsline {subsubsection}{DFD Level 0}{22}{}%
-\contentsline {subsubsection}{DFD Level 1}{23}{}%
-\contentsline {subsubsection}{Entity Relationship Diagram}{23}{}%
-\contentsline {subsubsection}{Data Schema}{24}{}%
-\contentsline {subsection}{\numberline {2.6.1}System Architecture}{25}{}%
-\contentsline {section}{\numberline {2.7}Validation and Testing Methods}{27}{}%
-\contentsline {chapter}{\numberline {3}Results and Discussions}{28}{}%
-\contentsline {section}{\numberline {3.1}Profile of Respondents}{28}{}%
-\contentsline {section}{\numberline {3.2}Current Practices of Rural Healthcare Providers}{30}{}%
-\contentsline {section}{\numberline {3.3}Challenges Encountered in the Current System}{31}{}%
-\contentsline {section}{\numberline {3.4}System Design and Plans for the Prototype}{33}{}%
-\contentsline {section}{\numberline {3.5}Perceived Acceptability of the Proposed System }{34}{}%
-\contentsline {section}{\numberline {3.6}Extent of Software Evaluation Testing Result}{35}{}%
-\contentsline {subsection}{\numberline {3.6.1}Respondent Profile of Evaluation System}{35}{}%
-\contentsline {subsection}{\numberline {3.6.2}Functionality Survey Results}{36}{}%
-\contentsline {subsection}{\numberline {3.6.3}User Acceptance Testing Results}{38}{}%
-\contentsline {subsubsection}{System Usefulness}{38}{}%
-\contentsline {subsubsection}{Information Quality}{39}{}%
-\contentsline {subsubsection}{Interface Quality}{40}{}%
-\contentsline {subsubsection}{Overall User Acceptance Testing Results}{41}{}%
-\contentsline {chapter}{\numberline {4}Summary of Findings, Conclusions, and Recommendations}{42}{}%
-\contentsline {section}{\numberline {4.1}Summary of Findings}{42}{}%
-\contentsline {section}{\numberline {4.2}Conclusions}{44}{}%
-\contentsline {section}{\numberline {4.3}Recommendations}{44}{}%
-\contentsline {chapter}{References}{46}{}%
-\contentsline {chapter}{Curriculum Vitae}{52}{}%
-\contentsline {chapter}{Appendices}{56}{}%
-\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{56}{}%
-\contentsline {section}{Appendix B: Letter of Informed Consent}{58}{}%
-\contentsline {section}{Appendix C: Survey Questionnaire}{60}{}%
-\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{65}{}%
-\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{67}{}%
-\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{69}{}%
+\contentsline {subsubsection}{DFD Level 1}{24}{}%
+\contentsline {subsubsection}{Entity Relationship Diagram}{26}{}%
+\contentsline {subsubsection}{Data Schema}{28}{}%
+\contentsline {subsection}{\numberline {2.6.1}System Architecture}{30}{}%
+\contentsline {section}{\numberline {2.7}Validation and Testing Methods}{32}{}%
+\contentsline {chapter}{\numberline {3}Results and Discussions}{33}{}%
+\contentsline {section}{\numberline {3.1}Profile of Respondents}{33}{}%
+\contentsline {section}{\numberline {3.2}Current Practices of Rural Healthcare Providers}{35}{}%
+\contentsline {section}{\numberline {3.3}Challenges Encountered in the Current System}{36}{}%
+\contentsline {section}{\numberline {3.4}System Design and Plans for the Prototype}{38}{}%
+\contentsline {section}{\numberline {3.5}Perceived Acceptability of the Proposed System }{39}{}%
+\contentsline {section}{\numberline {3.6}Extent of Software Evaluation Testing Result}{40}{}%
+\contentsline {subsection}{\numberline {3.6.1}Respondent Profile of Evaluation System}{40}{}%
+\contentsline {subsection}{\numberline {3.6.2}Functionality Survey Results}{41}{}%
+\contentsline {subsection}{\numberline {3.6.3}User Acceptance Testing Results}{43}{}%
+\contentsline {subsubsection}{System Usefulness}{43}{}%
+\contentsline {subsubsection}{Information Quality}{44}{}%
+\contentsline {subsubsection}{Interface Quality}{45}{}%
+\contentsline {subsubsection}{Overall User Acceptance Testing Results}{46}{}%
+\contentsline {chapter}{\numberline {4}Summary of Findings, Conclusions, and Recommendations}{47}{}%
+\contentsline {section}{\numberline {4.1}Summary of Findings}{47}{}%
+\contentsline {section}{\numberline {4.2}Conclusions}{49}{}%
+\contentsline {section}{\numberline {4.3}Recommendations}{49}{}%
+\contentsline {chapter}{References}{51}{}%
+\contentsline {chapter}{Curriculum Vitae}{57}{}%
+\contentsline {chapter}{Appendices}{61}{}%
+\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{61}{}%
+\contentsline {section}{Appendix B: Letter of Informed Consent}{63}{}%
+\contentsline {section}{Appendix C: Survey Questionnaire}{65}{}%
+\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{70}{}%
+\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{72}{}%
+\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{74}{}%
