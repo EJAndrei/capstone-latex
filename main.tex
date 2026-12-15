@@ -17,7 +17,14 @@
 \usepackage{amsmath}      % REQUIRED for equation*, \Sigma, \times, \frac
 \usepackage{amssymb}      % for math symbols
 \usepackage{enumitem}     % for custom list labels
-\usepackage{booktabs} % Required for professional horizontal rules
+\usepackage{booktabs}
+\let\origtoprule\toprule
+\let\origmidrule\midrule
+\let\origbottomrule\bottomrule
+\renewcommand{\toprule}{\hline}
+\renewcommand{\midrule}{}
+\renewcommand{\bottomrule}{}
+\renewcommand{\arraystretch}{1.4}
 \usepackage{caption}  % For proper spacing between caption and table
 \usepackage{array}
 \usepackage{indentfirst}
@@ -669,15 +676,15 @@ frequency of each response, we will calculate the weighted mean using the formul
     \label{tab:likert_acceptability}
     \small
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{cllll}
+    \begin{tabular}{|c|l|l|l|l|}
         \toprule
-        \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\
+        \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\ \hline
         \midrule
-        4.21--5.00 & Completely Agree & Highly Usable      & Highly Reliable      & Highly Secure \\
-        3.41--4.20 & Agree            & Usable             & Reliable             & Secure \\
-        2.61--3.40 & Somewhat Agree   & Moderately Usable  & Moderately Reliable  & Moderately Secure \\
-        1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\
-        1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\
+        4.21--5.00 & Completely Agree & Highly Usable      & Highly Reliable      & Highly Secure \\ \hline
+        3.41--4.20 & Agree            & Usable             & Reliable             & Secure \\ \hline
+        2.61--3.40 & Somewhat Agree   & Moderately Usable  & Moderately Reliable  & Moderately Secure \\ \hline
+        1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\ \hline
+        1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\ \hline
         \bottomrule
     \end{tabular}
 \end{table}
@@ -686,15 +693,15 @@ frequency of each response, we will calculate the weighted mean using the formul
     \centering
     \caption{Likert Scale for Frequency of Occurrence}
     \label{tab:likert_frequency}
-    \begin{tabular}{cc}
+    \begin{tabular}{|c|c|}
         \toprule
-        \textbf{Range} & \textbf{Verbal Rating} \\
+        \textbf{Range} & \textbf{Verbal Rating} \\ \hline
         \midrule
-        4.21--5.00 & Always \\
-        3.41--4.20 & Often \\
-        2.61--3.40 & Sometimes \\
-        1.81--2.60 & Rarely \\
-        1.00--1.80 & Never \\
+        4.21--5.00 & Always \\ \hline
+        3.41--4.20 & Often \\ \hline
+        2.61--3.40 & Sometimes \\ \hline
+        1.81--2.60 & Rarely \\ \hline
+        1.00--1.80 & Never \\ \hline
         \bottomrule
     \end{tabular}
 \end{table}
@@ -703,15 +710,15 @@ frequency of each response, we will calculate the weighted mean using the formul
     \centering
     \caption{Likert Scale for Functionality}
     \label{tab:likert_functionality}
-    \begin{tabular}{cc}
+    \begin{tabular}{|c|c|}
         \toprule
-        \textbf{Range} & \textbf{Verbal Rating} \\
+        \textbf{Range} & \textbf{Verbal Rating} \\ \hline
         \midrule
-        4.21--5.00 & Very Functional \\
-        3.41--4.20 & Functional \\
-        2.61--3.40 & Moderately Functional \\
-        1.81--2.60 & Slightly Functional \\
-        1.00--1.80 & Not Functional \\
+        4.21--5.00 & Very Functional \\ \hline
+        3.41--4.20 & Functional \\ \hline
+        2.61--3.40 & Moderately Functional \\ \hline
+        1.81--2.60 & Slightly Functional \\ \hline
+        1.00--1.80 & Not Functional \\ \hline
         \bottomrule
     \end{tabular}
 \end{table}
@@ -722,17 +729,17 @@ frequency of each response, we will calculate the weighted mean using the formul
     \centering
     \caption{PSSUQ Scale Range}
     \label{tab:pssuq_scale}
-    \begin{tabular}{ccl}
+    \begin{tabular}{|c|c|l|}
         \toprule
-        \textbf{Scale} & \textbf{Range} & \textbf{Interpretation} \\
+        \textbf{Scale} & \textbf{Range} & \textbf{Interpretation} \\ \hline
         \midrule
-        1 & 1.00--1.85 & Strongly Agree \\
-        2 & 1.86--2.71 & Agree \\
-        3 & 2.72--3.57 & Somewhat Agree \\
-        4 & 3.58--4.42 & Neutral \\
-        5 & 4.43--5.28 & Somewhat Disagree \\
-        6 & 5.29--6.14 & Disagree \\
-        7 & 6.15--7.00 & Strongly Disagree \\
+        1 & 1.00--1.85 & Strongly Agree \\ \hline
+        2 & 1.86--2.71 & Agree \\ \hline
+        3 & 2.72--3.57 & Somewhat Agree \\ \hline
+        4 & 3.58--4.42 & Neutral \\ \hline
+        5 & 4.43--5.28 & Somewhat Disagree \\ \hline
+        6 & 5.29--6.14 & Disagree \\ \hline
+        7 & 6.15--7.00 & Strongly Disagree \\ \hline
         \bottomrule
     \end{tabular}
 \end{table}
@@ -743,14 +750,14 @@ Table~\ref{tab:pssuq_norms} presents the standardized scale norms for the PSSUQ,
     \centering
     \caption{PSSUQ Scale Norms and Confidence Intervals}
     \label{tab:pssuq_norms}
-    \begin{tabular}{lcc}
+    \begin{tabular}{|l|c|c|}
         \toprule
-        \textbf{PSSUQ Scale} & \textbf{Mean Score Norms} & \textbf{99\% Confidence Interval} \\
+        \textbf{PSSUQ Scale} & \textbf{Mean Score Norms} & \textbf{99\% Confidence Interval} \\ \hline
         \midrule
-        System Usefulness   & 2.80 & 2.62 -- 3.02 \\
-        Information Quality & 3.02 & 2.57 -- 3.02 \\
-        Interface Quality   & 2.49 & 2.79 -- 3.24 \\
-        Overall             & 2.82 & 2.28 -- 2.71 \\
+        System Usefulness   & 2.80 & 2.62 -- 3.02 \\ \hline
+        Information Quality & 3.02 & 2.57 -- 3.02 \\ \hline
+        Interface Quality   & 2.49 & 2.79 -- 3.24 \\ \hline
+        Overall             & 2.82 & 2.28 -- 2.71 \\ \hline
         \bottomrule
     \end{tabular}
 \end{table}
@@ -765,16 +772,16 @@ Table~\ref{tab:pssuq_norms} presents the standardized scale norms for the PSSUQ,
 %     \centering
 %     \caption{Frequency Distribution}
 %     \label{tab:frequency_distribution}
-%     \begin{tabular}{lcc} % Removed vertical bars (|) and adjusted alignment for clean look
+%     \begin{tabular}{|l|c|c|} % Removed vertical bars (|) and adjusted alignment for clean look
 %         \toprule
-%         \textbf{Response Category} & \textbf{Number of Respondents} & \textbf{Percentage} \\
+%         \textbf{Response Category} & \textbf{Number of Respondents} & \textbf{Percentage} \\ \hline
 %         \midrule % This line sits directly under the header row
-%         Very Satisfied      & 5  & 8.3\%  \\ 
-%         Satisfied           & 25 & 41.7\% \\ 
-%         Neutral             & 15 & 25.0\% \\ 
-%         Dissatisfied        & 10 & 16.7\% \\ 
-%         Very Dissatisfied   & 5  & 8.3\%  \\
-%         \textbf{Total}      & \textbf{60} & \textbf{100\%} \\
+%         Very Satisfied      & 5  & 8.3\%  \\ \hline
+%         Satisfied           & 25 & 41.7\% \\ \hline
+%         Neutral             & 15 & 25.0\% \\ \hline
+%         Dissatisfied        & 10 & 16.7\% \\ \hline
+%         Very Dissatisfied   & 5  & 8.3\%  \\ \hline
+%         \textbf{Total}      & \textbf{60} & \textbf{100\%} \\ \hline
 %         \bottomrule % This is the final closing line at the very bottom
 %     \end{tabular}
 % \end{table}
@@ -939,59 +946,59 @@ These demographics align with the Task--Technology Fit (TTF) theory's premise th
     \centering
     \caption{Demographic Profile of Survey Respondents}
     \label{tab:demographic_profile}
-    \begin{tabular}{lcc}
+    \begin{tabular}{|l|c|c|}
         \toprule
-        \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
+        \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\ \hline
         \midrule
         
         % RESPONDENT TYPE
-        \multicolumn{3}{l}{\textbf{Respondent Type}} \\
-        \hspace{1em} Health Facility & 13 & 13.98\% \\
-        \hspace{1em} Resident        & 80 & 86.02\% \\
-        \hspace{1em} \textbf{Total}  & \textbf{93} & \textbf{100\%} \\
-        \addlinespace
+        \multicolumn{3}{|l|}{\textbf{Respondent Type}} \\ \hline
+        \hspace{1em} Health Facility & 13 & 13.98\% \\ \hline
+        \hspace{1em} Resident        & 80 & 86.02\% \\ \hline
+        \hspace{1em} \textbf{Total}  & \textbf{93} & \textbf{100\%} \\ \hline
+        
         
         % SECTION A
-        \multicolumn{3}{l}{\textbf{A. Sex}} \\
-        \hspace{1em} Female & 54 & 58.06\% \\
-        \hspace{1em} Male   & 39 & 41.94\% \\
-        \hspace{1em} \textbf{Total} & \textbf{93} & \textbf{100\%} \\
-        \addlinespace
+        \multicolumn{3}{|l|}{\textbf{A. Sex}} \\ \hline
+        \hspace{1em} Female & 54 & 58.06\% \\ \hline
+        \hspace{1em} Male   & 39 & 41.94\% \\ \hline
+        \hspace{1em} \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+        
         
         % SECTION B
-        \multicolumn{3}{l}{\textbf{B. Age Bracket}} \\
-        \hspace{1em} Below 25 years old      & 10 & 10.75\% \\
-        \hspace{1em} 25 -- 34 years old      & 25 & 26.88\% \\
-        \hspace{1em} 35 -- 44 years old      & 39 & 41.94\% \\
-        \hspace{1em} 45 -- 59 years old      & 17 & 18.28\% \\
-        \hspace{1em} 65 years old and above  & 2  & 2.15\%  \\
-        \hspace{1em} \textbf{Total}          & \textbf{93} & \textbf{100\%} \\
-        \addlinespace
+        \multicolumn{3}{|l|}{\textbf{B. Age Bracket}} \\ \hline
+        \hspace{1em} Below 25 years old      & 10 & 10.75\% \\ \hline
+        \hspace{1em} 25 -- 34 years old      & 25 & 26.88\% \\ \hline
+        \hspace{1em} 35 -- 44 years old      & 39 & 41.94\% \\ \hline
+        \hspace{1em} 45 -- 59 years old      & 17 & 18.28\% \\ \hline
+        \hspace{1em} 65 years old and above  & 2  & 2.15\%  \\ \hline
+        \hspace{1em} \textbf{Total}          & \textbf{93} & \textbf{100\%} \\ \hline
+        
         
         % SECTION C
-        \multicolumn{3}{l}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\
-        \hspace{1em} Once at a time     & 11 & 11.83\% \\
-        \hspace{1em} 2 -- 3 times       & 33 & 35.48\% \\
-        \hspace{1em} 4 -- 6 times       & 34 & 36.56\% \\
-        \hspace{1em} More than 6 times  & 15 & 16.13\% \\
-        \hspace{1em} \textbf{Total}     & \textbf{93} & \textbf{100\%} \\
-        \addlinespace
+        \multicolumn{3}{|l|}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\ \hline
+        \hspace{1em} Once at a time     & 11 & 11.83\% \\ \hline
+        \hspace{1em} 2 -- 3 times       & 33 & 35.48\% \\ \hline
+        \hspace{1em} 4 -- 6 times       & 34 & 36.56\% \\ \hline
+        \hspace{1em} More than 6 times  & 15 & 16.13\% \\ \hline
+        \hspace{1em} \textbf{Total}     & \textbf{93} & \textbf{100\%} \\ \hline
+        
         
         % SECTION D
-        \multicolumn{3}{l}{\textbf{D. Access to Mobile Data and Internet}} \\
-        \hspace{1em} Yes, I own a smartphone with mobile data & 48 & 51.61\% \\
-        \hspace{1em} Yes, but I rely on Wi-Fi/shared data      & 37 & 39.78\% \\
-        \hspace{1em} No personal smartphone                   & 8  & 8.60\%  \\
-        \hspace{1em} \textbf{Total}                           & \textbf{93} & \textbf{100\%} \\
-        \addlinespace
+        \multicolumn{3}{|l|}{\textbf{D. Access to Mobile Data and Internet}} \\ \hline
+        \hspace{1em} Yes, I own a smartphone with mobile data & 48 & 51.61\% \\ \hline
+        \hspace{1em} Yes, but I rely on Wi-Fi/shared data      & 37 & 39.78\% \\ \hline
+        \hspace{1em} No personal smartphone                   & 8  & 8.60\%  \\ \hline
+        \hspace{1em} \textbf{Total}                           & \textbf{93} & \textbf{100\%} \\ \hline
+        
         
         % SECTION E
-        \multicolumn{3}{l}{\textbf{E. Travel Time to RHU}} \\
-        \hspace{1em} Less than 15 mins  & 25 & 26.88\% \\
-        \hspace{1em} 15 -- 30 mins      & 39 & 41.94\% \\
-        \hspace{1em} 30 -- 60 mins      & 13 & 13.98\% \\
-        \hspace{1em} More than 1 hour   & 16 & 17.20\% \\
-        \hspace{1em} \textbf{Total}     & \textbf{93} & \textbf{100\%} \\
+        \multicolumn{3}{|l|}{\textbf{E. Travel Time to RHU}} \\ \hline
+        \hspace{1em} Less than 15 mins  & 25 & 26.88\% \\ \hline
+        \hspace{1em} 15 -- 30 mins      & 39 & 41.94\% \\ \hline
+        \hspace{1em} 30 -- 60 mins      & 13 & 13.98\% \\ \hline
+        \hspace{1em} More than 1 hour   & 16 & 17.20\% \\ \hline
+        \hspace{1em} \textbf{Total}     & \textbf{93} & \textbf{100\%} \\ \hline
         
         \bottomrule
     \end{tabular}
@@ -1025,37 +1032,37 @@ This divergence between provider self-assessment and patient-facing experience i
 \centering
 \footnotesize\textit{Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
 \label{tab:current_practices}
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{A. Patient Records Management}} \\
-\quad 2.1 Records documented immediately after each consultation             & 3.86 & Often \\
-\quad 2.2 Records stored in an organized and accessible manner               & 3.31 & Sometimes \\
-\quad 2.3 Records updated regularly to reflect current health status         & 3.38 & Sometimes \\
-\quad 2.4 Records retrieved quickly and accurately when needed               & 3.69 & Often \\
-\quad 2.5 Patients able to view, access, or receive a copy of their records  & 2.92 & Sometimes \\
-\quad \textbf{Overall Weighted Mean --- Patient Records Management}          & \textbf{3.43} & \textbf{Often} \\
+\multicolumn{3}{|l|}{\textbf{A. Patient Records Management}} \\ \hline
+\quad 2.1 Records documented immediately after each consultation             & 3.86 & Often \\ \hline
+\quad 2.2 Records stored in an organized and accessible manner               & 3.31 & Sometimes \\ \hline
+\quad 2.3 Records updated regularly to reflect current health status         & 3.38 & Sometimes \\ \hline
+\quad 2.4 Records retrieved quickly and accurately when needed               & 3.69 & Often \\ \hline
+\quad 2.5 Patients able to view, access, or receive a copy of their records  & 2.92 & Sometimes \\ \hline
+\quad \textbf{Overall Weighted Mean --- Patient Records Management}          & \textbf{3.43} & \textbf{Often} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{B. Doctor and Health Worker Scheduling}} \\
-\quad 2.6 Schedules planned and communicated in advance                       & 3.11 & Sometimes \\
-\quad 2.7 Availability clearly recorded and accessible to staff               & 3.08 & Sometimes \\
-\quad 2.8 Schedule changes updated and communicated promptly                  & 3.17 & Sometimes \\
-\quad 2.9 Backup/replacement arranged when scheduled worker is unavailable    & 3.31 & Sometimes \\
-\quad 2.10 Schedules managed to minimize conflicts/overlaps                   & 3.42 & Often \\
-\quad \textbf{Overall Weighted Mean --- Doctor Scheduling}                    & \textbf{3.22} & \textbf{Sometimes} \\
+\multicolumn{3}{|l|}{\textbf{B. Doctor and Health Worker Scheduling}} \\ \hline
+\quad 2.6 Schedules planned and communicated in advance                       & 3.11 & Sometimes \\ \hline
+\quad 2.7 Availability clearly recorded and accessible to staff               & 3.08 & Sometimes \\ \hline
+\quad 2.8 Schedule changes updated and communicated promptly                  & 3.17 & Sometimes \\ \hline
+\quad 2.9 Backup/replacement arranged when scheduled worker is unavailable    & 3.31 & Sometimes \\ \hline
+\quad 2.10 Schedules managed to minimize conflicts/overlaps                   & 3.42 & Often \\ \hline
+\quad \textbf{Overall Weighted Mean --- Doctor Scheduling}                    & \textbf{3.22} & \textbf{Sometimes} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{C. Appointment Systems}} \\
-\quad 2.11 Appointments arranged in an orderly and systematic manner          & 3.37 & Sometimes \\
-\quad 2.12 Patients informed of appointment schedules in advance             & 3.10 & Sometimes \\
-\quad 2.13 Appointment records maintained accurately to avoid double-booking  & 3.18 & Sometimes \\
-\quad 2.14 Patients attended within a reasonable waiting time                 & 3.01 & Sometimes \\
-\quad 2.15 Appointments can be booked/confirmed conveniently                  & 2.98 & Sometimes \\
-\quad \textbf{Overall Weighted Mean --- Appointment Systems}                  & \textbf{3.13} & \textbf{Sometimes} \\
+\multicolumn{3}{|l|}{\textbf{C. Appointment Systems}} \\ \hline
+\quad 2.11 Appointments arranged in an orderly and systematic manner          & 3.37 & Sometimes \\ \hline
+\quad 2.12 Patients informed of appointment schedules in advance             & 3.10 & Sometimes \\ \hline
+\quad 2.13 Appointment records maintained accurately to avoid double-booking  & 3.18 & Sometimes \\ \hline
+\quad 2.14 Patients attended within a reasonable waiting time                 & 3.01 & Sometimes \\ \hline
+\quad 2.15 Appointments can be booked/confirmed conveniently                  & 2.98 & Sometimes \\ \hline
+\quad \textbf{Overall Weighted Mean --- Appointment Systems}                  & \textbf{3.13} & \textbf{Sometimes} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1074,34 +1081,34 @@ This divergence between provider self-assessment and patient-facing experience i
 \centering
 \footnotesize\textit{Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
 \label{tab:challenges}
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{A. Patient Records Management}} \\
-\quad 3.1 Patient records are difficult to organize and manage                    & 3.20 & Sometimes \\
-\quad 3.2 Patient records are missing or incomplete                               & 2.99 & Sometimes \\
-\quad 3.3 Records are lost, damaged, or difficult to verify for accuracy          & 3.68 & Often \\
-\quad 3.4 Limited information on what health data is being recorded              & 3.25 & Sometimes \\
-\quad \textbf{Overall Weighted Mean --- Patient Records Challenges}               & \textbf{3.29} & \textbf{Sometimes} \\
+\multicolumn{3}{|l|}{\textbf{A. Patient Records Management}} \\ \hline
+\quad 3.1 Patient records are difficult to organize and manage                    & 3.20 & Sometimes \\ \hline
+\quad 3.2 Patient records are missing or incomplete                               & 2.99 & Sometimes \\ \hline
+\quad 3.3 Records are lost, damaged, or difficult to verify for accuracy          & 3.68 & Often \\ \hline
+\quad 3.4 Limited information on what health data is being recorded              & 3.25 & Sometimes \\ \hline
+\quad \textbf{Overall Weighted Mean --- Patient Records Challenges}               & \textbf{3.29} & \textbf{Sometimes} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{B. Doctor and Health Worker Scheduling}} \\
-\quad 3.5 Scheduling conflicts among doctors/health workers occur                & 3.06 & Sometimes \\
-\quad 3.6 No clear or updated record of availability                             & 3.62 & Often \\
-\quad 3.7 Health workers assigned to multiple duties simultaneously              & 3.72 & Often \\
-\quad 3.8 Schedule changes not communicated to concerned staff                    & 2.62 & Sometimes \\
-\quad \textbf{Overall Weighted Mean --- Scheduling Challenges}                    & \textbf{3.26} & \textbf{Sometimes} \\
+\multicolumn{3}{|l|}{\textbf{B. Doctor and Health Worker Scheduling}} \\ \hline
+\quad 3.5 Scheduling conflicts among doctors/health workers occur                & 3.06 & Sometimes \\ \hline
+\quad 3.6 No clear or updated record of availability                             & 3.62 & Often \\ \hline
+\quad 3.7 Health workers assigned to multiple duties simultaneously              & 3.72 & Often \\ \hline
+\quad 3.8 Schedule changes not communicated to concerned staff                    & 2.62 & Sometimes \\ \hline
+\quad \textbf{Overall Weighted Mean --- Scheduling Challenges}                    & \textbf{3.26} & \textbf{Sometimes} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{C. Appointment Systems}} \\
-\quad 3.9 Patients experience long waiting times before being attended to        & 3.40 & Sometimes \\
-\quad 3.10 Delays in processing patient appointments                             & 3.48 & Often \\
-\quad 3.11 Double-bookings or missed appointments occur                          & 3.69 & Often \\
-\quad 3.12 No organized system for tracking or confirming appointments           & 3.73 & Often \\
-\quad \textbf{Overall Weighted Mean --- Appointment Challenges}                  & \textbf{3.58} & \textbf{Often} \\
+\multicolumn{3}{|l|}{\textbf{C. Appointment Systems}} \\ \hline
+\quad 3.9 Patients experience long waiting times before being attended to        & 3.40 & Sometimes \\ \hline
+\quad 3.10 Delays in processing patient appointments                             & 3.48 & Often \\ \hline
+\quad 3.11 Double-bookings or missed appointments occur                          & 3.69 & Often \\ \hline
+\quad 3.12 No organized system for tracking or confirming appointments           & 3.73 & Often \\ \hline
+\quad \textbf{Overall Weighted Mean --- Appointment Challenges}                  & \textbf{3.58} & \textbf{Often} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1121,19 +1128,19 @@ These elevated ratings higher than the facility-only round, where the same domai
 \begin{table}[H]
 \centering
 \label{tab:proposed_features}
-\renewcommand{\arraystretch}{1.1}
+\renewcommand{\arraystretch}{1.4}
 \footnotesize\textit{Scale: 5 = Very Important (4.21--5.00), 4 = Important (3.41--4.20), 3 = Moderately Important (2.61--3.40), 2 = Slightly Important (1.81--2.60), 1 = Not Important (1.00--1.80)}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Proposed System Feature} & \textbf{WM} & \textbf{Interpretation} \\
+\textbf{Proposed System Feature} & \textbf{WM} & \textbf{Interpretation} \\ \hline
 \midrule
-4.1 Digital storage and easy retrieval of patient records           & 4.56 & Very Important \\
-4.2 Automated doctor/worker scheduling with conflict detection      & 4.52 & Very Important \\
-4.3 Online patient appointment booking                              & 4.60 & Very Important \\
-4.4 Automated appointment reminders and notifications               & 4.81 & Very Important \\
-4.5 Secure login and role-based access control                      & 4.85 & Very Important \\
+4.1 Digital storage and easy retrieval of patient records           & 4.56 & Very Important \\ \hline
+4.2 Automated doctor/worker scheduling with conflict detection      & 4.52 & Very Important \\ \hline
+4.3 Online patient appointment booking                              & 4.60 & Very Important \\ \hline
+4.4 Automated appointment reminders and notifications               & 4.81 & Very Important \\ \hline
+4.5 Secure login and role-based access control                      & 4.85 & Very Important \\ \hline
 \midrule
-\textbf{Overall Weighted Mean}                                      & \textbf{4.67} & \textbf{Very Important} \\
+\textbf{Overall Weighted Mean}                                      & \textbf{4.67} & \textbf{Very Important} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1151,34 +1158,34 @@ All five proposed features received ``Very Important'' ratings, with an overall 
 \centering
 \footnotesize\textit{Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
 \label{tab:acceptability}
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{A. Usability}} \\
-\quad 3.13 Easy to learn and navigate                          & 3.59 & Agree \\
-\quad 3.14 Complete tasks with minimal effort                  & 3.69 & Agree \\
-\quad 3.15 Instructions/prompts clear and understandable       & 3.62 & Agree \\
-\quad 3.16 Design appropriate for digital skill level          & 3.01 & Somewhat Agree \\
-\quad \textbf{Overall Weighted Mean --- Usability}              & \textbf{3.48} & \textbf{Agree} \\
+\multicolumn{3}{|l|}{\textbf{A. Usability}} \\ \hline
+\quad 3.13 Easy to learn and navigate                          & 3.59 & Agree \\ \hline
+\quad 3.14 Complete tasks with minimal effort                  & 3.69 & Agree \\ \hline
+\quad 3.15 Instructions/prompts clear and understandable       & 3.62 & Agree \\ \hline
+\quad 3.16 Design appropriate for digital skill level          & 3.01 & Somewhat Agree \\ \hline
+\quad \textbf{Overall Weighted Mean --- Usability}              & \textbf{3.48} & \textbf{Agree} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{B. Reliability}} \\
-\quad 3.17 Works consistently without errors/crashes           & 4.49 & Completely Agree \\
-\quad 3.18 Remains usable during poor connectivity              & 3.42 & Agree \\
-\quad 3.19 Available whenever needed                            & 4.05 & Agree \\
-\quad 3.20 Notifications/reminders accurate and timely          & 2.56 & Slightly Agree \\
-\quad \textbf{Overall Weighted Mean --- Reliability}            & \textbf{3.63} & \textbf{Agree} \\
+\multicolumn{3}{|l|}{\textbf{B. Reliability}} \\ \hline
+\quad 3.17 Works consistently without errors/crashes           & 4.49 & Completely Agree \\ \hline
+\quad 3.18 Remains usable during poor connectivity              & 3.42 & Agree \\ \hline
+\quad 3.19 Available whenever needed                            & 4.05 & Agree \\ \hline
+\quad 3.20 Notifications/reminders accurate and timely          & 2.56 & Slightly Agree \\ \hline
+\quad \textbf{Overall Weighted Mean --- Reliability}            & \textbf{3.63} & \textbf{Agree} \\ \hline
 \midrule
 
-\multicolumn{3}{l}{\textbf{C. Data Security}} \\
-\quad 3.21 Trust system to keep health information private     & 3.05 & Somewhat Agree \\
-\quad 3.22 Believe only authorized personnel can view records   & 4.20 & Completely Agree \\
-\quad 3.23 Comfortable providing personal information           & 2.80 & Somewhat Agree \\
-\quad 3.24 Believe system will have secure login/authentication & 4.24 & Completely Agree \\
-\quad \textbf{Overall Weighted Mean --- Data Security}          & \textbf{3.57} & \textbf{Agree} \\
+\multicolumn{3}{|l|}{\textbf{C. Data Security}} \\ \hline
+\quad 3.21 Trust system to keep health information private     & 3.05 & Somewhat Agree \\ \hline
+\quad 3.22 Believe only authorized personnel can view records   & 4.20 & Completely Agree \\ \hline
+\quad 3.23 Comfortable providing personal information           & 2.80 & Somewhat Agree \\ \hline
+\quad 3.24 Believe system will have secure login/authentication & 4.24 & Completely Agree \\ \hline
+\quad \textbf{Overall Weighted Mean --- Data Security}          & \textbf{3.57} & \textbf{Agree} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1243,32 +1250,32 @@ Overall, these findings suggest that confidence in technical security mechanisms
     \centering
     \caption{Demographic Profile of the System Evaluation}
     \label{tab:eval_demographic}
-    \begin{tabular}{lcc}
+    \begin{tabular}{|l|c|c|}
         \toprule
-        \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
+        \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\ \hline
         \midrule
-        \multicolumn{3}{l}{\textbf{Respondent Type}} \\
-        \hspace{1em} Health Facility Personnel (RHU) & 8  & 20.0\% \\
-        \hspace{1em} Rural Resident-Users            & 32 & 80.0\% \\
-        \hspace{1em} \textbf{Total}                  & \textbf{40} & \textbf{100\%} \\
-        \addlinespace
-        \multicolumn{3}{l}{\textbf{Gender}} \\
-        \hspace{1em} Male   & 9  & 22.5\% \\
-        \hspace{1em} Female & 31 & 77.5\% \\
-        \hspace{1em} \textbf{Total} & \textbf{40} & \textbf{100\%} \\
-        \addlinespace
-        \multicolumn{3}{l}{\textbf{Age}} \\
-        \hspace{1em} 18 -- 24 years old       & 11 & 27.5\% \\
-        \hspace{1em} 25 -- 34 years old       & 16 & 40.0\% \\
-        \hspace{1em} 35 -- 44 years old       & 10 & 25.0\% \\
-        \hspace{1em} 45 -- 54 years old       & 3  & 7.5\%  \\
-        \hspace{1em} 55 years old and above   & 0  & 0.0\%  \\
-        \hspace{1em} \textbf{Total}           & \textbf{40} & \textbf{100\%} \\
-        \addlinespace
-        \multicolumn{3}{l}{\textbf{Device Used}} \\
-        \hspace{1em} Laptop / Desktop & 5  & 12.5\% \\
-        \hspace{1em} Phone            & 35 & 87.5\% \\
-        \hspace{1em} \textbf{Total}   & \textbf{40} & \textbf{100\%} \\
+        \multicolumn{3}{|l|}{\textbf{Respondent Type}} \\ \hline
+        \hspace{1em} Health Facility Personnel (RHU) & 8  & 20.0\% \\ \hline
+        \hspace{1em} Rural Resident-Users            & 32 & 80.0\% \\ \hline
+        \hspace{1em} \textbf{Total}                  & \textbf{40} & \textbf{100\%} \\ \hline
+        
+        \multicolumn{3}{|l|}{\textbf{Gender}} \\ \hline
+        \hspace{1em} Male   & 9  & 22.5\% \\ \hline
+        \hspace{1em} Female & 31 & 77.5\% \\ \hline
+        \hspace{1em} \textbf{Total} & \textbf{40} & \textbf{100\%} \\ \hline
+        
+        \multicolumn{3}{|l|}{\textbf{Age}} \\ \hline
+        \hspace{1em} 18 -- 24 years old       & 11 & 27.5\% \\ \hline
+        \hspace{1em} 25 -- 34 years old       & 16 & 40.0\% \\ \hline
+        \hspace{1em} 35 -- 44 years old       & 10 & 25.0\% \\ \hline
+        \hspace{1em} 45 -- 54 years old       & 3  & 7.5\%  \\ \hline
+        \hspace{1em} 55 years old and above   & 0  & 0.0\%  \\ \hline
+        \hspace{1em} \textbf{Total}           & \textbf{40} & \textbf{100\%} \\ \hline
+        
+        \multicolumn{3}{|l|}{\textbf{Device Used}} \\ \hline
+        \hspace{1em} Laptop / Desktop & 5  & 12.5\% \\ \hline
+        \hspace{1em} Phone            & 35 & 87.5\% \\ \hline
+        \hspace{1em} \textbf{Total}   & \textbf{40} & \textbf{100\%} \\ \hline
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1279,6 +1286,9 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \begin{table}[H]
 \centering
+\let\toprule\origtoprule
+\let\midrule\origmidrule
+\let\bottomrule\origbottomrule
 \footnotesize\textit{Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
 \label{tab:functionality}
 \renewcommand{\arraystretch}{1.1}
@@ -1352,19 +1362,19 @@ Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. 
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
+\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
 \midrule
-Overall, I am satisfied with how easy it is to use this system. & 2.25 & Agree \\
-It was simple to use this system. & 2.25 & Agree \\
-I was able to complete the tasks quickly using this system. & 3.08 & Somewhat Agree \\
-I felt comfortable using this system. & 3.90 & Neutral \\
-It was easy to learn to use this system. & 2.00 & Agree \\
-I believe I could become productive quickly using this system. & 2.63 & Agree \\
+Overall, I am satisfied with how easy it is to use this system. & 2.25 & Agree \\ \hline
+It was simple to use this system. & 2.25 & Agree \\ \hline
+I was able to complete the tasks quickly using this system. & 3.08 & Somewhat Agree \\ \hline
+I felt comfortable using this system. & 3.90 & Neutral \\ \hline
+It was easy to learn to use this system. & 2.00 & Agree \\ \hline
+I believe I could become productive quickly using this system. & 2.63 & Agree \\ \hline
 \midrule
-\textbf{Category Mean} & \textbf{2.68} & \textbf{Agree} \\
+\textbf{Category Mean} & \textbf{2.68} & \textbf{Agree} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1381,19 +1391,19 @@ Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Qualit
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
+\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
 \midrule
-The system gave error messages that clearly told me how to fix problems. & 3.58 & Neutral \\
-Whenever I made a mistake, I could recover easily and quickly. & 2.25 & Agree \\
-The information provided with this system was clear. & 2.55 & Agree \\
-It was easy to find the information I needed. & 3.15 & Somewhat Agree \\
-The information helped me complete the tasks. & 2.70 & Agree \\
-The organization of information on the screens was clear. & 3.88 & Neutral \\
+The system gave error messages that clearly told me how to fix problems. & 3.58 & Neutral \\ \hline
+Whenever I made a mistake, I could recover easily and quickly. & 2.25 & Agree \\ \hline
+The information provided with this system was clear. & 2.55 & Agree \\ \hline
+It was easy to find the information I needed. & 3.15 & Somewhat Agree \\ \hline
+The information helped me complete the tasks. & 2.70 & Agree \\ \hline
+The organization of information on the screens was clear. & 3.88 & Neutral \\ \hline
 \midrule
-\textbf{Category Mean} & \textbf{3.02} & \textbf{Somewhat Agree} \\
+\textbf{Category Mean} & \textbf{3.02} & \textbf{Somewhat Agree} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1410,17 +1420,17 @@ Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. T
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
+\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
 \midrule
-The interface of this system was pleasant. & 2.52 & Agree \\
-I liked using the interface of this system. & 3.25 & Somewhat Agree \\
-This system has all the functions and capabilities I expect it to have. & 2.85 & Somewhat Agree \\
-Overall, I am satisfied with this system. & 1.98 & Agree \\
+The interface of this system was pleasant. & 2.52 & Agree \\ \hline
+I liked using the interface of this system. & 3.25 & Somewhat Agree \\ \hline
+This system has all the functions and capabilities I expect it to have. & 2.85 & Somewhat Agree \\ \hline
+Overall, I am satisfied with this system. & 1.98 & Agree \\ \hline
 \midrule
-\textbf{Category Mean} & \textbf{2.87} & \textbf{Somewhat Agree} \\
+\textbf{Category Mean} & \textbf{2.87} & \textbf{Somewhat Agree} \\ \hline
 \bottomrule
 \end{tabular}
 
@@ -1437,16 +1447,16 @@ Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
 \toprule
-\textbf{Category} & \textbf{Mean} & \textbf{Interpretation} \\
+\textbf{Category} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
 \midrule
-System Usefulness & 2.68 & Agree \\
-Information Quality & 3.02 & Somewhat Agree \\
-Interface Quality & 2.87 & Somewhat Agree \\
+System Usefulness & 2.68 & Agree \\ \hline
+Information Quality & 3.02 & Somewhat Agree \\ \hline
+Interface Quality & 2.87 & Somewhat Agree \\ \hline
 \midrule
-\textbf{Overall Mean} & \textbf{2.80} & \textbf{Somewhat Agree} \\
+\textbf{Overall Mean} & \textbf{2.80} & \textbf{Somewhat Agree} \\ \hline
 \bottomrule
 \end{tabular}
 
