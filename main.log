@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  16 DEC 2026 16:14
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  16 DEC 2026 16:28
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -841,45 +841,45 @@ Overfull \hbox (11.89296pt too wide) in paragraph at lines 971--971
 
 [28
 
-] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42] [43] [44] [45]
-Overfull \hbox (8.9393pt too wide) in paragraph at lines 1511--1511
+] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42] [43]
+Overfull \hbox (8.9393pt too wide) in paragraph at lines 1499--1499
 []\TU/lmr/m/n/12 R. S. Domingo, A. B. Santos, and L. M. Reyes. “Offline capabilities in telemedicine
  []
 
-[46
+[44
 
 
-] [47]
-Overfull \hbox (2.12354pt too wide) in paragraph at lines 1511--1511
+] [45]
+Overfull \hbox (2.12354pt too wide) in paragraph at lines 1499--1499
 []\TU/lmr/m/n/12 J. Adler-Milstein and E. Pfeifer. “Pre-pandemic assessment: A decade of progress
  []
 
-[48]
-Overfull \hbox (3.02066pt too wide) in paragraph at lines 1511--1511
+[46]
+Overfull \hbox (3.02066pt too wide) in paragraph at lines 1499--1499
 \TU/lmr/m/it/12 HEALTH \TU/lmr/m/n/12 10 (2024), p. 20552076231224605. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
-[49]
-Overfull \hbox (3.63152pt too wide) in paragraph at lines 1511--1511
+[47]
+Overfull \hbox (3.63152pt too wide) in paragraph at lines 1499--1499
 [][][][][] [] [] [] [] [][] [][][] [] [][] [] [][][][] [] [][][][][][][][][][][][] [][] [][][][][][] [][] [][][][][][][][][][] [][] [][][][][][][][][][][][]$\TU/lmr/m/n/12 .
  []
 
 
-Overfull \hbox (1.92067pt too wide) in paragraph at lines 1511--1511
+Overfull \hbox (1.92067pt too wide) in paragraph at lines 1499--1499
 \TU/lmr/m/it/12 Computer Interaction \TU/lmr/m/n/12 7.1 (1995), pp. 57–78. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
 
-Overfull \hbox (2.85284pt too wide) in paragraph at lines 1511--1511
+Overfull \hbox (2.85284pt too wide) in paragraph at lines 1499--1499
 \TU/lmr/m/n/12 MAiBest project”. In: \TU/lmr/m/it/12 Implementation Science Communications \TU/lmr/m/n/12 5.1 (2024), p. 74.
  []
 
 
-Overfull \hbox (1.95953pt too wide) in paragraph at lines 1511--1511
+Overfull \hbox (1.95953pt too wide) in paragraph at lines 1499--1499
 \TU/lmr/m/it/12 gional Development Plan 2023–2028\TU/lmr/m/n/12 . $[][][][][] [] [] [] [][][][] [] [][][] [] [][] [] [][][][][] [][] [][][][][][][][] [][]
  []
 
-[50] [51]
+[48] [49]
 \cvphotosize=\skip147
 \cvsectabove=\skip148
 \cvruleoffset=\skip149
@@ -897,36 +897,36 @@ Overfull \hbox (1.95953pt too wide) in paragraph at lines 1511--1511
 File: Nica Pic.jpeg Graphic file (type bmp)
 <Nica Pic.jpeg>
 
-Underfull \hbox (badness 10000) in paragraph at lines 1645--1646
+Underfull \hbox (badness 10000) in paragraph at lines 1633--1634
 []\TU/lmr/m/n/12 Dedicated and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1647--1648
+Underfull \hbox (badness 10000) in paragraph at lines 1635--1636
 []\TU/lmr/m/n/12 Collaboration and
  []
 
-[52
+[50
 
 
 ]
 File: EJ Pic.jpeg Graphic file (type bmp)
 <EJ Pic.jpeg>
- [53
+ [51
 
 ]
 File: Ian Pic.jpeg Graphic file (type bmp)
 <Ian Pic.jpeg>
- [54
+ [52
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1770--1770
+Underfull \hbox (badness 10000) in paragraph at lines 1758--1758
 []\TU/lmr/bx/n/20 KRISTINE CARLA I.
  []
 
 File: Karla Pic.jpeg Graphic file (type bmp)
 <Karla Pic.jpeg>
-[55
+[53
 
 ]
 \c@appxgroup=\count455
@@ -935,7 +935,7 @@ File: 1.jpg Graphic file (type bmp)
 <1.jpg>
 File: 2.jpg Graphic file (type bmp)
 <2.jpg>
- [56
+ [54
 
 
 ]
@@ -943,36 +943,36 @@ File: 3.jpg Graphic file (type bmp)
 <3.jpg>
 File: 4.jpg Graphic file (type bmp)
 <4.jpg>
- [57] [58]
+ [55] [56]
 File: 1 survey(2).png Graphic file (type bmp)
 <1 survey(2).png>
 File: 2 survey(3).png Graphic file (type bmp)
 <2 survey(3).png>
- [59]
+ [57]
 File: 3 survey(4).png Graphic file (type bmp)
 <3 survey(4).png>
- [60]
+ [58]
 File: 4 survey(5).png Graphic file (type bmp)
 <4 survey(5).png>
- [61]
+ [59]
 File: 5 survey(6).png Graphic file (type bmp)
 <5 survey(6).png>
- [62] [63]
+ [60] [61]
 File: 12.jpg Graphic file (type bmp)
 <12.jpg>
 File: 13.jpg Graphic file (type bmp)
 <13.jpg>
- [64] [65]
+ [62] [63]
 File: functionality.png Graphic file (type bmp)
 <functionality.png>
 File: functionality2.png Graphic file (type bmp)
 <functionality2.png>
- [66] [67]
+ [64] [65]
 File: System Usefulness.png Graphic file (type bmp)
 <System Usefulness.png>
 File: System Usefulness2.png Graphic file (type bmp)
 <System Usefulness2.png>
- [68] [69]
+ [66] [67]
 File: health 1.jpg Graphic file (type bmp)
 <health 1.jpg>
 File: health 2.jpg Graphic file (type bmp)
@@ -981,7 +981,7 @@ File: health 3.jpg Graphic file (type bmp)
 <health 3.jpg>
 File: health 4.jpg Graphic file (type bmp)
 <health 4.jpg>
- [70] [71] (main.aux)
+ [68] [69] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -991,12 +991,12 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 17733 strings out of 402807
- 366577 string characters out of 5443272
- 1267661 words of memory out of 5000000
- 46414 multiletter control sequences out of 15000+600000
+ 17730 strings out of 402807
+ 366524 string characters out of 5443272
+ 1267569 words of memory out of 5000000
+ 46411 multiletter control sequences out of 15000+600000
  635797 words of font info for 95 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  75i,12n,80p,1493b,4932s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.xdv (82 pages, 1284596 bytes).
+Output written on main.xdv (80 pages, 1246104 bytes).
