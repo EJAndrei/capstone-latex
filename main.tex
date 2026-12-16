@@ -21,9 +21,6 @@
 \let\origtoprule\toprule
 \let\origmidrule\midrule
 \let\origbottomrule\bottomrule
-\renewcommand{\toprule}{\hline}
-\renewcommand{\midrule}{}
-\renewcommand{\bottomrule}{}
 \renewcommand{\arraystretch}{1.4}
 \usepackage{caption}  % For proper spacing between caption and table
 \usepackage{array}
@@ -49,7 +46,7 @@
 \captionsetup[table]{
   labelsep=newline,
   labelfont=bf,
-  textfont=normalfont,
+  textfont=it,
   justification=raggedright,
   singlelinecheck=false,
   aboveskip=4pt,
@@ -696,15 +693,15 @@ frequency of each response, the weighted mean was calculated using this formula:
     \label{tab:likert_acceptability}
     \small
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{|c|l|l|l|l|}
+    \begin{tabular}{cllll}
         \toprule
-        \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\ \hline
+        \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\
         \midrule
-        4.21--5.00 & Completely Agree & Highly Usable      & Highly Reliable      & Highly Secure \\ \hline
-        3.41--4.20 & Agree            & Usable             & Reliable             & Secure \\ \hline
-        2.61--3.40 & Somewhat Agree   & Moderately Usable  & Moderately Reliable  & Moderately Secure \\ \hline
-        1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\ \hline
-        1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\ \hline
+        4.21--5.00 & Completely Agree & Highly Usable      & Highly Reliable      & Highly Secure \\
+        3.41--4.20 & Agree            & Usable             & Reliable             & Secure \\
+        2.61--3.40 & Somewhat Agree   & Moderately Usable  & Moderately Reliable  & Moderately Secure \\
+        1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\
+        1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -713,15 +710,15 @@ frequency of each response, the weighted mean was calculated using this formula:
     \centering
     \caption{Likert Scale for Frequency of Occurrence}
     \label{tab:likert_frequency}
-    \begin{tabular}{|c|c|}
+    \begin{tabular}{cc}
         \toprule
-        \textbf{Range} & \textbf{Verbal Rating} \\ \hline
+        \textbf{Range} & \textbf{Verbal Rating} \\
         \midrule
-        4.21--5.00 & Always \\ \hline
-        3.41--4.20 & Often \\ \hline
-        2.61--3.40 & Sometimes \\ \hline
-        1.81--2.60 & Rarely \\ \hline
-        1.00--1.80 & Never \\ \hline
+        4.21--5.00 & Always \\
+        3.41--4.20 & Often \\
+        2.61--3.40 & Sometimes \\
+        1.81--2.60 & Rarely \\
+        1.00--1.80 & Never \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -730,15 +727,15 @@ frequency of each response, the weighted mean was calculated using this formula:
     \centering
     \caption{Likert Scale for Functionality}
     \label{tab:likert_functionality}
-    \begin{tabular}{|c|c|}
+    \begin{tabular}{cc}
         \toprule
-        \textbf{Range} & \textbf{Verbal Rating} \\ \hline
+        \textbf{Range} & \textbf{Verbal Rating} \\
         \midrule
-        4.21--5.00 & Very Functional \\ \hline
-        3.41--4.20 & Functional \\ \hline
-        2.61--3.40 & Moderately Functional \\ \hline
-        1.81--2.60 & Slightly Functional \\ \hline
-        1.00--1.80 & Not Functional \\ \hline
+        4.21--5.00 & Very Functional \\
+        3.41--4.20 & Functional \\
+        2.61--3.40 & Moderately Functional \\
+        1.81--2.60 & Slightly Functional \\
+        1.00--1.80 & Not Functional \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -749,17 +746,17 @@ frequency of each response, the weighted mean was calculated using this formula:
     \centering
     \caption{PSSUQ Scale Range}
     \label{tab:pssuq_scale}
-    \begin{tabular}{|c|c|l|}
+    \begin{tabular}{ccl}
         \toprule
-        \textbf{Scale} & \textbf{Range} & \textbf{Interpretation} \\ \hline
+        \textbf{Scale} & \textbf{Range} & \textbf{Interpretation} \\
         \midrule
-        1 & 1.00--1.85 & Strongly Agree \\ \hline
-        2 & 1.86--2.71 & Agree \\ \hline
-        3 & 2.72--3.57 & Somewhat Agree \\ \hline
-        4 & 3.58--4.42 & Neutral \\ \hline
-        5 & 4.43--5.28 & Somewhat Disagree \\ \hline
-        6 & 5.29--6.14 & Disagree \\ \hline
-        7 & 6.15--7.00 & Strongly Disagree \\ \hline
+        1 & 1.00--1.85 & Strongly Agree \\
+        2 & 1.86--2.71 & Agree \\
+        3 & 2.72--3.57 & Somewhat Agree \\
+        4 & 3.58--4.42 & Neutral \\
+        5 & 4.43--5.28 & Somewhat Disagree \\
+        6 & 5.29--6.14 & Disagree \\
+        7 & 6.15--7.00 & Strongly Disagree \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -770,14 +767,14 @@ Table~\ref{tab:pssuq_norms} presents the standardized scale norms for the PSSUQ,
     \centering
     \caption{PSSUQ Scale Norms and Confidence Intervals}
     \label{tab:pssuq_norms}
-    \begin{tabular}{|l|c|c|}
+    \begin{tabular}{lcc}
         \toprule
-        \textbf{PSSUQ Scale} & \textbf{Mean Score Norms} & \textbf{99\% Confidence Interval} \\ \hline
+        \textbf{PSSUQ Scale} & \textbf{Mean Score Norms} & \textbf{99\% Confidence Interval} \\
         \midrule
-        System Usefulness   & 2.80 & 2.62 -- 3.02 \\ \hline
-        Information Quality & 3.02 & 2.57 -- 3.02 \\ \hline
-        Interface Quality   & 2.49 & 2.79 -- 3.24 \\ \hline
-        Overall             & 2.82 & 2.28 -- 2.71 \\ \hline
+        System Usefulness   & 2.80 & 2.62 -- 3.02 \\
+        Information Quality & 3.02 & 2.57 -- 3.02 \\
+        Interface Quality   & 2.49 & 2.79 -- 3.24 \\
+        Overall             & 2.82 & 2.28 -- 2.71 \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -868,7 +865,7 @@ The Context Diagram shows the entire data flow of the E-Health for All Telemedic
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{DFD Level 0}
     \label{fig:dfd_level0}
-    \makebox[\textwidth][c]{\includegraphics[width=1.3\textwidth,height=0.92\textheight,keepaspectratio]{dfd_level0}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.92\textheight,keepaspectratio]{dfd_level0}}
 \end{figure}
 Figure~\ref{fig:dfd_level0} illustrates the context diagram, showing the data exchanged between the system and its four external entities: the patient, doctor, BHW, and admin.
 \subsubsection{DFD Level 1}
@@ -880,7 +877,7 @@ The DFD Level 1 data flow diagram further breaks down the system into its main f
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{DFD Level 1}
     \label{fig:dfd_level1}
-    \makebox[\textwidth][c]{\includegraphics[width=1.25\textwidth,height=0.66\textheight,keepaspectratio]{new update dfd level 1.jpg}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.66\textheight,keepaspectratio]{new update dfd level 1.jpg}}
 \end{figure}
 Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.
 \clearpage
@@ -895,7 +892,7 @@ The ERD visualizes each entity within the database design of the system, which i
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Entity Relationship Diagram}
     \label{fig:erd}
-    \makebox[\textwidth][c]{\includegraphics[width=1.1\textwidth,height=0.70\textheight,keepaspectratio]{User-DrivenHealthcare}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{User-DrivenHealthcare}}
 \end{figure}
 Figure~\ref{fig:erd} illustrates the nine database entities and the primary and foreign keys that link them.
 
@@ -907,12 +904,12 @@ The Data Schema presents the complete database structure of the E-Health for All
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Data Schema}
     \label{fig:dataschema}
-    \makebox[\textwidth][c]{\includegraphics[width=1.3\textwidth,height=0.86\textheight,keepaspectratio]{new data schema.jpeg}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{new data schema.jpeg}}
 \end{figure}
 Figure~\ref{fig:dataschema} presents the database tables with their fields, data types, and constraints, which expand the ERD into its technical structure.
 \clearpage
 
-\subsection{System Architecture}	
+\section{System Architecture}	
 
 \indent The E-Health for All Telemedicine System architecture, shown in Figure 5, connects three stakeholder groups healthcare providers, rural residents, and system administrators through a layered structure spanning user devices, connectivity, application services, integration, and data storage. The system is built around three core components in the Application Layer: (1) a web-based platform for healthcare providers, offering secure login, patient records management, clinical documentation, and digital prescription and certificate generation; (2) a mobile application for rural residents, enabling appointment scheduling through a color-coded availability calendar, medical record access, pop-up-notified video consultations with an in-call chat box and status-tagged call history, conditional professional-fee display, SMS reminders, health education content, and emergency contacts; and (3) a doctor and health worker scheduling system, maintaining provider profiles including specializations, availability, and consultation details 
 
@@ -967,54 +964,55 @@ These demographics align with the Task--Technology Fit (TTF) theory's premise th
 \centering
 \small
 \renewcommand{\arraystretch}{1.15}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\ \hline
-
-\multicolumn{3}{|l|}{\textbf{Respondent Type}} \\ \hline
-\quad Health Facility & 13 & 13.98\% \\ \hline
-\quad Resident & 80 & 86.02\% \\ \hline
-\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
-
-\multicolumn{3}{|l|}{\textbf{A. Sex}} \\ \hline
-\quad Female & 54 & 58.06\% \\ \hline
-\quad Male & 39 & 41.94\% \\ \hline
-\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
-
-\multicolumn{3}{|l|}{\textbf{B. Age Bracket}} \\ \hline
-\quad Below 25 years old & 10 & 10.75\% \\ \hline
-\quad 25--34 years old & 25 & 26.88\% \\ \hline
-\quad 35--44 years old & 39 & 41.94\% \\ \hline
-\quad 45--59 years old & 17 & 18.28\% \\ \hline
-\quad 65 years old and above & 2 & 2.15\% \\ \hline
-\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
-
-\multicolumn{3}{|l|}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\ \hline
-\quad Once at a time & 11 & 11.83\% \\ \hline
-\quad 2--3 times & 33 & 35.48\% \\ \hline
-\quad 4--6 times & 34 & 36.56\% \\ \hline
-\quad More than 6 times & 15 & 16.13\% \\ \hline
-\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
-
-\multicolumn{3}{|l|}{\textbf{D. Access to Mobile Data and Internet}} \\ \hline
-\quad Yes, I own a smartphone with mobile data & 48 & 51.61\% \\ \hline
-\quad Yes, but I rely on Wi-Fi/shared data & 37 & 39.78\% \\ \hline
-\quad No personal smartphone & 8 & 8.60\% \\ \hline
-\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
-
-\multicolumn{3}{|l|}{\textbf{E. Travel Time to RHU}} \\ \hline
-\quad Less than 15 mins & 25 & 26.88\% \\ \hline
-\quad 15--30 mins & 39 & 41.94\% \\ \hline
-\quad 30--60 mins & 13 & 13.98\% \\ \hline
-\quad More than 1 hour & 16 & 17.20\% \\ \hline
-\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
+\midrule
+\multicolumn{3}{l}{\textbf{Respondent Type}} \\
+\quad Health Facility & 13 & 13.98\% \\
+\quad Resident & 80 & 86.02\% \\
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{A. Sex}} \\
+\quad Female & 54 & 58.06\% \\
+\quad Male & 39 & 41.94\% \\
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{B. Age Bracket}} \\
+\quad Below 25 years old & 10 & 10.75\% \\
+\quad 25--34 years old & 25 & 26.88\% \\
+\quad 35--44 years old & 39 & 41.94\% \\
+\quad 45--59 years old & 17 & 18.28\% \\
+\quad 65 years old and above & 2 & 2.15\% \\
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\
+\quad Once at a time & 11 & 11.83\% \\
+\quad 2--3 times & 33 & 35.48\% \\
+\quad 4--6 times & 34 & 36.56\% \\
+\quad More than 6 times & 15 & 16.13\% \\
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{D. Access to Mobile Data and Internet}} \\
+\quad Yes, I own a smartphone with mobile data & 48 & 51.61\% \\
+\quad Yes, but I rely on Wi-Fi/shared data & 37 & 39.78\% \\
+\quad No personal smartphone & 8 & 8.60\% \\
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{E. Travel Time to RHU}} \\
+\quad Less than 15 mins & 25 & 26.88\% \\
+\quad 15--30 mins & 39 & 41.94\% \\
+\quad 30--60 mins & 13 & 13.98\% \\
+\quad More than 1 hour & 16 & 17.20\% \\
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
 \caption{Demographic Profile of Survey Respondents}
 \label{tab:demographic_profile}
 \end{table}
-% The respondents were predominantly female (92.3\%), consistent with the largely female composition of community health workforces in Panicuason. The majority were aged 35--44 (46.2\%), indicating a relatively young and potentially technology-receptive group. In terms of work experience, most respondents had 10 years or more of service (61.54\%), followed by those with 4--6 years (30.77\%), while only a small proportion had 1--3 years (7.69\%) and none fell within the 7--9 year range. This suggests that the respondents generally possess substantial professional experience, enabling them to provide informed and reliable assessments of current operational practices. These demographics align with the Task--Technology Fit (TTF) theory's premise that technology adoption is influenced by users' experiential familiarity with their work tasks \cite{ref53}.
+
 \clearpage
 \section{Current Practices of Rural Healthcare Providers}
 
@@ -1024,15 +1022,18 @@ Table~\ref{tab:cp_records} to~\ref{tab:cp_appt} presents the weighted mean score
 \centering
 \caption{Current Practices in terms of Patient Records Management}
 \label{tab:cp_records}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-1. Records documented immediately after each consultation & 3.86 & Often \\ \hline
-2. Records stored in an organized and accessible manner & 3.31 & Sometimes \\ \hline
-3. Records updated regularly to reflect current health status & 3.38 & Sometimes \\ \hline
-4. Records retrieved quickly and accurately when needed & 3.69 & Often \\ \hline
-5. Patients able to view, access, or receive a copy of their records & 2.92 & Sometimes \\ \hline
-\textbf{Overall Weighted Mean --- Patient Records Management} & \textbf{3.43} & \textbf{Often} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+1. Records documented immediately after each consultation & 3.86 & Often \\
+2. Records stored in an organized and accessible manner & 3.31 & Sometimes \\
+3. Records updated regularly to reflect current health status & 3.38 & Sometimes \\
+4. Records retrieved quickly and accurately when needed & 3.69 & Often \\
+5. Patients able to view, access, or receive a copy of their records & 2.92 & Sometimes \\
+\midrule
+\textbf{Overall Weighted Mean --- Patient Records Management} & \textbf{3.43} & \textbf{Often} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1045,15 +1046,18 @@ Patient records management remains the strongest domain (WM = 3.43, Often). Reco
 \centering
 \caption{Current Practices in terms of Doctor and Health Worker Scheduling}
 \label{tab:cp_sched}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-6. Schedules planned and communicated in advance & 3.11 & Sometimes \\ \hline
-7. Availability clearly recorded and accessible to staff & 3.08 & Sometimes \\ \hline
-8. Schedule changes updated and communicated promptly & 3.17 & Sometimes \\ \hline
-9. Backup/replacement arranged when scheduled worker is unavailable & 3.31 & Sometimes \\ \hline
-10. Schedules managed to minimize conflicts/overlaps & 3.42 & Often \\ \hline
-\textbf{Overall Weighted Mean --- Doctor and Health Worker Scheduling} & \textbf{3.22} & \textbf{Sometimes} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+6. Schedules planned and communicated in advance & 3.11 & Sometimes \\
+7. Availability clearly recorded and accessible to staff & 3.08 & Sometimes \\
+8. Schedule changes updated and communicated promptly & 3.17 & Sometimes \\
+9. Backup/replacement arranged when scheduled worker is unavailable & 3.31 & Sometimes \\
+10. Schedules managed to minimize conflicts/overlaps & 3.42 & Often \\
+\midrule
+\textbf{Overall Weighted Mean --- Doctor and Health Worker Scheduling} & \textbf{3.22} & \textbf{Sometimes} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1066,15 +1070,18 @@ Doctor and health worker scheduling was practiced only ``Sometimes'' (WM = 3.22)
 \centering
 \caption{Current Practices in terms of Appointment Systems}
 \label{tab:cp_appt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-11. Appointments arranged in an orderly and systematic manner & 3.37 & Sometimes \\ \hline
-12. Patients informed of appointment schedules in advance & 3.10 & Sometimes \\ \hline
-13. Appointment records maintained accurately to avoid double-booking & 3.18 & Sometimes \\ \hline
-14. Patients attended within a reasonable waiting time & 3.01 & Sometimes \\ \hline
-15. Appointments can be booked/confirmed conveniently & 2.98 & Sometimes \\ \hline
-\textbf{Overall Weighted Mean --- Appointment Systems} & \textbf{3.13} & \textbf{Sometimes} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+11. Appointments arranged in an orderly and systematic manner & 3.37 & Sometimes \\
+12. Patients informed of appointment schedules in advance & 3.10 & Sometimes \\
+13. Appointment records maintained accurately to avoid double-booking & 3.18 & Sometimes \\
+14. Patients attended within a reasonable waiting time & 3.01 & Sometimes \\
+15. Appointments can be booked/confirmed conveniently & 2.98 & Sometimes \\
+\midrule
+\textbf{Overall Weighted Mean --- Appointment Systems} & \textbf{3.13} & \textbf{Sometimes} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1084,51 +1091,7 @@ Doctor and health worker scheduling was practiced only ``Sometimes'' (WM = 3.22)
 Appointment systems were practiced ``Sometimes'' (WM = 3.13). The lowest-rated indicator was the convenience of booking or confirming appointments (Item 15, WM = 2.98, Sometimes), followed closely by patients being attended to within a reasonable waiting time (Item 14, WM = 3.01, Sometimes). The highest-rated indicator was appointments being arranged in an orderly and systematic manner (Item 11, WM = 3.37, Sometimes). This suggests that although appointments are generally arranged in an orderly way, respondents still find booking or confirming them inconvenient and experience delays before being attended to.
 
 This divergence between provider self-assessment and patient-facing experience is consistent with provider-patient perception gap literature, and reinforces the Task--Technology Fit \cite{ref55} rationale for the proposed system: a digital platform must not only support staff workflows but close the visibility gap that residents currently experience regarding their own records, worker availability, and appointment status.
-\begin{table}[H]
-\centering
-\footnotesize\textit{Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
-\label{tab:current_practices}
-\renewcommand{\arraystretch}{1.4}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\toprule
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-\midrule
-
-\multicolumn{3}{|l|}{\textbf{A. Patient Records Management}} \\ \hline
-\quad 2.1 Records documented immediately after each consultation             & 3.86 & Often \\ \hline
-\quad 2.2 Records stored in an organized and accessible manner               & 3.31 & Sometimes \\ \hline
-\quad 2.3 Records updated regularly to reflect current health status         & 3.38 & Sometimes \\ \hline
-\quad 2.4 Records retrieved quickly and accurately when needed               & 3.69 & Often \\ \hline
-\quad 2.5 Patients able to view, access, or receive a copy of their records  & 2.92 & Sometimes \\ \hline
-\quad \textbf{Overall Weighted Mean --- Patient Records Management}          & \textbf{3.43} & \textbf{Often} \\ \hline
-\midrule
-
-\multicolumn{3}{|l|}{\textbf{B. Doctor and Health Worker Scheduling}} \\ \hline
-\quad 2.6 Schedules planned and communicated in advance                       & 3.11 & Sometimes \\ \hline
-\quad 2.7 Availability clearly recorded and accessible to staff               & 3.08 & Sometimes \\ \hline
-\quad 2.8 Schedule changes updated and communicated promptly                  & 3.17 & Sometimes \\ \hline
-\quad 2.9 Backup/replacement arranged when scheduled worker is unavailable    & 3.31 & Sometimes \\ \hline
-\quad 2.10 Schedules managed to minimize conflicts/overlaps                   & 3.42 & Often \\ \hline
-\quad \textbf{Overall Weighted Mean --- Doctor Scheduling}                    & \textbf{3.22} & \textbf{Sometimes} \\ \hline
-\midrule
-
-\multicolumn{3}{|l|}{\textbf{C. Appointment Systems}} \\ \hline
-\quad 2.11 Appointments arranged in an orderly and systematic manner          & 3.37 & Sometimes \\ \hline
-\quad 2.12 Patients informed of appointment schedules in advance             & 3.10 & Sometimes \\ \hline
-\quad 2.13 Appointment records maintained accurately to avoid double-booking  & 3.18 & Sometimes \\ \hline
-\quad 2.14 Patients attended within a reasonable waiting time                 & 3.01 & Sometimes \\ \hline
-\quad 2.15 Appointments can be booked/confirmed conveniently                  & 2.98 & Sometimes \\ \hline
-\quad \textbf{Overall Weighted Mean --- Appointment Systems}                  & \textbf{3.13} & \textbf{Sometimes} \\ \hline
-\bottomrule
-\end{tabular}
-
-\vspace{4pt}
-\caption{Current Practices of Rural Healthcare Providers}
-\end{table}
-
-% Scheduling challenges averaged 3.26 (Sometimes overall), with the lack of a clear or updated availability record including uncommunicated changes scoring highest at 3.62 (Often), followed closely by health workers being assigned to multiple duties simultaneously at 3.72 (Often). This aligns with Mendoza, Cruz, and Santos \cite{ref28}, who found that the absence of a centralized scheduling system in Philippine rural health units contributes to coordination failures, particularly during peak consultation periods. Appointment system challenges averaged 3.58 (Often) the most severe domain in the combined results with the absence of an organized tracking system (WM = 3.73) and double-bookings or missed appointments without notice (WM = 3.69) as the most persistent issues. Del Rosario \cite{ref50} similarly found that the lack of digital appointment management in Philippine rural health centers contributes significantly to extended waiting times and patient dissatisfaction, a pattern reflected here in the elevated rating for long waiting times before being attended to (WM = 3.40).
-
-% These elevated ratings higher than the facility-only round, where the same domains averaged only ``Sometimes'' indicate that rural resident-users experience appointment-related breakdowns more acutely than facility staff report experiencing them from their own operational vantage point. This gap between provider self-assessment and patient-facing experience reinforces that the challenges are not merely occasional lapses but a recurring pattern of inefficiency that compounds over time, particularly in the appointment and scheduling domains. These findings validate the need for a digital solution that addresses record organization, scheduling conflict detection, appointment tracking, and automated reminders all of which are core features of the proposed E-Health for All system.
+\clearpage
 \section{Challenges Encountered in the Current System}
 
 Table~\ref{tab:ch_records} to~\ref{tab:ch_appt} presents the weighted mean scores for each challenge indicator.
@@ -1137,34 +1100,40 @@ Table~\ref{tab:ch_records} to~\ref{tab:ch_appt} presents the weighted mean score
 \centering
 \caption{Challenges in Patient Records Management}
 \label{tab:ch_records}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-1. Patient records are difficult to organize and manage & 3.20 & Sometimes \\ \hline
-2. Patient records are missing or incomplete & 2.99 & Sometimes \\ \hline
-3. Records are lost, damaged, or difficult to verify for accuracy & 3.68 & Often \\ \hline
-4. Limited information on what health data is being recorded & 3.25 & Sometimes \\ \hline
-\textbf{Overall Weighted Mean --- Patient Records Challenges} & \textbf{3.29} & \textbf{Sometimes} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+1. Patient records are difficult to organize and manage & 3.20 & Sometimes \\
+2. Patient records are missing or incomplete & 2.99 & Sometimes \\
+3. Records are lost, damaged, or difficult to verify for accuracy & 3.68 & Often \\
+4. Limited information on what health data is being recorded & 3.25 & Sometimes \\
+\midrule
+\textbf{Overall Weighted Mean --- Patient Records Challenges} & \textbf{3.29} & \textbf{Sometimes} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
 \end{table}
 
-Patient records management challenges were rated ``Sometimes'' overall (WM = 3.29). The most frequent challenge was records being lost, damaged, or difficult to verify for accuracy (Item 3, WM = 3.68, Often). It was followed by limited information on what health data is being recorded (Item 4, WM = 3.25) and difficulty in organizing and managing patient records (Item 1, WM = 3.20). Records being missing or incomplete was rated lowest (Item 2, WM = 2.99). This suggests that the main weakness is the reliability and traceability of stored records rather than their absence, which is consistent \cite{REPLACE_ME}, who found that paper-based record systems in rural health facilities are susceptible to organizational lapses due to high patient volumes and limited administrative staffing.
+Patient records management challenges were rated ``Sometimes'' overall (WM = 3.29). The most frequent challenge was records being lost, damaged, or difficult to verify for accuracy (Item 3, WM = 3.68, Often). It was followed by limited information on what health data is being recorded (Item 4, WM = 3.25) and difficulty in organizing and managing patient records (Item 1, WM = 3.20). Records being missing or incomplete was rated lowest (Item 2, WM = 2.99). This suggests that the main weakness is the reliability and traceability of stored records rather than their absence, which is consistent \cite{ref16}, who found that paper-based record systems in rural health facilities are susceptible to organizational lapses due to high patient volumes and limited administrative staffing.
 
 \begin{table}[H]
 \centering
 \caption{Challenges in Doctor and Health Worker Scheduling}
 \label{tab:ch_sched}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-5. Scheduling conflicts among doctors/health workers occur & 3.06 & Sometimes \\ \hline
-6. No clear or updated record of availability & 3.62 & Often \\ \hline
-7. Health workers assigned to multiple duties simultaneously & 3.72 & Often \\ \hline
-8. Schedule changes not communicated to concerned staff & 2.62 & Sometimes \\ \hline
-\textbf{Overall Weighted Mean --- Scheduling Challenges} & \textbf{3.26} & \textbf{Sometimes} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+5. Scheduling conflicts among doctors/health workers occur & 3.06 & Sometimes \\
+6. No clear or updated record of availability & 3.62 & Often \\
+7. Health workers assigned to multiple duties simultaneously & 3.72 & Often \\
+8. Schedule changes not communicated to concerned staff & 2.62 & Sometimes \\
+\midrule
+\textbf{Overall Weighted Mean --- Scheduling Challenges} & \textbf{3.26} & \textbf{Sometimes} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1172,19 +1141,21 @@ Patient records management challenges were rated ``Sometimes'' overall (WM = 3.2
 \end{table}
 
 Doctor and Health Worker Scheduling challenges averaged 3.26 (Sometimes overall), with the lack of a clear or updated availability record including uncommunicated changes scoring highest at 3.62 (Often), followed closely by health workers being assigned to multiple duties simultaneously at 3.72 (Often). This aligns with \cite{ref28}, who found that the absence of a centralized scheduling system in Philippine rural health units contributes to coordination failures, particularly during peak consultation periods.
-
 \begin{table}[H]
 \centering
 \caption{Challenges in Appointment Systems}
 \label{tab:ch_appt}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-9. Patients experience long waiting times before being attended to & 3.40 & Sometimes \\ \hline
-10. Delays in processing patient appointments & 3.48 & Often \\ \hline
-11. Double-bookings or missed appointments occur & 3.69 & Often \\ \hline
-12. No organized system for tracking or confirming appointments & 3.73 & Often \\ \hline
-\textbf{Overall Weighted Mean --- Appointment Challenges} & \textbf{3.58} & \textbf{Often} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+9. Patients experience long waiting times before being attended to & 3.40 & Sometimes \\
+10. Delays in processing patient appointments & 3.48 & Often \\
+11. Double-bookings or missed appointments occur & 3.69 & Often \\
+12. No organized system for tracking or confirming appointments & 3.73 & Often \\
+\midrule
+\textbf{Overall Weighted Mean --- Appointment Challenges} & \textbf{3.58} & \textbf{Often} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1192,53 +1163,57 @@ Doctor and Health Worker Scheduling challenges averaged 3.26 (Sometimes overall)
 \end{table}
 
 Appointment system challenges averaged 3.58 (Often), the most severe domain in the combined results, with the absence of an organized tracking system (WM = 3.73) and double-bookings or missed appointments without notice (WM = 3.69) as the most persistent issues \cite{ref50} similarly found that the lack of digital appointment management in Philippine rural health centers contributes significantly to extended waiting times and patient dissatisfaction, a pattern reflected here in the elevated rating for long waiting times before being attended to (WM = 3.40).
-% -------------------------------------------------------
+
 \section{System Design and Plans for the Prototype}
 
-\indent This section presents the importance ratings for proposed system features. Table 3.9 describes the design plans for the prototype, including the use case, workflow, and database schema.
+\indent This section presents the importance ratings for proposed system features. Table~\ref{tab:proposed_features} describes the design plans for the prototype, including the use case, workflow, and database schema.
+
 \begin{table}[H]
 \centering
-\label{tab:proposed_features}
 \renewcommand{\arraystretch}{1.4}
 \footnotesize\textit{Scale: 5 = Very Important (4.21--5.00), 4 = Important (3.41--4.20), 3 = Moderately Important (2.61--3.40), 2 = Slightly Important (1.81--2.60), 1 = Not Important (1.00--1.80)}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
 \toprule
-\textbf{Proposed System Feature} & \textbf{WM} & \textbf{Interpretation} \\ \hline
+\textbf{Proposed System Feature} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
-4.1 Digital storage and easy retrieval of patient records           & 4.56 & Very Important \\ \hline
-4.2 Automated doctor/worker scheduling with conflict detection      & 4.52 & Very Important \\ \hline
-4.3 Online patient appointment booking                              & 4.60 & Very Important \\ \hline
-4.4 Automated appointment reminders and notifications               & 4.81 & Very Important \\ \hline
-4.5 Secure login and role-based access control                      & 4.85 & Very Important \\ \hline
+4.1 Digital storage and easy retrieval of patient records           & 4.56 & Very Important \\
+4.2 Automated doctor/worker scheduling with conflict detection      & 4.52 & Very Important \\
+4.3 Online patient appointment booking                              & 4.60 & Very Important \\
+4.4 Automated appointment reminders and notifications               & 4.81 & Very Important \\
+4.5 Secure login and role-based access control                      & 4.85 & Very Important \\
 \midrule
-\textbf{Overall Weighted Mean}                                      & \textbf{4.67} & \textbf{Very Important} \\ \hline
+\textbf{Overall Weighted Mean}                                      & \textbf{4.67} & \textbf{Very Important} \\
 \bottomrule
 \end{tabular}
 
 \vspace{4pt}
-\caption {Importance of Proposed Features}
+\caption{Importance of Proposed Features}
+\label{tab:proposed_features}
 \end{table}
 
 All five proposed features received ``Very Important'' ratings, with an overall weighted mean of 4.67. Secure login and role-based access control (WM = 4.85) ranked highest, reflecting a strong awareness among health workers of data privacy obligations under the Data Privacy Act of 2012. Automated reminders (WM = 4.81) ranked second, directly addressing the challenge of missed appointments. Online appointment booking (WM = 4.60) and digital storage (WM = 4.56) also scored highly, validating the core functional design of the proposed system. These ratings are consistent with the TAM framework \cite{ref56}, where perceived usefulness as evidenced by the high importance ratings is a primary determinant of technology adoption intention.
+
 \clearpage
 \section{Perceived Level of Acceptability of the Prototype}
 
-Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted mean scores for each indicator
+Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted mean scores for each indicator.
 
-The proposed system received an overall ``Agree'' rating for Usability (WM = 3.48) and Data Security (WM = 3.57), while Reliability also fell within ``Agree'' (WM = 3.63). This indicates favorable but cautious acceptance, especially regarding the system's expected real-world performance.
-
+\noindent The proposed system received an overall ``Agree'' rating for Usability (WM = 3.48) and Data Security (WM = 3.57), while Reliability also fell within ``Agree'' (WM = 3.63). This indicates favorable but cautious acceptance, especially regarding the system's expected real-world performance.
 \begin{table}[H]
 \centering
 \caption{Perceived of Usability}
 \label{tab:acc_usability}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-1. Easy to learn and navigate & 3.59 & Agree \\ \hline
-2. Complete tasks with minimal effort & 3.69 & Agree \\ \hline
-3. Instructions/prompts clear and understandable & 3.62 & Agree \\ \hline
-4. Design appropriate for digital skill level & 3.01 & Somewhat Agree \\ \hline
-\textbf{Overall Weighted Mean --- Usability} & \textbf{3.48} & \textbf{Agree} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+1. Easy to learn and navigate & 3.59 & Agree \\
+2. Complete tasks with minimal effort & 3.69 & Agree \\
+3. Instructions/prompts clear and understandable & 3.62 & Agree \\
+4. Design appropriate for digital skill level & 3.01 & Somewhat Agree \\
+\midrule
+\textbf{Overall Weighted Mean --- Usability} & \textbf{3.48} & \textbf{Agree} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1251,14 +1226,17 @@ Usability had the lowest weighted mean (3.48, Agree). Respondents were most conf
 \centering
 \caption{Perceived of Reliability}
 \label{tab:acc_reliability}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-5. Works consistently without errors/crashes & 4.49 & Completely Agree \\ \hline
-6. Remains usable during poor connectivity & 3.42 & Agree \\ \hline
-7. Available whenever needed & 4.05 & Agree \\ \hline
-8. Notifications/reminders accurate and timely & 2.56 & Slightly Agree \\ \hline
-\textbf{Overall Weighted Mean --- Reliability} & \textbf{3.63} & \textbf{Agree} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+5. Works consistently without errors/crashes & 4.49 & Completely Agree \\
+6. Remains usable during poor connectivity & 3.42 & Agree \\
+7. Available whenever needed & 4.05 & Agree \\
+8. Notifications/reminders accurate and timely & 2.56 & Slightly Agree \\
+\midrule
+\textbf{Overall Weighted Mean --- Reliability} & \textbf{3.63} & \textbf{Agree} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1271,14 +1249,17 @@ Reliability (WM = 3.63). Respondents expected the system to work without errors 
 \centering
 \caption{Perceived of Data Security}
 \label{tab:acc_security}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
-\hline
-\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\ \hline
-9. Trust system to keep health information private & 3.05 & Somewhat Agree \\ \hline
-10. Believe only authorized personnel can view records & 4.20 & Agree \\ \hline
-11. Comfortable providing personal information & 2.80 & Somewhat Agree \\ \hline
-12. Believe system will have secure login/authentication & 4.24 & Completely Agree \\ \hline
-\textbf{Overall Weighted Mean --- Data Security} & \textbf{3.57} & \textbf{Agree} \\ \hline
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+\midrule
+9. Trust system to keep health information private & 3.05 & Somewhat Agree \\
+10. Believe only authorized personnel can view records & 4.20 & Agree \\
+11. Comfortable providing personal information & 2.80 & Somewhat Agree \\
+12. Believe system will have secure login/authentication & 4.24 & Completely Agree \\
+\midrule
+\textbf{Overall Weighted Mean --- Data Security} & \textbf{3.57} & \textbf{Agree} \\
+\bottomrule
 \end{tabular}
 
 \vspace{4pt}
@@ -1291,16 +1272,50 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \indent E-Health for All system was also evaluated in terms of functionality and user acceptance. Both evaluations were conducted with the health facility personnel and the resident-users of Barangay Panicuason. Functionality testing verified whether the system performs its intended functions correctly, while the User Acceptance Testing (UAT), which used the PSSUQ-based Software Evaluation Questionnaire, measured the testers' perceived usability in terms of system usefulness, information quality, and interface quality.
 
-\indent Table 3.12 shows the demographic profile of the 40 testers who evaluated the E-Health for All system. These testers are separate from the 93 respondents of the needs assessment survey. In terms of respondent type, 8 testers (20.0\%) were health facility personnel and 32 (80.0\%) were resident-users of Barangay Panicuason, which means that most of the evaluation reflects the experience of the intended end users of the system. Most of the testers were female (31 or 77.5\%), while 9 (22.5\%) were male. By age, the largest group was 25 to 34 years old (16 or 40.0\%), followed by 18 to 24 years old (11 or 27.5\%) and 35 to 44 years old (10 or 25.0\%). Only 3 testers (7.5\%) were 45 to 54 years old, and none were 55 years old or above. As to device use, 35 testers (87.5\%) used a phone and 5 (12.5\%) used a laptop. Overall, the testers were mostly young adult female residents who used the system on a mobile phone. Since no tester was aged 55 or above and few were older than 44, the results may not fully represent older residents.
+\indent Table~\ref{tab:eval_demographic} shows the demographic profile of the 40 testers who evaluated the E-Health for All system. These testers are separate from the 93 respondents of the needs assessment survey. In terms of respondent type, 8 testers (20.0\%) were health facility personnel and 32 (80.0\%) were resident-users of Barangay Panicuason, which means that most of the evaluation reflects the experience of the intended end users of the system. Most of the testers were female (31 or 77.5\%), while 9 (22.5\%) were male. By age, the largest group was 25 to 34 years old (16 or 40.0\%), followed by 18 to 24 years old (11 or 27.5\%) and 35 to 44 years old (10 or 25.0\%). Only 3 testers (7.5\%) were 45 to 54 years old, and none were 55 years old or above. As to device use, 35 testers (87.5\%) used a phone and 5 (12.5\%) used a laptop. Overall, the testers were mostly young adult female residents who used the system on a mobile phone. Since no tester was aged 55 or above and few were older than 44, the results may not fully represent older residents.
 
-\section{Extent of Software Evaluation Testing Result}
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\toprule
+\textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
+\midrule
+\multicolumn{3}{l}{\textbf{Respondent Type}} \\
+\quad Health Facility Personnel (RHU) & 8 & 20.0\% \\
+\quad Rural Resident-Users & 32 & 80.0\% \\
+\quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{Gender}} \\
+\quad Male & 9 & 22.5\% \\
+\quad Female & 31 & 77.5\% \\
+\quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{Age}} \\
+\quad 18--24 years old & 11 & 27.5\% \\
+\quad 25--34 years old & 16 & 40.0\% \\
+\quad 35--44 years old & 10 & 25.0\% \\
+\quad 45--54 years old & 3 & 7.5\% \\
+\quad 55 years old and above & 0 & 0.0\% \\
+\quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
+\midrule
+\multicolumn{3}{l}{\textbf{Device Used}} \\
+\quad Laptop / Desktop & 5 & 12.5\% \\
+\quad Phone & 35 & 87.5\% \\
+\quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
+\bottomrule
+\end{tabular}
 
-\indent E-Health for All system was also evaluated in terms of functionality and user acceptance. Both evaluations were conducted with the health facility personnel and the resident-users of Barangay Panicuason. Functionality testing verified whether the system performs its intended functions correctly, while the User Acceptance Testing (UAT), which used the PSSUQ-based Software Evaluation Questionnaire, measured the testers' perceived usability in terms of system usefulness, information quality, and interface quality.
+\vspace{4pt}
+\caption{Demographic Profile of the System Evaluation}
+\label{tab:eval_demographic}
+\end{table}
 
 
-\subsection{Functionality Survey Results}
+\subsection*{Functionality Survey Results}
 
-\indent Table 3.13 presents the weighted mean scores for each indicator. The system obtained an overall weighted mean of 3.63 (Agree). Functional Suitability was rated Functional (WM = 3.69), Performance Efficiency (WM = 3.90), Security (WM = 3.60), and Overall (WM = 4.10) were rated Agree, while Reliability and Offline Capability was rated Somewhat Agree (WM = 3.18). Testers considered the main features functional, but consistency under real use needs improvement.
+\indent Table~\ref{tab:functionality} presents the weighted mean scores for each indicator. The system obtained an overall weighted mean of 3.63 (Agree). Functional Suitability was rated Functional (WM = 3.69), Performance Efficiency (WM = 3.90), Security (WM = 3.60), and Overall (WM = 4.10) were rated Agree, while Reliability and Offline Capability was rated Somewhat Agree (WM = 3.18). Testers considered the main features functional, but consistency under real use needs improvement.
 
 \begin{table}[H]
 \centering
@@ -1308,7 +1323,6 @@ Overall, these findings suggest that confidence in technical security mechanisms
 \let\midrule\origmidrule
 \let\bottomrule\origbottomrule
 \footnotesize\textit{Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
-\label{tab:functionality}
 \renewcommand{\arraystretch}{1.1}
 \begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
 \toprule
@@ -1358,6 +1372,7 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \vspace{4pt}
 \caption{Functionality Testing Results}
+\label{tab:functionality}
 \end{table}
 
 \textbf{Functional Suitability (WM = 3.69, Functional).} Registration and login (WM = 4.40) and the calendar display of available dates and times (WM = 4.35) were rated Very Functional. Patient records, e-prescriptions, and video consultation with in-call chat were rated Functional (WM = 3.93, 3.85, and 3.48). The lowest-rated statements were automatic blocking of booked slots (WM = 2.63) and vital signs recording (WM = 3.18), both Moderately Functional. Because double-bookings were a persistent problem in the current system (WM = 3.69, Table~\ref{tab:ch_appt}), the slot-blocking feature should be prioritized for refinement.
@@ -1380,18 +1395,18 @@ Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. 
 \begin{table}[H]
 \centering
 \renewcommand{\arraystretch}{1.4}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
 \toprule
-\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
+\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
-Overall, I am satisfied with how easy it is to use this system. & 2.25 & Agree \\ \hline
-It was simple to use this system. & 2.25 & Agree \\ \hline
-I was able to complete the tasks quickly using this system. & 3.08 & Somewhat Agree \\ \hline
-I felt comfortable using this system. & 3.90 & Neutral \\ \hline
-It was easy to learn to use this system. & 2.00 & Agree \\ \hline
-I believe I could become productive quickly using this system. & 2.63 & Agree \\ \hline
+Overall, I am satisfied with how easy it is to use this system. & 2.25 & Agree \\
+It was simple to use this system. & 2.25 & Agree \\
+I was able to complete the tasks quickly using this system. & 3.08 & Somewhat Agree \\
+I felt comfortable using this system. & 3.90 & Neutral \\
+It was easy to learn to use this system. & 2.00 & Agree \\
+I believe I could become productive quickly using this system. & 2.63 & Agree \\
 \midrule
-\textbf{Category Mean} & \textbf{2.68} & \textbf{Agree} \\ \hline
+\textbf{Category Mean} & \textbf{2.68} & \textbf{Agree} \\
 \bottomrule
 \end{tabular}
 
@@ -1409,18 +1424,18 @@ Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Qualit
 \begin{table}[H]
 \centering
 \renewcommand{\arraystretch}{1.4}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
 \toprule
-\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
+\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
-The system gave error messages that clearly told me how to fix problems. & 3.58 & Neutral \\ \hline
-Whenever I made a mistake, I could recover easily and quickly. & 2.25 & Agree \\ \hline
-The information provided with this system was clear. & 2.55 & Agree \\ \hline
-It was easy to find the information I needed. & 3.15 & Somewhat Agree \\ \hline
-The information helped me complete the tasks. & 2.70 & Agree \\ \hline
-The organization of information on the screens was clear. & 3.88 & Neutral \\ \hline
+The system gave error messages that clearly told me how to fix problems. & 3.58 & Neutral \\
+Whenever I made a mistake, I could recover easily and quickly. & 2.25 & Agree \\
+The information provided with this system was clear. & 2.55 & Agree \\
+It was easy to find the information I needed. & 3.15 & Somewhat Agree \\
+The information helped me complete the tasks. & 2.70 & Agree \\
+The organization of information on the screens was clear. & 3.88 & Neutral \\
 \midrule
-\textbf{Category Mean} & \textbf{3.02} & \textbf{Somewhat Agree} \\ \hline
+\textbf{Category Mean} & \textbf{3.02} & \textbf{Somewhat Agree} \\
 \bottomrule
 \end{tabular}
 
@@ -1438,16 +1453,16 @@ Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. T
 \begin{table}[H]
 \centering
 \renewcommand{\arraystretch}{1.4}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
 \toprule
-\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
+\textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
-The interface of this system was pleasant. & 2.52 & Agree \\ \hline
-I liked using the interface of this system. & 3.25 & Somewhat Agree \\ \hline
-This system has all the functions and capabilities I expect it to have. & 2.85 & Somewhat Agree \\ \hline
-Overall, I am satisfied with this system. & 1.98 & Agree \\ \hline
+The interface of this system was pleasant. & 2.52 & Agree \\
+I liked using the interface of this system. & 3.25 & Somewhat Agree \\
+This system has all the functions and capabilities I expect it to have. & 2.85 & Somewhat Agree \\
+Overall, I am satisfied with this system. & 1.98 & Agree \\
 \midrule
-\textbf{Category Mean} & \textbf{2.87} & \textbf{Somewhat Agree} \\ \hline
+\textbf{Category Mean} & \textbf{2.87} & \textbf{Somewhat Agree} \\
 \bottomrule
 \end{tabular}
 
@@ -1465,15 +1480,15 @@ Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The
 \begin{table}[H]
 \centering
 \renewcommand{\arraystretch}{1.4}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
+\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
 \toprule
-\textbf{Category} & \textbf{Mean} & \textbf{Interpretation} \\ \hline
+\textbf{Category} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
-System Usefulness & 2.68 & Agree \\ \hline
-Information Quality & 3.02 & Somewhat Agree \\ \hline
-Interface Quality & 2.87 & Somewhat Agree \\ \hline
+System Usefulness & 2.68 & Agree \\
+Information Quality & 3.02 & Somewhat Agree \\
+Interface Quality & 2.87 & Somewhat Agree \\
 \midrule
-\textbf{Overall Mean} & \textbf{2.80} & \textbf{Somewhat Agree} \\ \hline
+\textbf{Overall Mean} & \textbf{2.80} & \textbf{Somewhat Agree} \\
 \bottomrule
 \end{tabular}
 
@@ -1491,16 +1506,19 @@ Interface Quality & 2.87 & Somewhat Agree \\ \hline
 %-----------------------------
 \section{Summary of Findings}
 
-This section summarizes the findings of the needs assessment survey, answered by 93 health facility personnel and residents, and of the system evaluation, which involved 40 testers composed of 8 health facility personnel and 32 resident-users of Barangay Panicuason. The evaluation covered registration and authentication, appointment booking and scheduling, video consultation, medical records and vitals management, e-prescription, offline synchronization, notifications, and administrator functions.
-
-\subsection*{Current Practices in Patient Records Management, Doctor Scheduling, and Appointment Systems}
-
 The Rural Health Unit's current practices work better for staff than for patients. Patient records management was practiced Often (WM = 3.43), with records documented immediately after each consultation (WM = 3.86) and retrieved quickly and accurately (WM = 3.69). Patients' ability to view or receive a copy of their own records was rated lowest (WM = 2.92). Doctor and health worker scheduling was practiced only Sometimes (WM = 3.22). Schedules were managed to minimize conflicts (WM = 3.42), but availability was not consistently recorded (WM = 3.08) or planned and communicated in advance (WM = 3.11). Appointment systems were also practiced Sometimes (WM = 3.13). Appointments arranged in an orderly and systematic manner was rated highest (WM = 3.37), while convenient booking and confirmation was rated lowest (WM = 2.98).
 
 \subsection*{Challenges Encountered in the Current System}
 
 Challenges were experienced in all three areas. Patient records management challenges averaged Sometimes (WM = 3.29), and scheduling challenges averaged Sometimes (WM = 3.26). In scheduling, the lack of a clear or updated availability record (WM = 3.62) and health workers being assigned to multiple duties at the same time (WM = 3.72) were rated Often. Appointment system challenges were the most severe, averaging Often (WM = 3.58). They were led by the absence of an organized system for tracking or confirming appointments (WM = 3.73) and by double-bookings or missed appointments (WM = 3.69).
 
+Respondents rated all five proposed features Very Important (overall WM = 4.67). Secure login and role-based access control (WM = 4.85) and automated reminders and notifications (WM = 4.81) ranked highest, followed by online appointment booking (WM = 4.60), digital storage of records (WM = 4.56), and automated scheduling with conflict detection (WM = 4.52). Based on these ratings, E-Health for All was developed using Dart with Flutter and Supabase, with a mobile application for residents and a web interface for health workers. The system includes online booking with a doctor-set availability calendar and booking overlap prevention, video consultation with an in-call chat box and call history, e-prescription, offline synchronization, notifications, and role-based access.
+
+Respondents rated the proposed system Agree in usability (WM = 3.48), reliability (WM = 3.63), and data security (WM = 3.57). In usability, the lowest item was the fit of the design to users' digital skill level (WM = 3.01). In reliability, expectations for error-free operation were high (WM = 4.49), but accurate and timely notifications were rated lowest (WM = 2.56). In data security, respondents believed that only authorized personnel can view records (WM = 4.20) and that the login would be secure (WM = 4.24), but trust in the system keeping health information private (WM = 3.05) and comfort in providing personal information (WM = 2.80) were lower.
+
+Functionality testing with 40 testers gave an overall weighted mean of 3.63 (Agree). Functional Suitability (WM = 3.69) was rated Functional; Performance Efficiency (WM = 3.90), Security (WM = 3.60), and Overall (WM = 4.10) were rated Agree; and Reliability and Offline Capability was rated lowest (WM = 3.18, Somewhat Agree). The lowest-rated statement was automatic blocking of booked slots (WM = 2.63, Moderately Functional). In the User Acceptance Testing, the 40 testers gave an overall mean of 2.80 (Somewhat Agree), which is about the same as the PSSUQ overall norm of 2.82. System Usefulness (M = 2.68, Agree) was better than its norm of 2.80, Information Quality (M = 3.02, Somewhat Agree) was equal to its norm of 3.02, and Interface Quality (M = 2.87, Somewhat Agree) was less favorable than its norm of 2.49. The items with the least favorable means were comfort of use (M = 3.90), clarity of screen organization (M = 3.88), and clarity of error messages (M = 3.58), all rated Neutral.
+
+Collectively, the findings show that current practices favor staff-side record keeping but leave scheduling, waiting time, and patient access to records weak. Appointment tracking and double-booking were the most severe problems, and respondents considered the proposed features very important. The prototype performed its main functions and received a moderately favorable usability rating, although slot blocking, error-free operation, offline synchronization, error messages, and screen organization need improvement.
 \section{Conclusions}
 
 The current practices at the Rural Health Unit support basic records keeping but are inconsistent in scheduling and appointment coordination. Patients have limited access to their own records and experience long waiting times.
