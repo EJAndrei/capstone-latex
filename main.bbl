@@ -1888,109 +1888,6 @@
       \field{title}{About rural health}
       \field{year}{2025}
     \endentry
-    \entry{ref69}{article}{}{}
-      \name{author}{4}{}{%
-        {{hash=92c06a5d2bddf648d86908521d6870a2}{%
-           family={Holtz},
-           familyi={H\bibinitperiod},
-           given={B.},
-           giveni={B\bibinitperiod}}}%
-        {{hash=6f58e0c0b14381715ddf5e021138e979}{%
-           family={Mitchell},
-           familyi={M\bibinitperiod},
-           given={K.},
-           giveni={K\bibinitperiod}}}%
-        {{hash=51e1dcc97ac3c60d40d1cfabfb34bef8}{%
-           family={Hirko},
-           familyi={H\bibinitperiod},
-           given={K.},
-           giveni={K\bibinitperiod}}}%
-        {{hash=05629b041ca99c73fded88762f3b3047}{%
-           family={Ford},
-           familyi={F\bibinitperiod},
-           given={S.},
-           giveni={S\bibinitperiod}}}%
-      }
-      \strng{namehash}{6835bb21a4825e3520a8dc70703fef24}
-      \strng{fullhash}{953a5701ce830d586b42a4f16cbe72b6}
-      \strng{fullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
-      \strng{bibnamehash}{6835bb21a4825e3520a8dc70703fef24}
-      \strng{authorbibnamehash}{6835bb21a4825e3520a8dc70703fef24}
-      \strng{authornamehash}{6835bb21a4825e3520a8dc70703fef24}
-      \strng{authorfullhash}{953a5701ce830d586b42a4f16cbe72b6}
-      \strng{authorfullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{JMIR Formative Research}
-      \field{month}{4}
-      \field{number}{4}
-      \field{title}{Using the Technology Acceptance Model to characterize barriers and opportunities of telemedicine in rural populations: Survey and interview study}
-      \field{volume}{6}
-      \field{year}{2022}
-      \field{pages}{e35130}
-      \range{pages}{-1}
-      \verb{doi}
-      \verb 10.2196/35130
-      \endverb
-    \endentry
-    \entry{ref70}{article}{}{}
-      \name{author}{6}{}{%
-        {{hash=ef8ea03d17a6ee70481c08b7d95905cd}{%
-           family={Ong},
-           familyi={O\bibinitperiod},
-           given={A.\bibnamedelimi K.\bibnamedelimi S.},
-           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
-        {{hash=409ba2c143c2b5cf0730805e80b66292}{%
-           family={Kurata},
-           familyi={K\bibinitperiod},
-           given={Y.\bibnamedelimi B.},
-           giveni={Y\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
-        {{hash=62ce2c253df895f9c93651b1f762210f}{%
-           family={Castro},
-           familyi={C\bibinitperiod},
-           given={S.\bibnamedelimi A.\bibnamedelimi D.\bibnamedelimi G.},
-           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
-        {{hash=e2c58244a6a7a137075fbd4e32d28523}{%
-           family={De\bibnamedelima Leon},
-           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
-           given={J.\bibnamedelimi P.\bibnamedelimi B.},
-           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
-        {{hash=b4b976b7ab42c15fac75712d67f0de27}{%
-           family={Dela\bibnamedelima Rosa},
-           familyi={D\bibinitperiod\bibinitdelim R\bibinitperiod},
-           given={H.\bibnamedelimi V.},
-           giveni={H\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
-        {{hash=2d3d6c60e22c50b544cac258e466e1d8}{%
-           family={Tomines},
-           familyi={T\bibinitperiod},
-           given={A.\bibnamedelimi P.\bibnamedelimi J.},
-           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
-      }
-      \strng{namehash}{874d12c888dabfcde27d879f5a963fdd}
-      \strng{fullhash}{6bd1584a16c802aeb61708fd932073b0}
-      \strng{fullhashraw}{6bd1584a16c802aeb61708fd932073b0}
-      \strng{bibnamehash}{874d12c888dabfcde27d879f5a963fdd}
-      \strng{authorbibnamehash}{874d12c888dabfcde27d879f5a963fdd}
-      \strng{authornamehash}{874d12c888dabfcde27d879f5a963fdd}
-      \strng{authorfullhash}{6bd1584a16c802aeb61708fd932073b0}
-      \strng{authorfullhashraw}{6bd1584a16c802aeb61708fd932073b0}
-      \field{extraname}{1}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{Technology in Society}
-      \field{title}{Factors influencing the acceptance of telemedicine in the Philippines}
-      \field{volume}{70}
-      \field{year}{2022}
-      \field{pages}{102040}
-      \range{pages}{1}
-      \verb{doi}
-      \verb 10.1016/j.techsoc.2022.102040
-      \endverb
-    \endentry
     \entry{ref71}{article}{}{}
       \name{author}{3}{}{%
         {{hash=45f08cfb9f6036c00fc2ec92f470799c}{%
@@ -2237,8 +2134,8 @@
       \strng{authornamehash}{84ea59a40928d7cd0aff15ab456685d4}
       \strng{authorfullhash}{84ea59a40928d7cd0aff15ab456685d4}
       \strng{authorfullhashraw}{84ea59a40928d7cd0aff15ab456685d4}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{edition}{2nd}
@@ -2333,8 +2230,8 @@
       \strng{authornamehash}{3134118b0bcfc97169884df84b6cd7a0}
       \strng{authorfullhash}{3134118b0bcfc97169884df84b6cd7a0}
       \strng{authorfullhashraw}{3134118b0bcfc97169884df84b6cd7a0}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -2589,7 +2486,7 @@
       \strng{authornamehash}{94f25f2e175e59f6e493aba418dcbdd3}
       \strng{authorfullhash}{b07198560373754d414d16bd7336da33}
       \strng{authorfullhashraw}{b07198560373754d414d16bd7336da33}
-      \field{extraname}{2}
+      \field{extraname}{1}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
@@ -2690,6 +2587,111 @@
       \field{title}{Technology Acceptance Model: A review}
       \field{year}{2024}
       \true{nocite}
+    \endentry
+    \entry{ref69}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=92c06a5d2bddf648d86908521d6870a2}{%
+           family={Holtz},
+           familyi={H\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=6f58e0c0b14381715ddf5e021138e979}{%
+           family={Mitchell},
+           familyi={M\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=51e1dcc97ac3c60d40d1cfabfb34bef8}{%
+           family={Hirko},
+           familyi={H\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=05629b041ca99c73fded88762f3b3047}{%
+           family={Ford},
+           familyi={F\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6835bb21a4825e3520a8dc70703fef24}
+      \strng{fullhash}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{fullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{bibnamehash}{6835bb21a4825e3520a8dc70703fef24}
+      \strng{authorbibnamehash}{6835bb21a4825e3520a8dc70703fef24}
+      \strng{authornamehash}{6835bb21a4825e3520a8dc70703fef24}
+      \strng{authorfullhash}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{authorfullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{JMIR Formative Research}
+      \field{month}{4}
+      \field{number}{4}
+      \field{title}{Using the Technology Acceptance Model to characterize barriers and opportunities of telemedicine in rural populations: Survey and interview study}
+      \field{volume}{6}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{e35130}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.2196/35130
+      \endverb
+    \endentry
+    \entry{ref70}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=ef8ea03d17a6ee70481c08b7d95905cd}{%
+           family={Ong},
+           familyi={O\bibinitperiod},
+           given={A.\bibnamedelimi K.\bibnamedelimi S.},
+           giveni={A\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=409ba2c143c2b5cf0730805e80b66292}{%
+           family={Kurata},
+           familyi={K\bibinitperiod},
+           given={Y.\bibnamedelimi B.},
+           giveni={Y\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=62ce2c253df895f9c93651b1f762210f}{%
+           family={Castro},
+           familyi={C\bibinitperiod},
+           given={S.\bibnamedelimi A.\bibnamedelimi D.\bibnamedelimi G.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=e2c58244a6a7a137075fbd4e32d28523}{%
+           family={De\bibnamedelima Leon},
+           familyi={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           given={J.\bibnamedelimi P.\bibnamedelimi B.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=b4b976b7ab42c15fac75712d67f0de27}{%
+           family={Dela\bibnamedelima Rosa},
+           familyi={D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           given={H.\bibnamedelimi V.},
+           giveni={H\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=2d3d6c60e22c50b544cac258e466e1d8}{%
+           family={Tomines},
+           familyi={T\bibinitperiod},
+           given={A.\bibnamedelimi P.\bibnamedelimi J.},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{874d12c888dabfcde27d879f5a963fdd}
+      \strng{fullhash}{6bd1584a16c802aeb61708fd932073b0}
+      \strng{fullhashraw}{6bd1584a16c802aeb61708fd932073b0}
+      \strng{bibnamehash}{874d12c888dabfcde27d879f5a963fdd}
+      \strng{authorbibnamehash}{874d12c888dabfcde27d879f5a963fdd}
+      \strng{authornamehash}{874d12c888dabfcde27d879f5a963fdd}
+      \strng{authorfullhash}{6bd1584a16c802aeb61708fd932073b0}
+      \strng{authorfullhashraw}{6bd1584a16c802aeb61708fd932073b0}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Technology in Society}
+      \field{title}{Factors influencing the acceptance of telemedicine in the Philippines}
+      \field{volume}{70}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{102040}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.techsoc.2022.102040
+      \endverb
     \endentry
     \entry{ref72}{article}{}{}
       \name{author}{4}{}{%

@@ -4,17 +4,21 @@
 \contentsline {section}{\numberline {1.3}Synthesis of the State-of-the-Art }{4}{}%
 \contentsline {section}{\numberline {1.4}Gap Bridged by the Study}{5}{}%
 \contentsline {section}{\numberline {1.5}Theoretical Framework}{5}{}%
-\contentsline {section}{\numberline {1.6}Conceptual Framework}{7}{}%
+\contentsline {section}{\numberline {1.6}Conceptual Framework}{6}{}%
 \contentsline {section}{\numberline {1.7}Statement of the Problem}{8}{}%
 \contentsline {section}{\numberline {1.8}Assumptions}{8}{}%
 \contentsline {section}{\numberline {1.9}Scope and Delimitation}{9}{}%
-\contentsline {section}{\numberline {1.10}Significance of the Study}{10}{}%
+\contentsline {section}{\numberline {1.10}Significance of the Study}{9}{}%
 \contentsline {section}{\numberline {1.11}Definition of Terms}{10}{}%
 \contentsline {chapter}{\numberline {2}Methodology}{12}{}%
 \contentsline {section}{\numberline {2.1}Research Design}{12}{}%
 \contentsline {section}{\numberline {2.2}Population and Sampling}{12}{}%
+\setcounter {tocdepth}{1}
 \contentsline {subsection}{\numberline {2.2.1}Research Locale}{12}{}%
+\setcounter {tocdepth}{2}
+\setcounter {tocdepth}{1}
 \contentsline {subsection}{\numberline {2.2.2}Data Gathering Procedure}{13}{}%
+\setcounter {tocdepth}{2}
 \contentsline {section}{\numberline {2.3}Research Instrument}{13}{}%
 \contentsline {section}{\numberline {2.4}Ethical Considerations}{14}{}%
 \contentsline {section}{\numberline {2.5}Statistical Tools}{15}{}%
@@ -23,35 +27,33 @@
 \contentsline {subsubsection}{System Workflows}{21}{}%
 \contentsline {subsubsection}{DFD Level 0}{22}{}%
 \contentsline {subsubsection}{DFD Level 1}{23}{}%
-\contentsline {subsubsection}{Entity Relationship Diagram}{26}{}%
-\contentsline {subsubsection}{Data Schema}{28}{}%
-\contentsline {subsection}{\numberline {2.6.1}System Architecture}{30}{}%
-\contentsline {section}{\numberline {2.7}Validation and Testing Methods}{32}{}%
-\contentsline {chapter}{\numberline {3}Results and Discussions}{33}{}%
-\contentsline {section}{\numberline {3.1}Profile of Respondents}{33}{}%
-\contentsline {section}{\numberline {3.2}Current Practices of Rural Healthcare Providers}{35}{}%
-\contentsline {section}{\numberline {3.3}Challenges Encountered in the Current System}{39}{}%
-\contentsline {section}{\numberline {3.4}System Design and Plans for the Prototype}{41}{}%
-\contentsline {section}{\numberline {3.5}Perceived Level of Acceptability of the Prototype}{42}{}%
-\contentsline {section}{\numberline {3.6}Extent of Software Evaluation Testing Result}{44}{}%
-\contentsline {subsection}{\numberline {3.6.1}Respondent Profile of Evaluation System}{44}{}%
-\contentsline {subsection}{\numberline {3.6.2}Functionality Survey Results}{45}{}%
-\contentsline {subsection}{\numberline {3.6.3}User Acceptance Testing Results}{47}{}%
-\contentsline {subsubsection}{System Usefulness}{47}{}%
-\contentsline {subsubsection}{Information Quality}{48}{}%
-\contentsline {subsubsection}{Interface Quality}{49}{}%
-\contentsline {subsubsection}{Overall User Acceptance Testing Results}{50}{}%
-\contentsline {chapter}{\numberline {4}Summary of Findings, Conclusions, and Recommendations}{51}{}%
-\contentsline {section}{\numberline {4.1}Summary of Findings}{51}{}%
-\contentsline {section}{\numberline {4.2}Conclusions}{53}{}%
-\contentsline {section}{\numberline {4.3}Recommendations}{53}{}%
-\contentsline {chapter}{Bibliography}{55}{}%
-\contentsline {chapter}{Curriculum Vitae}{61}{}%
-\contentsline {chapter}{Appendices}{65}{}%
-\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{65}{}%
-\contentsline {section}{Appendix B: Letter of Informed Consent}{67}{}%
-\contentsline {section}{Appendix C: Survey Questionnaire}{69}{}%
-\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{74}{}%
-\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{76}{}%
-\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{78}{}%
-\contentsline {section}{Appendix G: Interface and Design}{80}{}%
+\contentsline {subsubsection}{Entity Relationship Diagram}{25}{}%
+\contentsline {subsubsection}{Data Schema}{26}{}%
+\contentsline {subsection}{\numberline {2.6.1}System Architecture}{27}{}%
+\contentsline {section}{\numberline {2.7}Validation and Testing Methods}{29}{}%
+\contentsline {chapter}{\numberline {3}Results and Discussions}{30}{}%
+\contentsline {section}{\numberline {3.1}Current Practices of Rural Healthcare Providers}{32}{}%
+\contentsline {section}{\numberline {3.2}Challenges Encountered in the Current System}{36}{}%
+\contentsline {section}{\numberline {3.3}System Design and Plans for the Prototype}{38}{}%
+\contentsline {section}{\numberline {3.4}Perceived Level of Acceptability of the Prototype}{39}{}%
+\contentsline {section}{\numberline {3.5}Extent of Software Evaluation Testing Result}{41}{}%
+\contentsline {subsection}{\numberline {3.5.1}Functionality Survey Results}{41}{}%
+\contentsline {subsection}{\numberline {3.5.2}User Acceptance Testing Results}{43}{}%
+\contentsline {subsubsection}{System Usefulness}{43}{}%
+\contentsline {subsubsection}{Information Quality}{44}{}%
+\contentsline {subsubsection}{Interface Quality}{45}{}%
+\contentsline {subsubsection}{Overall User Acceptance Testing Results}{46}{}%
+\contentsline {section}{\numberline {3.6}Summary of Findings}{47}{}%
+\contentsline {section}{\numberline {3.7}Conclusions}{47}{}%
+\contentsline {section}{\numberline {3.8}Recommendations}{48}{}%
+\newpage 
+\contentsline {chapter}{Bibliography}{50}{}%
+\contentsline {chapter}{Curriculum Vitae}{56}{}%
+\contentsline {chapter}{Appendices}{60}{}%
+\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{60}{}%
+\contentsline {section}{Appendix B: Letter of Informed Consent}{62}{}%
+\contentsline {section}{Appendix C: Survey Questionnaire}{64}{}%
+\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{69}{}%
+\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{71}{}%
+\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{73}{}%
+\contentsline {section}{Appendix G: Interface and Design}{75}{}%

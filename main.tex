@@ -31,6 +31,13 @@
 \usepackage{tabularx}
 \usepackage{xcolor}
 \usepackage{fontspec}
+\usepackage{tocloft}
+\setlength{\cftsecindent}{1.5em}
+\setlength{\cftsubsecindent}{1.5em}
+\setlength{\cftsubsubsecindent}{1.5em}
+\setlength{\cftsecnumwidth}{3.2em}
+\setlength{\cftsubsecnumwidth}{3.2em}
+\setlength{\cftsubsubsecnumwidth}{3.2em}
 
 
 \usepackage{etoolbox}
@@ -266,6 +273,7 @@ E-Health for All is a feasible solution to the Rural Health Unit's records, sche
 \clearpage
 
 
+\renewcommand{\contentsname}{Table of Contents}
 \tableofcontents
 
 \clearpage
@@ -354,7 +362,7 @@ This study is anchored on the following theories: the Task Technology Fit (TTF) 
 
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Theoretical Paradigm}
     \label{fig:theoretical}
     \includegraphics[
@@ -364,10 +372,8 @@ This study is anchored on the following theories: the Task Technology Fit (TTF) 
 \end{figure}
 
 Figure~\ref{fig:theoretical} illustrates the theoretical foundations guiding the development of the E-Health for All telemedicine system for improving access in rural communities.
-The diagram illustrates the theoretical foundations guiding the development of the E-Health for All telemedicine system for improving access in rural communities. Technology is most effectively utilized when its capabilities align with the tasks users must perform. Thanthrige et al. \cite{ref69} reinforced this principle in a 2025 systematic review, confirming that task-technology alignment remains a critical determinant of healthcare technology adoption. This theory anchors the study by evaluating whether the three core features of E-Health for All digital patient records management, automated health worker scheduling, and online appointment booking fit the actual daily tasks of Panicuason health facility personnel, as a technically sound system that lacks this fit will be underused or abandoned.
 
-Technology adoption is shaped by five key attributes: relative advantage, compatibility, complexity, trialability, and observability. Tsogbe et al. \cite{ref70} applied this framework in 2026 within a telehealth adoption context in a developing-region setting, affirming its continued relevance in guiding digital health implementation. This theory guides the study by ensuring that the E-Health for All platform offers a clear operational advantage over the current paper-based system while remaining compatible with the existing workflows of Barangay Panicuason.
-
+Technology is most effectively utilized when its capabilities align with the tasks users must perform.
 Technology adoption is primarily driven by perceived usefulness, the degree to which a system improves work performance, and perceived ease of use, the degree to which it is free of effort. % TODO: add the cite key for Davis (Word ref [28]) here
 Holtz et al. \cite{ref71} applied TAM in 2022 specifically to telemedicine adoption among rural populations, affirming its applicability in this context. This theory directly shapes the acceptability evaluation instrument of the study by measuring whether health facility personnel perceive E-Health for All as useful, easy to use, and trustworthy enough to adopt.
 
@@ -376,7 +382,7 @@ The Input-Process-Output (IPO) Framework, added with Feedback loop as the fourth
 
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Conceptual Paradigm}
     \label{fig:conceptual}
     \includegraphics[
@@ -496,15 +502,19 @@ The second group comprised rural resident-users of Barangay Panicuason, included
 % RESEARCH LOCALE
 % ============================================================
 
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
 \subsection{Research Locale}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
 
  The study was conducted at Barangay Panicuason Rural Health Unit in Naga City, Camarines Sur, a barangay situated outside the urban center and characterized
 by limited specialist availability, long travel distances to medical facilities, and insuﬀicient healthcare infrastructure. The facility served as the primary healthcare provider for residents of Barangay Panicuason, offering basic services including primary care, maternal and child health, immunization, and disease prevention, and referring cases requiring specialized care to hospitals in Naga City proper.
 
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
 \subsection{Data Gathering Procedure}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
 
 \indent This section describes the methods and tools the researchers used to capture 
-data from stakeholders essential to this study. Data were collected through surveys, interviews, direct observations, and document analysis, following four phases: preparation, assessment, data collection, and analysis. Data were collected through surveys, interviews, direct observations, and document analysis, following four phases: preparation, assessment, data collection, and analysis. Data were collected through surveys, interviews, direct observations, and document analysis, following four phases: preparation, assessment, data collection, and analysis. Data were collected through surveys, interviews, direct observations, and document analysis, following four phases: preparation, assessment, data collection, and analysis.
+data from stakeholders essential to this study. Data were collected through surveys, interviews, direct observations, and document analysis, following four phases: preparation, assessment, data collection, and analysis.
 
 \indent \textbf{Preparation Phase.} The researchers secured formal permissions from 
 barangay officials and local health officers, prepared consent forms, and coordinated 
@@ -819,7 +829,7 @@ application.
 \clearpage
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Use Case Diagram}
     \label{fig:use_case_diagram}
     \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth,height=0.85\textheight,keepaspectratio]{UseCaseDiagram.jpg}}
@@ -833,7 +843,7 @@ The system workflows illustrate the sequential processes and decision points for
 
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{System Workflow Diagram}
     \label{fig:workflows}
     \includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{System_Workflows}
@@ -855,7 +865,7 @@ The Context Diagram shows the entire data flow of the E-Health for All Telemedic
 \clearpage
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{DFD Level 0}
     \label{fig:dfd_level0}
     \makebox[\textwidth][c]{\includegraphics[width=1.3\textwidth,height=0.92\textheight,keepaspectratio]{dfd_level0}}
@@ -865,16 +875,14 @@ Figure~\ref{fig:dfd_level0} illustrates the context diagram, showing the data ex
 
 The DFD Level 1 data flow diagram further breaks down the system into its main functions. For now we're comprising eight major processes that Health Connect features on its web and mobile platforms, which included Registration \& Authentication, Appointment Management, Video Consultation, Medical Record Management, e-Prescription, Vitals Management, Notification Management, and Audit \& Security. The processes outline the movement of information among the various external entities and databases within the Video Consultation process, call sessions are pop-up notified and logged with status tags waiting, joined, and in-call that populate the call history, while the e-Prescription process supports one-at-a-time prescription release together with pharmacist or Pharmacy Assistant input notes.
 
-\clearpage
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
-    \makebox[\textwidth][c]{%
-        \rotatebox{90}{\parbox{0.97\textheight}{\captionof{figure}{DFD Level 1}\label{fig:dfd_level1}\par\vspace{4pt}\noindent Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.}}%
-        \hspace{0.2em}%
-        \includegraphics[width=0.97\textheight,height=1.1\textwidth,keepaspectratio,angle=90]{new update dfd level 1.jpg}%
-    }
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
+    \caption{DFD Level 1}
+    \label{fig:dfd_level1}
+    \makebox[\textwidth][c]{\includegraphics[width=1.25\textwidth,height=0.66\textheight,keepaspectratio]{new update dfd level 1.jpg}}
 \end{figure}
+Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.
 \clearpage
 
 % \section{Software Development Process}
@@ -882,32 +890,26 @@ The DFD Level 1 data flow diagram further breaks down the system into its main f
 \subsubsection{Entity Relationship Diagram}
 
 The ERD visualizes each entity within the database design of the system, which is characterized by nine (9) entities, namely Users, Doctors, Appointments, Medical Records, Prescriptions, Vitals, Notifications, Audit Logs, and Medical Files. It further shows how these entities are linked through their relationships and foreign keys, thus representing the logical arrangement of the database within the system.
-
-\clearpage
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
-    \makebox[\textwidth][c]{%
-        \rotatebox{90}{\parbox{0.9\textheight}{\captionof{figure}{Entity Relationship Diagram}\label{fig:erd}\par\vspace{4pt}\noindent Figure~\ref{fig:erd} illustrates the nine database entities and the primary and foreign keys that link them.}}%
-        \hspace{0.5em}%
-        \includegraphics[width=0.9\textheight,height=1.15\textwidth,keepaspectratio,angle=90]{User-DrivenHealthcare}%
-    }
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
+    \caption{Entity Relationship Diagram}
+    \label{fig:erd}
+    \makebox[\textwidth][c]{\includegraphics[width=1.1\textwidth,height=0.70\textheight,keepaspectratio]{User-DrivenHealthcare}}
 \end{figure}
-\clearpage
+Figure~\ref{fig:erd} illustrates the nine database entities and the primary and foreign keys that link them.
+
 
 \subsubsection{Data Schema}
 The Data Schema presents the complete database structure of the E-Health for All Telemedicine System, detailing the tables, fields, data types, and constraints that define how data is stored and managed within the system. It complements the ERD by providing a more technical view of the database design, showing the specific attributes and relationships that support the system's core functionalities.
-
 \begin{figure}[H]
     \centering
-    \captionsetup{justification=raggedright,singlelinecheck=false}
-    \makebox[\textwidth][c]{%
-        \hspace{-3cm}%
-        \rotatebox{90}{\parbox{0.97\textheight}{\captionof{figure}{Data Schema}\label{fig:dataschema}\par\vspace{4pt}\noindent Figure~\ref{fig:dataschema} presents the database tables with their fields, data types, and constraints, which expand the ERD into its technical structure.}}%
-        \hspace{0.2em}%
-        \includegraphics[width=0.97\textheight,height=1.3\textwidth,keepaspectratio,angle=90]{data schema}%
-    }
+    \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
+    \caption{Data Schema}
+    \label{fig:dataschema}
+    \makebox[\textwidth][c]{\includegraphics[width=1.3\textwidth,height=0.86\textheight,keepaspectratio]{new data schema.jpeg}}
 \end{figure}
+Figure~\ref{fig:dataschema} presents the database tables with their fields, data types, and constraints, which expand the ERD into its technical structure.
 \clearpage
 
 \subsection{System Architecture}	
@@ -953,79 +955,67 @@ To ensure the comprehensive validation and testing of the system's quality and r
 \chapter{Results and Discussions}
 This section presents the findings gathered from the survey administered to the health facility personnel and the barangay residents of Barangay Panicuason Rural Health Unit in Naga City. Results are organized according to the specific research objectives: (1) current healthcare practices, (2) challenges encountered in the current system, (3) system design plans as the prototype response to identified challenges, and (4) the level of acceptability of the initial prototype in terms of usability, reliability, and data security. Data are presented using weighted mean scores and frequency distributions, discussed in relation to the reviewed literature, and linked to the theoretical frameworks guiding the study. 
 
-\section{Profile of Respondents}
-A total of 93 respondents completed the survey questionnaire during the data-gathering phase. Table 3.1 presents the demographic profile. 
+A total of 93 respondents completed the survey questionnaire during the data-gathering phase. Table~\ref{tab:demographic_profile} presents the demographic profile.
 
 The respondents were predominantly of rural resident-users (86.02\%), with health facility personnel comprising the remaining 13.98\% consistent with the study's aim to prioritize the perspective of the system's primary end-users while still capturing the operational viewpoint of healthcare providers. The respondents were predominantly female (58.06\%), reflecting both the largely female composition of the community health workforce in Panicuason and the higher representation of women among surveyed residents. The majority fell within the 35--44 age bracket (41.94\%), followed by the 25--34 bracket (26.88\%), indicating a relatively young to middle-aged population that may be more receptive to adopting digital health technologies.
- 
+
 In terms of healthcare-seeking behavior, most respondents visited the RHU 4--6 times (36.56\%) or 2--3 times (35.48\%) within the month, suggesting regular engagement with the facility rather than occasional or emergency-only use. Regarding digital readiness, over half of the respondents (51.61\%) reported owning a smartphone with mobile data, while 39.78\% relied on Wi-Fi or shared data access, and only 8.60\% had no personal smartphone indicating that the majority of the sampled population already possesses some level of mobile connectivity, a favorable condition for the proposed system's adoption. Travel time to the RHU was most commonly 15--30 minutes (41.94\%), with a further 17.20\% traveling more than an hour, underscoring that access barriers remain a relevant concern for a meaningful portion of the population the system is intended to serve.
 
 These demographics align with the Task--Technology Fit (TTF) theory's premise that technology adoption is influenced by users' familiarity with and access to the tools required to perform relevant tasks \cite{ref42} in this case, the relatively high existing smartphone and data access among respondents suggests a favorable fit between the target population and a mobile-based telemedicine solution.
+
 \begin{table}[H]
-    \centering
-    \caption{Demographic Profile of Survey Respondents}
-    \label{tab:demographic_profile}
-    \begin{tabular}{|l|c|c|}
-        \toprule
-        \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\ \hline
-        \midrule
-        
-        % RESPONDENT TYPE
-        \multicolumn{3}{|l|}{\textbf{Respondent Type}} \\ \hline
-        \hspace{1em} Health Facility & 13 & 13.98\% \\ \hline
-        \hspace{1em} Resident        & 80 & 86.02\% \\ \hline
-        \hspace{1em} \textbf{Total}  & \textbf{93} & \textbf{100\%} \\ \hline
-        
-        
-        % SECTION A
-        \multicolumn{3}{|l|}{\textbf{A. Sex}} \\ \hline
-        \hspace{1em} Female & 54 & 58.06\% \\ \hline
-        \hspace{1em} Male   & 39 & 41.94\% \\ \hline
-        \hspace{1em} \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
-        
-        
-        % SECTION B
-        \multicolumn{3}{|l|}{\textbf{B. Age Bracket}} \\ \hline
-        \hspace{1em} Below 25 years old      & 10 & 10.75\% \\ \hline
-        \hspace{1em} 25 -- 34 years old      & 25 & 26.88\% \\ \hline
-        \hspace{1em} 35 -- 44 years old      & 39 & 41.94\% \\ \hline
-        \hspace{1em} 45 -- 59 years old      & 17 & 18.28\% \\ \hline
-        \hspace{1em} 65 years old and above  & 2  & 2.15\%  \\ \hline
-        \hspace{1em} \textbf{Total}          & \textbf{93} & \textbf{100\%} \\ \hline
-        
-        
-        % SECTION C
-        \multicolumn{3}{|l|}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\ \hline
-        \hspace{1em} Once at a time     & 11 & 11.83\% \\ \hline
-        \hspace{1em} 2 -- 3 times       & 33 & 35.48\% \\ \hline
-        \hspace{1em} 4 -- 6 times       & 34 & 36.56\% \\ \hline
-        \hspace{1em} More than 6 times  & 15 & 16.13\% \\ \hline
-        \hspace{1em} \textbf{Total}     & \textbf{93} & \textbf{100\%} \\ \hline
-        
-        
-        % SECTION D
-        \multicolumn{3}{|l|}{\textbf{D. Access to Mobile Data and Internet}} \\ \hline
-        \hspace{1em} Yes, I own a smartphone with mobile data & 48 & 51.61\% \\ \hline
-        \hspace{1em} Yes, but I rely on Wi-Fi/shared data      & 37 & 39.78\% \\ \hline
-        \hspace{1em} No personal smartphone                   & 8  & 8.60\%  \\ \hline
-        \hspace{1em} \textbf{Total}                           & \textbf{93} & \textbf{100\%} \\ \hline
-        
-        
-        % SECTION E
-        \multicolumn{3}{|l|}{\textbf{E. Travel Time to RHU}} \\ \hline
-        \hspace{1em} Less than 15 mins  & 25 & 26.88\% \\ \hline
-        \hspace{1em} 15 -- 30 mins      & 39 & 41.94\% \\ \hline
-        \hspace{1em} 30 -- 60 mins      & 13 & 13.98\% \\ \hline
-        \hspace{1em} More than 1 hour   & 16 & 17.20\% \\ \hline
-        \hspace{1em} \textbf{Total}     & \textbf{93} & \textbf{100\%} \\ \hline
-        
-        \bottomrule
-    \end{tabular}
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{9cm}|c|c|}
+\hline
+\textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\ \hline
+
+\multicolumn{3}{|l|}{\textbf{Respondent Type}} \\ \hline
+\quad Health Facility & 13 & 13.98\% \\ \hline
+\quad Resident & 80 & 86.02\% \\ \hline
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+
+\multicolumn{3}{|l|}{\textbf{A. Sex}} \\ \hline
+\quad Female & 54 & 58.06\% \\ \hline
+\quad Male & 39 & 41.94\% \\ \hline
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+
+\multicolumn{3}{|l|}{\textbf{B. Age Bracket}} \\ \hline
+\quad Below 25 years old & 10 & 10.75\% \\ \hline
+\quad 25--34 years old & 25 & 26.88\% \\ \hline
+\quad 35--44 years old & 39 & 41.94\% \\ \hline
+\quad 45--59 years old & 17 & 18.28\% \\ \hline
+\quad 65 years old and above & 2 & 2.15\% \\ \hline
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+
+\multicolumn{3}{|l|}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\ \hline
+\quad Once at a time & 11 & 11.83\% \\ \hline
+\quad 2--3 times & 33 & 35.48\% \\ \hline
+\quad 4--6 times & 34 & 36.56\% \\ \hline
+\quad More than 6 times & 15 & 16.13\% \\ \hline
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+
+\multicolumn{3}{|l|}{\textbf{D. Access to Mobile Data and Internet}} \\ \hline
+\quad Yes, I own a smartphone with mobile data & 48 & 51.61\% \\ \hline
+\quad Yes, but I rely on Wi-Fi/shared data & 37 & 39.78\% \\ \hline
+\quad No personal smartphone & 8 & 8.60\% \\ \hline
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+
+\multicolumn{3}{|l|}{\textbf{E. Travel Time to RHU}} \\ \hline
+\quad Less than 15 mins & 25 & 26.88\% \\ \hline
+\quad 15--30 mins & 39 & 41.94\% \\ \hline
+\quad 30--60 mins & 13 & 13.98\% \\ \hline
+\quad More than 1 hour & 16 & 17.20\% \\ \hline
+\quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\ \hline
+\end{tabular}
+
+\vspace{4pt}
+\caption{Demographic Profile of Survey Respondents}
+\label{tab:demographic_profile}
 \end{table}
-
 % The respondents were predominantly female (92.3\%), consistent with the largely female composition of community health workforces in Panicuason. The majority were aged 35--44 (46.2\%), indicating a relatively young and potentially technology-receptive group. In terms of work experience, most respondents had 10 years or more of service (61.54\%), followed by those with 4--6 years (30.77\%), while only a small proportion had 1--3 years (7.69\%) and none fell within the 7--9 year range. This suggests that the respondents generally possess substantial professional experience, enabling them to provide informed and reliable assessments of current operational practices. These demographics align with the Task--Technology Fit (TTF) theory's premise that technology adoption is influenced by users' experiential familiarity with their work tasks \cite{ref53}.
-
-\newpage
+\clearpage
 \section{Current Practices of Rural Healthcare Providers}
 
 Table~\ref{tab:cp_records} to~\ref{tab:cp_appt} presents the weighted mean scores for each indicator. With both healthcare providers and rural resident-users now represented in the sample (n=93), the results show a markedly different pattern from the facility-only findings reported previously.
@@ -1205,8 +1195,7 @@ Appointment system challenges averaged 3.58 (Often), the most severe domain in t
 % -------------------------------------------------------
 \section{System Design and Plans for the Prototype}
 
-\indent Research Question 3 asked: “What system can be designed to address the identified challenges?” This section presents the importance ratings for proposed system features. Table 3.4 describes the design plans for the prototype, including the use case, workflow, and database schema. 
-
+\indent This section presents the importance ratings for proposed system features. Table 3.9 describes the design plans for the prototype, including the use case, workflow, and database schema.
 \begin{table}[H]
 \centering
 \label{tab:proposed_features}
@@ -1231,7 +1220,7 @@ Appointment system challenges averaged 3.58 (Often), the most severe domain in t
 \end{table}
 
 All five proposed features received ``Very Important'' ratings, with an overall weighted mean of 4.67. Secure login and role-based access control (WM = 4.85) ranked highest, reflecting a strong awareness among health workers of data privacy obligations under the Data Privacy Act of 2012. Automated reminders (WM = 4.81) ranked second, directly addressing the challenge of missed appointments. Online appointment booking (WM = 4.60) and digital storage (WM = 4.56) also scored highly, validating the core functional design of the proposed system. These ratings are consistent with the TAM framework \cite{ref56}, where perceived usefulness as evidenced by the high importance ratings is a primary determinant of technology adoption intention.
-
+\clearpage
 \section{Perceived Level of Acceptability of the Prototype}
 
 Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted mean scores for each indicator
@@ -1304,43 +1293,6 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \indent E-Health for All system was also evaluated in terms of functionality and user acceptance. Both evaluations were conducted with the health facility personnel and the resident-users of Barangay Panicuason. Functionality testing verified whether the system performs its intended functions correctly, while the User Acceptance Testing (UAT), which used the PSSUQ-based Software Evaluation Questionnaire, measured the testers' perceived usability in terms of system usefulness, information quality, and interface quality.
 
-\subsection{Respondent Profile of Evaluation System}
-
-\indent Table~\ref{tab:eval_demographic} shows the demographic profile of the 40 testers who evaluated the E-Health for All system. These testers are separate from the 93 respondents of the needs assessment survey. In terms of respondent type, 8 testers (20.0\%) were health facility personnel and 32 (80.0\%) were resident-users of Barangay Panicuason, which means that most of the evaluation reflects the experience of the intended end users of the system. Most of the testers were female (31 or 77.5\%), while 9 (22.5\%) were male. By age, the largest group was 25 to 34 years old (16 or 40.0\%), followed by 18 to 24 years old (11 or 27.5\%) and 35 to 44 years old (10 or 25.0\%). Only 3 testers (7.5\%) were 45 to 54 years old, and none were 55 years old or above. As to device use, 35 testers (87.5\%) used a phone and 5 (12.5\%) used a laptop. Overall, the testers were mostly young adult female residents who used the system on a mobile phone. Since no tester was aged 55 or above and few were older than 44, the results may not fully represent older residents.
-
-\begin{table}[H]
-    \centering
-    \caption{Demographic Profile of the System Evaluation}
-    \label{tab:eval_demographic}
-    \begin{tabular}{|l|c|c|}
-        \toprule
-        \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\ \hline
-        \midrule
-        \multicolumn{3}{|l|}{\textbf{Respondent Type}} \\ \hline
-        \hspace{1em} Health Facility Personnel (RHU) & 8  & 20.0\% \\ \hline
-        \hspace{1em} Rural Resident-Users            & 32 & 80.0\% \\ \hline
-        \hspace{1em} \textbf{Total}                  & \textbf{40} & \textbf{100\%} \\ \hline
-        
-        \multicolumn{3}{|l|}{\textbf{Gender}} \\ \hline
-        \hspace{1em} Male   & 9  & 22.5\% \\ \hline
-        \hspace{1em} Female & 31 & 77.5\% \\ \hline
-        \hspace{1em} \textbf{Total} & \textbf{40} & \textbf{100\%} \\ \hline
-        
-        \multicolumn{3}{|l|}{\textbf{Age}} \\ \hline
-        \hspace{1em} 18 -- 24 years old       & 11 & 27.5\% \\ \hline
-        \hspace{1em} 25 -- 34 years old       & 16 & 40.0\% \\ \hline
-        \hspace{1em} 35 -- 44 years old       & 10 & 25.0\% \\ \hline
-        \hspace{1em} 45 -- 54 years old       & 3  & 7.5\%  \\ \hline
-        \hspace{1em} 55 years old and above   & 0  & 0.0\%  \\ \hline
-        \hspace{1em} \textbf{Total}           & \textbf{40} & \textbf{100\%} \\ \hline
-        
-        \multicolumn{3}{|l|}{\textbf{Device Used}} \\ \hline
-        \hspace{1em} Laptop / Desktop & 5  & 12.5\% \\ \hline
-        \hspace{1em} Phone            & 35 & 87.5\% \\ \hline
-        \hspace{1em} \textbf{Total}   & \textbf{40} & \textbf{100\%} \\ \hline
-        \bottomrule
-    \end{tabular}
-\end{table}
 
 \subsection{Functionality Survey Results}
 
@@ -1533,10 +1485,6 @@ Interface Quality & 2.87 & Somewhat Agree \\ \hline
 %-----------------------------
 % Chapter 4
 %-----------------------------
-\chapter{Summary of Findings, Conclusions, and Recommendations}
-
-This chapter presents the summary of findings drawn from the data gathered from 93 respondents in Barangay Panicuason, the conclusions based on the findings, and the recommendations for the developers, the Rural Health Unit and local government, and future researchers.
-
 \section{Summary of Findings}
 
 This section summarizes the findings of the needs assessment survey, answered by 93 health facility personnel and residents, and of the system evaluation, which involved 40 testers composed of 8 health facility personnel and 32 resident-users of Barangay Panicuason. The evaluation covered registration and authentication, appointment booking and scheduling, video consultation, medical records and vitals management, e-prescription, offline synchronization, notifications, and administrator functions.
@@ -1549,19 +1497,6 @@ The Rural Health Unit's current practices work better for staff than for patient
 
 Challenges were experienced in all three areas. Patient records management challenges averaged Sometimes (WM = 3.29), and scheduling challenges averaged Sometimes (WM = 3.26). In scheduling, the lack of a clear or updated availability record (WM = 3.62) and health workers being assigned to multiple duties at the same time (WM = 3.72) were rated Often. Appointment system challenges were the most severe, averaging Often (WM = 3.58). They were led by the absence of an organized system for tracking or confirming appointments (WM = 3.73) and by double-bookings or missed appointments (WM = 3.69).
 
-\subsection*{System Designed to Address the Challenges}
-
-Respondents rated all five proposed features Very Important (overall WM = 4.67). Secure login and role-based access control (WM = 4.85) and automated reminders and notifications (WM = 4.81) ranked highest, followed by online appointment booking (WM = 4.60), digital storage of records (WM = 4.56), and automated scheduling with conflict detection (WM = 4.52). Based on these ratings, E-Health for All was developed using Dart with Flutter and Supabase, with a mobile application for residents and a web interface for health workers. The system includes online booking with a doctor-set availability calendar and booking overlap prevention, video consultation with an in-call chat box and call history, e-prescription, offline synchronization, notifications, and role-based access.
-
-\subsection*{Level of Acceptability of the System}
-
-Respondents rated the proposed system Agree in usability (WM = 3.48), reliability (WM = 3.63), and data security (WM = 3.57). In usability, the lowest item was the fit of the design to users' digital skill level (WM = 3.01). In reliability, expectations for error-free operation were high (WM = 4.49), but accurate and timely notifications were rated lowest (WM = 2.56). In data security, respondents believed that only authorized personnel can view records (WM = 4.20) and that the login would be secure (WM = 4.24), but trust in the system keeping health information private (WM = 3.05) and comfort in providing personal information (WM = 2.80) were lower.
-
-\subsection*{Extent of Software Evaluation}
-
-Functionality testing with 40 testers gave an overall weighted mean of 3.63 (Agree). Functional Suitability (WM = 3.69) was rated Functional; Performance Efficiency (WM = 3.90), Security (WM = 3.60), and Overall (WM = 4.10) were rated Agree; and Reliability and Offline Capability was rated lowest (WM = 3.18, Somewhat Agree). The lowest-rated statement was automatic blocking of booked slots (WM = 2.63, Moderately Functional). In the User Acceptance Testing, the 40 testers gave an overall mean of 2.80 (Somewhat Agree), which is about the same as the PSSUQ overall norm of 2.82. System Usefulness (M = 2.68, Agree) was better than its norm of 2.80, Information Quality (M = 3.02, Somewhat Agree) was equal to its norm of 3.02, and Interface Quality (M = 2.87, Somewhat Agree) was less favorable than its norm of 2.49. The items with the least favorable means were comfort of use (M = 3.90), clarity of screen organization (M = 3.88), and clarity of error messages (M = 3.58), all rated Neutral.
-
-Collectively, the findings show that current practices favor staff-side record keeping but leave scheduling, waiting time, and patient access to records weak. Appointment tracking and double-booking were the most severe problems, and respondents considered the proposed features very important. The prototype performed its main functions and received a moderately favorable usability rating, although slot blocking, error-free operation, offline synchronization, error messages, and screen organization need improvement.
 \section{Conclusions}
 
 The current practices at the Rural Health Unit support basic records keeping but are inconsistent in scheduling and appointment coordination. Patients have limited access to their own records and experience long waiting times.
@@ -1576,14 +1511,15 @@ Overall, the study concludes that E-Health for All is a viable solution to the r
 
 \section{Recommendations}
 
-Based on the findings and conclusions of the study, the following recommendations are offered:
+Based on the findings and conclusions of the study, the following recommendations are offered in line with the four problems stated in the study:
 
-\textbf{For the Developers.} The developers should strengthen automatic slot blocking by enforcing booking rules on the server side in Supabase, so that overlapping bookings are rejected even when two users book at the same time, and then re-test the feature. They should improve stability by adding error logging and crash reporting and by testing on a wider range of devices and connection conditions. Offline saving and synchronization should be tested under repeated connection loss, including conflicts when the same record is edited offline and online, and load testing should be repeated with more concurrent users than the 30 simulated in this study. Error messages should be revised so that they clearly tell users how to fix a problem, and the screen layout should be reviewed to make the organization of information clearer, since these were among the least favorably rated usability items. To address privacy trust and digital skill gaps, audit logs should be presented clearly to administrators, a short privacy notice and consent screen should be added, and a simple guided tutorial should be provided for first-time users.
+\textbf{Current Practices.} Patient records management, doctor scheduling, and appointments at the Rural Health Unit are still largely manual and were practiced only Often to Sometimes. The Rural Health Unit is therefore recommended to adopt the E-Health for All system as its digitized platform for all three functions. Records should be stored digitally and patients should be able to view their own records, which was the lowest-rated indicator. Doctor availability should be recorded in the system and communicated in advance. Appointments should be booked and confirmed online to shorten waiting time.
 
-\textbf{For the Rural Health Unit and Local Government.} The Rural Health Unit is encouraged to conduct a supervised pilot before full adoption, with trained health workers and a designated system administrator. Orientation and training should be provided to health workers and residents, and support should be given for access to smartphones and internet connectivity where these are lacking.
+\textbf{Challenges Encountered.} The study proposes system features that address each challenge. Lost, damaged, or hard-to-verify records are addressed by digital storage with role-based access control. The lack of a clear availability record and health workers' multiple duties are addressed by a doctor-set availability calendar with a minimum thirty-minute gap between bookings. Double-bookings and the absence of an organized appointment tracking system are addressed by online booking, automatic slot blocking, reminders and notifications, and a status-tagged call history. The Rural Health Unit is recommended to implement these features and to designate a system administrator to maintain them.
 
-\textbf{For Future Researchers.} Future researchers are encouraged to re-evaluate the system with licensed doctors, who were not among the testers in this study, particularly for availability setting and e-prescription. The usability evaluation should also be repeated after the recommended refinements with a larger and more varied group of respondents, to confirm the favorable ratings found here. Future studies may also extend the evaluation to other barangays and health facilities. They may examine long-term adoption, cost-effectiveness, and the features excluded from this study, such as laboratory integration, referral interoperability, and payment processing.
+\textbf{System Designed.} Respondents rated all proposed features Very Important so the developers should keep them and strengthen the weakest ones found in testing. Automatic slot blocking should be enforced on the server side in Supabase so that overlapping bookings are rejected even when two users' book at the same time, and then re-tested. Stability should be improved through error logging, crash reporting, and testing on more devices and connection conditions. Offline saving and synchronization should be tested under repeated connection loss, including conflicts when the same record is edited offline and online, and load testing should use more than the 30 concurrent users simulated in this study. A supervised pilot with trained health workers is recommended before full adoption. Future researchers should re-evaluate the system with licensed doctors, who were not among the testers, particularly for availability setting and e-prescription.
 
+\textbf{Acceptability.} The system was rated acceptable in usability, reliability, and data security and these ratings should be sustained by addressing the lowest-rated items. Error messages should be revised so that they clearly tell users how to fix a problem, and the screen layout should be reviewed to make the organization of information clearer, since these were among the least favorably rated usability items. A simple guided tutorial and orientation for health workers and residents should address the gap with users' digital skills. A short privacy notice and consent screen and clearly presented audit logs for administrators should build trust in how personal information is handled. Notification accuracy should also be improved. The usability evaluation should be repeated after these refinements with a larger and more varied group of respondents. Future studies may extend the evaluation to other barangays and health facilities and examine long-term adoption, cost-effectiveness, and the features excluded from this study, such as laboratory integration, referral interoperability, and payment processing.
 
 %\section{Conclusions}
 
@@ -1593,10 +1529,14 @@ Based on the findings and conclusions of the study, the following recommendation
 % References
 %-----------------------------
 
+%-----------------------------
+% References
+%-----------------------------
+
 \clearpage
 \nocite{*}
+\addtocontents{toc}{\protect\newpage}
 \printbibliography[heading=bibintoc,title={Bibliography}]
-
 
 \clearpage
 
