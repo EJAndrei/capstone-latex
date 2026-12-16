@@ -60,6 +60,13 @@
 
 \graphicspath{{./}{./figures/}}
 
+\AtBeginEnvironment{table}{\renewcommand{\arraystretch}{1.0}}
+
+% ---- Spacing fixes: avoid stretched pages and stranded lines ----
+\raggedbottom                 % stops stretched spacing when pages aren't full
+\widowpenalty=10000           % no single last line stranded on the next page
+\clubpenalty=10000            % no single first line stranded at page bottom
+
 \begin{document}
 
 % Generate Title Page
@@ -92,20 +99,19 @@
 \begingroup
 \small
 \setlength{\parskip}{0pt}
-\renewcommand{\baselinestretch}{0.95}\selectfont
 \begin{center}
   \textbf{NAGA COLLEGE FOUNDATION, INC.}\\
   College of Computer Studies\\
   City of Naga\\[0.12in]
   \textbf{APPROVAL SHEET}
 \end{center}
+\vfill
 
 \noindent\hspace{0.5in}This capstone project of \textbf{IAN V. BRUZO, DOMINNICA SL. NARVATO, KRISTINE CARLA I. PARAISO, and EJ ANDREI J. VILLAMER} entitled \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE SYSTEM''} prepared and submitted in partial fulfillment of the requirements for the degree of \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM} has been examined and is recommended for acceptance and approval for oral examination.
 \vfill
 
 \sig{FRITZGERALD ENRIC T. IMPERIAL, MIT}{Adviser}
 \vfill
-
 \begin{center}\textbf{THESIS COMMITTEE}\end{center}
 \vfill
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
@@ -113,10 +119,9 @@
 \noindent
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-\vfill
+\par\vfill\vspace{0.2in}
 \sig{LIELA B. GARDOSE, MBA}{Panel Secretary}
 \vfill
-
 \begin{center}\textbf{PANEL OF EXAMINERS}\end{center}
 \noindent\hspace{0.5in}Approved by the Committee on Oral Examinations on December 3, 2026.
 \vfill
@@ -126,8 +131,7 @@
 \noindent
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-\vfill
-\par\vspace{0.25in}
+\par\vfill\vspace{0.2in}
 \noindent\hspace{0.5in}Accepted and approved in partial fulfillment of the requirement for the degree \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM}.
 \vfill
 
@@ -287,8 +291,6 @@ E-Health for All is a feasible solution to the Rural Health Unit's records, sche
 
 \clearpage
 
-\clearpage
-
 %-----------------------------
 % Chapter 1
 %-----------------------------
@@ -374,9 +376,11 @@ This study is anchored on the following theories: the Task Technology Fit (TTF) 
 
 Figure~\ref{fig:theoretical} illustrates the theoretical foundations guiding the development of the E-Health for All telemedicine system for improving access in rural communities.
 
-Technology is most effectively utilized when its capabilities align with the tasks users must perform.
-Technology adoption is primarily driven by perceived usefulness, the degree to which a system improves work performance, and perceived ease of use, the degree to which it is free of effort. % TODO: add the cite key for Davis (Word ref [28]) here
-Holtz et al. \cite{ref71} applied TAM in 2022 specifically to telemedicine adoption among rural populations, affirming its applicability in this context. This theory directly shapes the acceptability evaluation instrument of the study by measuring whether health facility personnel perceive E-Health for All as useful, easy to use, and trustworthy enough to adopt.
+Technology is most effectively utilized when its capabilities align with the tasks users must perform. Thanthrige et al. \cite{ref67} reinforced this principle in a 2025 systematic review, confirming that task-technology alignment remains a critical determinant of healthcare technology adoption. This theory anchors the study by evaluating whether the three core features of E-Health for All digital patient records management, automated health worker scheduling, and online appointment booking fit the actual daily tasks of Panicuason health facility personnel, as a technically sound system that lacks this fit will be underused or abandoned.
+
+Technology adoption is shaped by five key attributes: relative advantage, compatibility, complexity, trialability, and observability. Tsogbe et al. \cite{ref68} applied this framework in 2026 within a telehealth adoption context in a developing-region setting, affirming its continued relevance in guiding digital health implementation. This theory guides the study by ensuring that the E-Health for All platform offers a clear operational advantage over the current paper-based system while remaining compatible with the existing workflows of Barangay Panicuason.
+
+Technology adoption is primarily driven by perceived usefulness, the degree to which a system improves work performance, and perceived ease of use, the degree to which it is free of effort. Holtz et al. \cite{ref71} applied TAM in 2022 specifically to telemedicine adoption among rural populations, affirming its applicability in this context. This theory directly shapes the acceptability evaluation instrument of the study by measuring whether health facility personnel perceive E-Health for All as useful, easy to use, and trustworthy enough to adopt.
 
 \section{Conceptual Framework}
 The Input-Process-Output (IPO) Framework, added with Feedback loop as the fourth component, is the approach utilized in the conceptualization of this study.
@@ -394,7 +398,7 @@ The Input-Process-Output (IPO) Framework, added with Feedback loop as the fourth
 
 Figure~\ref{fig:conceptual} presents the enhanced system paradigm is the approach utilized in the conceptualization of this study.
 
-The enhanced system paradigm is the approach utilized in the conceptualization of this study. The input came from various sources to gain a complete understanding of rural healthcare needs and readiness for technology, such as document analysis of health records, observations of healthcare-seeking behaviors and travel times, surveys on evaluating user satisfaction and technology skills, and interviews gathering in-depth information about access challenges and provider readiness for telemedicine services. The processes involved includes, systems analysis and specification for system design, functional testing to ensure adherence to system requirements, usability testing to ensure the system meets the user needs, and acceptability evaluation to validate the system feasibility for deployment. The studys output is a web application with the following features like computer vision, security, authentication, verification, patient check-up history. The continues feedback mechanism will ensure iterative refinement of the system to remain user friendly, operational and align with rural healthcare. 
+The input came from various sources to gain a complete understanding of rural healthcare needs and readiness for technology, such as document analysis of health records, observations of healthcare-seeking behaviors and travel times, surveys on evaluating user satisfaction and technology skills, and interviews gathering in-depth information about access challenges and provider readiness for telemedicine services. The processes involved includes, systems analysis and specification for system design, functional testing to ensure adherence to system requirements, usability testing to ensure the system meets the user needs, and acceptability evaluation to validate the system feasibility for deployment. The study's output is a web application with the following features like computer vision, security, authentication, verification, patient check-up history. The continues feedback mechanism will ensure iterative refinement of the system to remain user friendly, operational and align with rural healthcare. 
 
 \section{Statement of the Problem}
 
@@ -467,6 +471,8 @@ This study benefits the following stakeholders in advancing rural healthcare del
 
 \section{Definition of Terms}
 
+This section provides clear and precise definitions of key terms used throughout the study, both conceptually and operationally.
+
 \textbf {E-health.} E-health refers to the use of information and communication technologies in healthcare delivery, including telemedicine, electronic medical records, and digital health platforms \cite{ref66}. In this study, it encompasses all electronically delivered health services through the proposed telemedicine platform for rural communities.
 
 \textbf {E-health for All.} E-health for All is a principle that advocates equal access to digital health technologies regardless of location, income, or technical ability \cite{ref20}. In this study, it refers to the commitment to developing inclusive and user-friendly telemedicine solutions for rural communities in Naga City.
@@ -481,8 +487,6 @@ This study benefits the following stakeholders in advancing rural healthcare del
 
 \textbf {Telehealth Platform.} A telehealth platform is a digital healthcare ecosystem integrating provider directories, patient information systems, and scheduling tools to facilitate remote healthcare delivery \cite{ref61}. In this study, it refers to the web-based system developed for Naga City.
 
-\clearpage
-
 %-----------------------------
 % Chapter 2
 %-----------------------------
@@ -492,6 +496,8 @@ This section outlines the research methodology. It covers the research design, p
 
 \section{Research Design}
 This study adopted a developmental-descriptive research design. The descriptive component documented the current practices and challenges in patient records management, doctor scheduling, and appointment systems of Barangay Panicuason Rural Health Unit, which answers the first and second research questions. The developmental component covered the design, development, and evaluation of the E-Health for All telemedicine system as the solution to those challenges, which answers the third and fourth research questions.
+
+\textbf{Software Development Methodology.} The system was developed using a user-centered design approach with iterative refinement, understanding user needs, specifying requirements, producing design solutions, and evaluating the designs. In the first step, the survey and interview findings from the health workers and residents defined the required features. In the design step, the use case, workflows, data flow diagrams, entity relationship diagram, and database schema were prepared, and the system was built with Dart and Flutter for the web and mobile applications and Supabase for the database, authentication, and real-time features.
 
 \section{Population and Sampling}
 This study involved two respondent groups. The first group comprised the 13 health facility personnel of Barangay Panicuason Rural Health Unit, selected through total enumeration as the primary end-users responsible for patient records management, health worker scheduling, and appointment handling. This group consisted of 7 Dental Health Workers, 1 Midwife, 1 Encoder, 1 Barangay Nutrition Scholar (BNS), 1 Supplemental Feeding Volunteer (SFV), 1 Community-Based Rehabilitation Specialist (CBRS), and 1 Barangay Social Welfare Aide (BSWA). Total enumeration was used for this group given the small and clearly defined population of facility personnel, allowing the study to capture data from all individuals directly responsible for the current manual processes under investigation.
@@ -625,8 +631,7 @@ and limitations. Findings will be shared with participating communities upon req
 
 \section{Statistical Tools}
 
-This section explained how the collected data were analyzed and interpreted to answer the research questions. 
-the research questions.
+This section explained how the collected data were analyzed and interpreted to answer the research questions.
 
 \subsubsection{Descriptive Statistics}
 
@@ -667,127 +672,9 @@ frequency of each response, the weighted mean was calculated using this formula:
     \item $\Sigma$ = summation symbol
 \end{itemize}
 
-For example, if 45 out of 60 rural residents say they want mobile access to health 
-records, the percentage would be calculated as $(45/60) \times 100 = 75\%$.
-
-\textbf{Frequency Distribution.} Frequency tables displaying how many respondents selected each response option. For instance, for a satisfaction question 
-with a 5-point scale, the frequency distribution might be presented as:
-
-\textbf{Weighted Mean.} For Likert-scale items where we want to account for the 
-frequency of each response, the weighted mean was calculated using this formula:
-
-\begin{equation*}
-    \text{Weighted Mean} = \frac{\Sigma(W \times f)}{N}
-\end{equation*}
-
-\noindent where:
-\begin{itemize}[label={}, leftmargin=0pt, itemsep=0pt]
-    \item $W$ = weight or scale value (1--5 for a 5-point Likert scale)
-    \item $f$ = frequency or number of respondents who chose that value
-    \item $N$ = total number of respondents
-    \item $\Sigma$ = summation symbol
-\end{itemize}
-
-
-\textbf{Likert Scale.} In this study, a 5-point Likert scale was used to measure the respondents' level of acceptability in terms of usability, reliability, and data security of the system, with 1 being the lowest and 5 being the highest to determine the overall rating. Table~\ref{tab:likert_acceptability} presents the verbal interpretation of the mean ranges.
-
-\begin{table}[H]
-    \centering
-    \caption{Likert Scale Mean Range and Verbal Interpretation}
-    \label{tab:likert_acceptability}
-    \small
-    \setlength{\tabcolsep}{4pt}
-    \begin{tabularx}{\textwidth}{@{}l *{4}{>{\raggedright\arraybackslash}X}@{}}
-        \toprule
-        \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\
-        \midrule
-        4.21--5.00 & Completely Agree & Highly Usable      & Highly Reliable      & Highly Secure \\
-        3.41--4.20 & Agree            & Usable             & Reliable             & Secure \\
-        2.61--3.40 & Somewhat Agree   & Moderately Usable  & Moderately Reliable  & Moderately Secure \\
-        1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\
-        1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\
-        \bottomrule
-    \end{tabularx}
-\end{table}
-
-\begin{table}[H]
-    \centering
-    \caption{Likert Scale for Frequency of Occurrence}
-    \label{tab:likert_frequency}
-    \begin{tabular}{cc}
-        \toprule
-        \textbf{Range} & \textbf{Verbal Rating} \\
-        \midrule
-        4.21--5.00 & Always \\
-        3.41--4.20 & Often \\
-        2.61--3.40 & Sometimes \\
-        1.81--2.60 & Rarely \\
-        1.00--1.80 & Never \\
-        \bottomrule
-    \end{tabular}
-\end{table}
-
-\begin{table}[H]
-    \centering
-    \caption{Likert Scale for Functionality}
-    \label{tab:likert_functionality}
-    \begin{tabular}{cc}
-        \toprule
-        \textbf{Range} & \textbf{Verbal Rating} \\
-        \midrule
-        4.21--5.00 & Very Functional \\
-        3.41--4.20 & Functional \\
-        2.61--3.40 & Moderately Functional \\
-        1.81--2.60 & Slightly Functional \\
-        1.00--1.80 & Not Functional \\
-        \bottomrule
-    \end{tabular}
-\end{table}
-
-\textbf{PSSUQ Scale.} The Post-Study System Usability Questionnaire (PSSUQ) was used to evaluate the perceived usability of the proposed system \cite{ref73,ref74}. Table~\ref{tab:pssuq_scale} presents the 7-point Likert scale employed to interpret the perceptions of the end users towards the developed system, covering perceived system usefulness, information quality, and interface quality.
-
-\begin{table}[H]
-    \centering
-    \caption{PSSUQ Scale Range}
-    \label{tab:pssuq_scale}
-    \begin{tabular}{ccl}
-        \toprule
-        \textbf{Scale} & \textbf{Range} & \textbf{Interpretation} \\
-        \midrule
-        1 & 1.00--1.85 & Strongly Agree \\
-        2 & 1.86--2.71 & Agree \\
-        3 & 2.72--3.57 & Somewhat Agree \\
-        4 & 3.58--4.42 & Neutral \\
-        5 & 4.43--5.28 & Somewhat Disagree \\
-        6 & 5.29--6.14 & Disagree \\
-        7 & 6.15--7.00 & Strongly Disagree \\
-        \bottomrule
-    \end{tabular}
-\end{table}
-
-Table~\ref{tab:pssuq_norms} presents the standardized scale norms for the PSSUQ, derived from the benchmark studies established by Sauro and Lewis \cite{ref75}. These metrics provide an empirical baseline against which the evaluated system's usability scores can be directly compared.
-
-\begin{table}[H]
-    \centering
-    \caption{PSSUQ Scale Norms and Confidence Intervals}
-    \label{tab:pssuq_norms}
-    \begin{tabular}{lcc}
-        \toprule
-        \textbf{PSSUQ Scale} & \textbf{Mean Score Norms} & \textbf{99\% Confidence Interval} \\
-        \midrule
-        System Usefulness   & 2.80 & 2.62 -- 3.02 \\
-        Information Quality & 3.02 & 2.57 -- 3.02 \\
-        Interface Quality   & 2.49 & 2.79 -- 3.24 \\
-        Overall             & 2.82 & 2.28 -- 2.71 \\
-        \bottomrule
-    \end{tabular}
-\end{table}
-
 \section{Statistical Treatment of Data}
 
 In this study, a 5-point Likert scale was used to measure the respondents' level of acceptability in terms of usability, reliability, and data security of the system, with 1 being the lowest and 5 being the highest to determine the overall rating. Table~\ref{tab:likert_acceptability} presents the verbal interpretation of the mean ranges.
-
-\clearpage
 
 \begin{table}[H]
     \centering
@@ -843,8 +730,6 @@ In this study, a 5-point Likert scale was used to measure the respondents' level
 \end{table}
 
 \textbf{PSSUQ Scale.} The Post-Study System Usability Questionnaire (PSSUQ) was used to evaluate the perceived usability of the proposed system \cite{ref73,ref74}. Table~\ref{tab:pssuq_scale} presents the 7-point Likert scale employed to interpret the perceptions of the end users towards the developed system, covering perceived system usefulness, information quality, and interface quality.
-
-\clearpage
 
 \begin{table}[H]
     \centering
@@ -903,16 +788,14 @@ administrators. All actors can register and log in to the system. Patients and d
 utilize a mobile application, while system administrators access a dedicated website 
 application.
 
-\clearpage
 \begin{figure}[H]
     \centering
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Use Case Diagram}
     \label{fig:use_case_diagram}
-    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth,height=0.85\textheight,keepaspectratio]{UseCaseDiagram.jpg}}
+    \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth,height=0.60\textheight,keepaspectratio]{UseCaseDiagram.jpg}}
 \end{figure}
 Figure~\ref{fig:use_case_diagram} illustrates the interactions of the three actors, the patient, doctor, and system administrator, with the E-Health for All system.
-\clearpage
 
 \subsubsection{System Workflows}
 
@@ -923,11 +806,9 @@ The system workflows illustrate the sequential processes and decision points for
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{System Workflow Diagram}
     \label{fig:workflows}
-    \includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{System_Workflows}
+    \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{System_Workflows}
 \end{figure}
 Figure~\ref{fig:workflows} illustrates the sequential processes and decision points of the patient, health worker, and admin workflows, from login to booking, record updating, and system management.
-
-\clearpage
 
 \textbf{Patient Flow.} The patient workflow begins with login or registration. After authentication, patients select services through a color-coded appointment calendar that shows only open dates and times. They then confirm a booking, whose professional fee stays hidden until the provider accepts the request and then appears only in the in-app chat. Once the booking is accepted, patients receive a pop-up notification to join the video consultation directly, with an in-call chat box showing join and waiting status messages. This streamlined process ensures efficient, transparent, and timely access to healthcare services.
 
@@ -939,13 +820,12 @@ Figure~\ref{fig:workflows} illustrates the sequential processes and decision poi
 
 The Context Diagram shows the entire data flow of the E-Health for All Telemedicine System, where four external entities --- Patient, Doctor, BHW, and Admin exchange certain data with the system. This diagram serves as a foundation for designing the system. The data coming into and out of the system is clearly represented.
 
-\clearpage
 \begin{figure}[H]
     \centering
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
-    \caption{DFD Level 0}
+    \caption{Data Flow Diagram Level 0}
     \label{fig:dfd_level0}
-    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.92\textheight,keepaspectratio]{dfd_level0}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.60\textheight,keepaspectratio]{dfd_level0}}
 \end{figure}
 Figure~\ref{fig:dfd_level0} illustrates the context diagram, showing the data exchanged between the system and its four external entities: the patient, doctor, BHW, and admin.
 \subsubsection{DFD Level 1}
@@ -955,12 +835,11 @@ The DFD Level 1 data flow diagram further breaks down the system into its main f
 \begin{figure}[H]
     \centering
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
-    \caption{DFD Level 1}
+    \caption{Data Flow Diagram Level 1}
     \label{fig:dfd_level1}
     \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.66\textheight,keepaspectratio]{new update dfd level 1.jpg}}
 \end{figure}
 Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.
-\clearpage
 
 % \section{Software Development Process}
 
@@ -972,7 +851,7 @@ The ERD visualizes each entity within the database design of the system, which i
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Entity Relationship Diagram}
     \label{fig:erd}
-    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.70\textheight,keepaspectratio]{User-DrivenHealthcare}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{User-DrivenHealthcare}}
 \end{figure}
 Figure~\ref{fig:erd} illustrates the nine database entities and the primary and foreign keys that link them.
 
@@ -984,14 +863,13 @@ The Data Schema presents the complete database structure of the E-Health for All
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Data Schema}
     \label{fig:dataschema}
-    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{new data schema.jpeg}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{new data schema.jpeg}}
 \end{figure}
 Figure~\ref{fig:dataschema} presents the database tables with their fields, data types, and constraints, which expand the ERD into its technical structure.
-\clearpage
 
-\section{System Architecture}	
+\section*{System Architecture}	
 
-\indent The E-Health for All Telemedicine System architecture, shown in Figure 5, connects three stakeholder groups healthcare providers, rural residents, and system administrators through a layered structure spanning user devices, connectivity, application services, integration, and data storage. The system is built around three core components in the Application Layer: (1) a web-based platform for healthcare providers, offering secure login, patient records management, clinical documentation, and digital prescription and certificate generation; (2) a mobile application for rural residents, enabling appointment scheduling through a color-coded availability calendar, medical record access, pop-up-notified video consultations with an in-call chat box and status-tagged call history, conditional professional-fee display, SMS reminders, health education content, and emergency contacts; and (3) a doctor and health worker scheduling system, maintaining provider profiles including specializations, availability, and consultation details 
+\indent The E-Health for All Telemedicine System architecture, shown in Figure~\ref{fig:architecture}, connects three stakeholder groups healthcare providers, rural residents, and system administrators through a layered structure spanning user devices, connectivity, application services, integration, and data storage. The system is built around three core components in the Application Layer: (1) a web-based platform for healthcare providers, offering secure login, patient records management, clinical documentation, and digital prescription and certificate generation; (2) a mobile application for rural residents, enabling appointment scheduling through a color-coded availability calendar, medical record access, pop-up-notified video consultations with an in-call chat box and status-tagged call history, conditional professional-fee display, SMS reminders, health education content, and emergency contacts; and (3) a doctor and health worker scheduling system, maintaining provider profiles including specializations, availability, and consultation details 
 
 
 \begin{figure}[H]
@@ -1024,8 +902,6 @@ To ensure the comprehensive validation and testing of the system's quality and r
 \textbf{Usability Testing.} The think-aloud protocol was conducted with 5 to 8 representative users who verbalized their thoughts while completing tasks as researchers observed and recorded difficulties and errors. Metrics included task completion rates, time on-task, error rates, and post-task satisfaction ratings. This qualitative and quantitative approach provided insights into user experience and identified areas for interface improvement.
 
 
-\clearpage
-
 %-----------------------------
 % Chapter 3
 %-----------------------------
@@ -1040,10 +916,9 @@ In terms of healthcare-seeking behavior, most respondents visited the RHU 4--6 t
 
 These demographics align with the Task--Technology Fit (TTF) theory's premise that technology adoption is influenced by users' familiarity with and access to the tools required to perform relevant tasks \cite{ref42} in this case, the relatively high existing smartphone and data access among respondents suggests a favorable fit between the target population and a mobile-based telemedicine solution.
 
-\begin{table}[H]
+\begin{table}[!ht]
 \centering
 \small
-\renewcommand{\arraystretch}{1.15}
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
@@ -1093,7 +968,6 @@ These demographics align with the Task--Technology Fit (TTF) theory's premise th
 \label{tab:demographic_profile}
 \end{table}
 
-\clearpage
 \section{Current Practices of Rural Healthcare Providers}
 
 Table~\ref{tab:cp_records} to~\ref{tab:cp_appt} presents the weighted mean scores for each indicator. With both healthcare providers and rural resident-users now represented in the sample (n=93), the results show a markedly different pattern from the facility-only findings reported previously.
@@ -1126,7 +1000,7 @@ Patient records management remains the strongest domain (WM = 3.43, Often). Reco
 \centering
 \caption{Current Practices in terms of Doctor and Health Worker Scheduling}
 \label{tab:cp_sched}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1138,7 +1012,7 @@ Patient records management remains the strongest domain (WM = 3.43, Often). Reco
 \midrule
 \textbf{Overall Weighted Mean --- Doctor and Health Worker Scheduling} & \textbf{3.22} & \textbf{Sometimes} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
@@ -1150,7 +1024,7 @@ Doctor and health worker scheduling was practiced only ``Sometimes'' (WM = 3.22)
 \centering
 \caption{Current Practices in terms of Appointment Systems}
 \label{tab:cp_appt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1162,7 +1036,7 @@ Doctor and health worker scheduling was practiced only ``Sometimes'' (WM = 3.22)
 \midrule
 \textbf{Overall Weighted Mean --- Appointment Systems} & \textbf{3.13} & \textbf{Sometimes} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
@@ -1171,7 +1045,6 @@ Doctor and health worker scheduling was practiced only ``Sometimes'' (WM = 3.22)
 Appointment systems were practiced ``Sometimes'' (WM = 3.13). The lowest-rated indicator was the convenience of booking or confirming appointments (Item 15, WM = 2.98, Sometimes), followed closely by patients being attended to within a reasonable waiting time (Item 14, WM = 3.01, Sometimes). The highest-rated indicator was appointments being arranged in an orderly and systematic manner (Item 11, WM = 3.37, Sometimes). This suggests that although appointments are generally arranged in an orderly way, respondents still find booking or confirming them inconvenient and experience delays before being attended to.
 
 This divergence between provider self-assessment and patient-facing experience is consistent with provider-patient perception gap literature, and reinforces the Task--Technology Fit \cite{ref55} rationale for the proposed system: a digital platform must not only support staff workflows but close the visibility gap that residents currently experience regarding their own records, worker availability, and appointment status.
-\clearpage
 \section{Challenges Encountered in the Current System}
 
 Table~\ref{tab:ch_records} to~\ref{tab:ch_appt} presents the weighted mean scores for each challenge indicator.
@@ -1180,7 +1053,7 @@ Table~\ref{tab:ch_records} to~\ref{tab:ch_appt} presents the weighted mean score
 \centering
 \caption{Challenges in Patient Records Management}
 \label{tab:ch_records}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1191,7 +1064,7 @@ Table~\ref{tab:ch_records} to~\ref{tab:ch_appt} presents the weighted mean score
 \midrule
 \textbf{Overall Weighted Mean --- Patient Records Challenges} & \textbf{3.29} & \textbf{Sometimes} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
@@ -1203,18 +1076,18 @@ Patient records management challenges were rated ``Sometimes'' overall (WM = 3.2
 \centering
 \caption{Challenges in Doctor and Health Worker Scheduling}
 \label{tab:ch_sched}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
-5. Scheduling conflicts among doctors/health workers occur & 3.06 & Sometimes \\
+5. Scheduling conflicts among doctors'/health workers occur & 3.06 & Sometimes \\
 6. No clear or updated record of availability & 3.62 & Often \\
 7. Health workers assigned to multiple duties simultaneously & 3.72 & Often \\
 8. Schedule changes not communicated to concerned staff & 2.62 & Sometimes \\
 \midrule
 \textbf{Overall Weighted Mean --- Scheduling Challenges} & \textbf{3.26} & \textbf{Sometimes} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
@@ -1225,7 +1098,7 @@ Doctor and Health Worker Scheduling challenges averaged 3.26 (Sometimes overall)
 \centering
 \caption{Challenges in Appointment Systems}
 \label{tab:ch_appt}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1236,7 +1109,7 @@ Doctor and Health Worker Scheduling challenges averaged 3.26 (Sometimes overall)
 \midrule
 \textbf{Overall Weighted Mean --- Appointment Challenges} & \textbf{3.58} & \textbf{Often} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
@@ -1244,15 +1117,15 @@ Doctor and Health Worker Scheduling challenges averaged 3.26 (Sometimes overall)
 
 Appointment system challenges averaged 3.58 (Often), the most severe domain in the combined results, with the absence of an organized tracking system (WM = 3.73) and double-bookings or missed appointments without notice (WM = 3.69) as the most persistent issues \cite{ref50} similarly found that the lack of digital appointment management in Philippine rural health centers contributes significantly to extended waiting times and patient dissatisfaction, a pattern reflected here in the elevated rating for long waiting times before being attended to (WM = 3.40).
 
+These elevated ratings higher than the facility-only round, where the same domains averaged only ``Sometimes'' indicate that rural resident-users experience appointment-related breakdowns more acutely than facility staff report experiencing them from their own operational vantage point. This gap between provider self-assessment and patient-facing experience reinforces that the challenges are not merely occasional lapses but a recurring pattern of inefficiency that compounds over time, particularly in the appointment and scheduling domains. These findings validate the need for a digital solution that addresses record organization, scheduling conflict detection, appointment tracking, and automated reminders all of which are core features of the proposed E-Health for All system.
+
 \section{System Design and Plans for the Prototype}
 
 \indent This section presents the importance ratings for proposed system features. Table~\ref{tab:proposed_features} describes the design plans for the prototype, including the use case, workflow, and database schema.
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.4}
-\footnotesize\textit{Scale: 5 = Very Important (4.21--5.00), 4 = Important (3.41--4.20), 3 = Moderately Important (2.61--3.40), 2 = Slightly Important (1.81--2.60), 1 = Not Important (1.00--1.80)}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Proposed System Feature} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1264,16 +1137,18 @@ Appointment system challenges averaged 3.58 (Often), the most severe domain in t
 \midrule
 \textbf{Overall Weighted Mean}                                      & \textbf{4.67} & \textbf{Very Important} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Importance of Proposed Features}
 \label{tab:proposed_features}
+
+\vspace{4pt}
+\footnotesize\textit{Note: Scale: 5 = Very Important (4.21--5.00), 4 = Important (3.41--4.20), 3 = Moderately Important (2.61--3.40), 2 = Slightly Important (1.81--2.60), 1 = Not Important (1.00--1.80)}
 \end{table}
 
 All five proposed features received ``Very Important'' ratings, with an overall weighted mean of 4.67. Secure login and role-based access control (WM = 4.85) ranked highest, reflecting a strong awareness among health workers of data privacy obligations under the Data Privacy Act of 2012. Automated reminders (WM = 4.81) ranked second, directly addressing the challenge of missed appointments. Online appointment booking (WM = 4.60) and digital storage (WM = 4.56) also scored highly, validating the core functional design of the proposed system. These ratings are consistent with the TAM framework \cite{ref56}, where perceived usefulness as evidenced by the high importance ratings is a primary determinant of technology adoption intention.
 
-\clearpage
 \section{Perceived Level of Acceptability of the Prototype}
 
 Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted mean scores for each indicator.
@@ -1283,7 +1158,7 @@ Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted me
 \centering
 \caption{Perceived of Usability}
 \label{tab:acc_usability}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1294,7 +1169,7 @@ Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted me
 \midrule
 \textbf{Overall Weighted Mean --- Usability} & \textbf{3.48} & \textbf{Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
@@ -1302,11 +1177,11 @@ Table~\ref{tab:acc_usability} to~\ref{tab:acc_security} presents the weighted me
 
 Usability had the lowest weighted mean (3.48, Agree). Respondents were most confident in completing tasks with minimal effort (Item 2, WM = 3.69) and in the system's ease of learning and navigation (Item 1, WM = 3.59). However, they rated the design's fit for their digital skill level lowest (Item 4, WM = 3.01, Somewhat Agree). This gap suggests that while the system is expected to be functional, some respondents remain unsure if it will accommodate varying digital literacy levels consistent with documented literacy barriers in rural Philippine telehealth studies \cite{ref6,ref7}.
 
-\begin{table}[!t]
+\begin{table}[H]
 \centering
 \caption{Perceived of Reliability}
 \label{tab:acc_reliability}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1317,7 +1192,7 @@ Usability had the lowest weighted mean (3.48, Agree). Respondents were most conf
 \midrule
 \textbf{Overall Weighted Mean --- Reliability} & \textbf{3.63} & \textbf{Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
@@ -1329,7 +1204,7 @@ Reliability (WM = 3.63). Respondents expected the system to work without errors 
 \centering
 \caption{Perceived of Data Security}
 \label{tab:acc_security}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1340,7 +1215,7 @@ Reliability (WM = 3.63). Respondents expected the system to work without errors 
 \midrule
 \textbf{Overall Weighted Mean --- Data Security} & \textbf{3.57} & \textbf{Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
@@ -1354,25 +1229,24 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \indent Table~\ref{tab:eval_demographic} shows the demographic profile of the 40 testers who evaluated the E-Health for All system. These testers are separate from the 93 respondents of the needs assessment survey. In terms of respondent type, 8 testers (20.0\%) were health facility personnel and 32 (80.0\%) were resident-users of Barangay Panicuason, which means that most of the evaluation reflects the experience of the intended end users of the system. Most of the testers were female (31 or 77.5\%), while 9 (22.5\%) were male. By age, the largest group was 25 to 34 years old (16 or 40.0\%), followed by 18 to 24 years old (11 or 27.5\%) and 35 to 44 years old (10 or 25.0\%). Only 3 testers (7.5\%) were 45 to 54 years old, and none were 55 years old or above. As to device use, 35 testers (87.5\%) used a phone and 5 (12.5\%) used a laptop. Overall, the testers were mostly young adult female residents who used the system on a mobile phone. Since no tester was aged 55 or above and few were older than 44, the results may not fully represent older residents.
 
-\begin{table}[H]
+\begin{table}[!ht]
 \centering
 \small
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
 \midrule
-\multicolumn{3}{l}{\textbf{Respondent Type}} \\
+\multicolumn{3}{@{}l}{\textbf{Respondent Type}} \\
 \quad Health Facility Personnel (RHU) & 8 & 20.0\% \\
 \quad Rural Resident-Users & 32 & 80.0\% \\
 \quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{Gender}} \\
+\multicolumn{3}{@{}l}{\textbf{Gender}} \\
 \quad Male & 9 & 22.5\% \\
 \quad Female & 31 & 77.5\% \\
 \quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{Age}} \\
+\multicolumn{3}{@{}l}{\textbf{Age}} \\
 \quad 18--24 years old & 11 & 27.5\% \\
 \quad 25--34 years old & 16 & 40.0\% \\
 \quad 35--44 years old & 10 & 25.0\% \\
@@ -1380,12 +1254,12 @@ Overall, these findings suggest that confidence in technical security mechanisms
 \quad 55 years old and above & 0 & 0.0\% \\
 \quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{Device Used}} \\
+\multicolumn{3}{@{}l}{\textbf{Device Used}} \\
 \quad Laptop / Desktop & 5 & 12.5\% \\
 \quad Phone & 35 & 87.5\% \\
 \quad \textbf{Total} & \textbf{40} & \textbf{100\%} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Demographic Profile of the System Evaluation}
@@ -1397,19 +1271,18 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \indent Table~\ref{tab:functionality} presents the weighted mean scores for each indicator. The system obtained an overall weighted mean of 3.63 (Agree). Functional Suitability was rated Functional (WM = 3.69), Performance Efficiency (WM = 3.90), Security (WM = 3.60), and Overall (WM = 4.10) were rated Agree, while Reliability and Offline Capability was rated Somewhat Agree (WM = 3.18). Testers considered the main features functional, but consistency under real use needs improvement.
 
-\begin{table}[H]
+\begin{table}[!ht]
 \centering
+\footnotesize
 \let\toprule\origtoprule
 \let\midrule\origmidrule
 \let\bottomrule\origbottomrule
-\footnotesize\textit{Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm} c c}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Statement} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
 
-\multicolumn{3}{l}{\textbf{A. Functional Suitability}} \\
+\multicolumn{3}{@{}l}{\textbf{A. Functional Suitability}} \\
 \quad 1. Registration and login work correctly.                              & 4.40 & Very Functional \\
 \quad 2. Available dates and times appear correctly in the calendar.         & 4.35 & Very Functional \\
 \quad 3. Booked slots are blocked automatically.                             & 2.63 & Moderately Functional \\
@@ -1420,13 +1293,13 @@ Overall, these findings suggest that confidence in technical security mechanisms
 \quad \textbf{Category Mean: Functional Suitability}                         & \textbf{3.69} & \textbf{Functional} \\
 \midrule
 
-\multicolumn{3}{l}{\textbf{B. Performance Efficiency}} \\
+\multicolumn{3}{@{}l}{\textbf{B. Performance Efficiency}} \\
 \quad 8. Pages and records load within an acceptable time.                   & 4.15 & Agree \\
 \quad 9. The system stays responsive when several people use it.             & 3.65 & Agree \\
 \quad \textbf{Category Mean: Performance Efficiency}                         & \textbf{3.90} & \textbf{Agree} \\
 \midrule
 
-\multicolumn{3}{l}{\textbf{C. Reliability and Offline Capability}} \\
+\multicolumn{3}{@{}l}{\textbf{C. Reliability and Offline Capability}} \\
 \quad 10. The system works without errors or crashes.                        & 2.88 & Somewhat Agree \\
 \quad 11. Records entered offline are saved on the device.                   & 3.23 & Somewhat Agree \\
 \quad 12. Offline records sync automatically when internet returns.          & 3.10 & Somewhat Agree \\
@@ -1434,25 +1307,28 @@ Overall, these findings suggest that confidence in technical security mechanisms
 \quad \textbf{Category Mean: Reliability and Offline Capability}             & \textbf{3.18} & \textbf{Somewhat Agree} \\
 \midrule
 
-\multicolumn{3}{l}{\textbf{D. Security}} \\
+\multicolumn{3}{@{}l}{\textbf{D. Security}} \\
 \quad 14. I can only access features allowed for my role.                    & 4.06 & Agree \\
 \quad 15. Unauthorized access attempts are blocked.                          & 3.73 & Agree \\
 \quad 16. User activity is recorded in audit logs.                           & 3.03 & Somewhat Agree \\
 \quad \textbf{Category Mean: Security}                                       & \textbf{3.60} & \textbf{Agree} \\
 \midrule
 
-\multicolumn{3}{l}{\textbf{E. Overall}} \\
+\multicolumn{3}{@{}l}{\textbf{E. Overall}} \\
 \quad 17. All main features work as intended.                                & 4.03 & Agree \\
 \quad 18. The system helps solve records, scheduling, and appointment problems. & 4.18 & Agree \\
 \quad \textbf{Category Mean: Overall}                                        & \textbf{4.10} & \textbf{Agree} \\
 \midrule
 \textbf{Overall Weighted Mean}                                               & \textbf{3.63} & \textbf{Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Functionality Testing Results}
 \label{tab:functionality}
+
+\vspace{4pt}
+\footnotesize\textit{Note: Scale: 5 = Completely Agree (4.21--5.00), 4 = Agree (3.41--4.20), 3 = Somewhat Agree (2.61--3.40), 2 = Slightly Agree (1.81--2.60), 1 = Not at All Agree (1.00--1.80)}
 \end{table}
 
 \textbf{Functional Suitability (WM = 3.69, Functional).} Registration and login (WM = 4.40) and the calendar display of available dates and times (WM = 4.35) were rated Very Functional. Patient records, e-prescriptions, and video consultation with in-call chat were rated Functional (WM = 3.93, 3.85, and 3.48). The lowest-rated statements were automatic blocking of booked slots (WM = 2.63) and vital signs recording (WM = 3.18), both Moderately Functional. Because double-bookings were a persistent problem in the current system (WM = 3.69, Table~\ref{tab:ch_appt}), the slot-blocking feature should be prioritized for refinement.
@@ -1468,11 +1344,13 @@ Overall, these findings suggest that confidence in technical security mechanisms
 \subsection*{User Acceptance Testing Results}
 
 \indent Software Evaluation instrument was used to the testers to assess the user's acceptance of the prototype in terms of System Usefulness, Information Quality, and Interface Quality.
+\subsubsection{System Usefulness}
+
+Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. The category mean of 2.68 falls under Agree and is lower (better) than the PSSUQ reference norm of 2.80 for SYSUSE. System Usefulness was the most favorably rated of the three categories. Testers rated ease of learning (Item 2.5) most favorably at 2.00, followed by simplicity of use (2.2) and overall satisfaction with ease of use (2.1), each at 2.25, and the belief that they could become productive quickly (2.6) at 2.63, all rated Agree. Quick task completion (2.3) was rated Somewhat Agree at 3.08, and comfort of use (2.4) had the least favorable mean at 3.90 (Neutral), with 13 of 40 testers (32.5\%) rating it 5 or 6. These results suggest that testers found the system easy to learn and use, but some did not feel fully comfortable using it, which points to a need for a short guided tutorial and a simpler flow for everyday tasks.
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.4}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
@@ -1485,7 +1363,7 @@ I believe I could become productive quickly using this system. & 2.63 & Agree \\
 \midrule
 \textbf{Category Mean} & \textbf{2.68} & \textbf{Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Respondents' Ratings on System Usefulness}
@@ -1494,10 +1372,13 @@ I believe I could become productive quickly using this system. & 2.63 & Agree \\
 
 \vspace{-1.5\baselineskip}
 
+\subsubsection{Information Quality}
+
+Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Quality. The category mean of 3.02 falls under Somewhat Agree and is equal to the PSSUQ reference norm of 3.02 for INFOQUAL. This was the least favorably rated category. Easy recovery from mistakes (2.8) received the strongest rating at 2.25 (Agree), with 27 of 40 testers (67.5\%) rating it 1 or 2, followed by the clarity of the information provided with the system (2.9, 2.55) and the usefulness of the information in completing tasks (2.11, 2.70), both rated Agree. Ease of finding needed information (2.10, 3.15) was rated Somewhat Agree. The clarity of error messages in telling users how to fix problems (2.7, 3.58) and the clarity of screen organization (2.12, 3.88) were rated Neutral, and 12 and 13 of 40 testers (30.0\% and 32.5\%), respectively, rated them 5 or higher. This points to the error messages and screen layout as areas for refinement. Overall, testers found the system's information fairly clear and helpful, but the wording of error messages and the organization of screens need improvement.
+
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.4}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
@@ -1510,7 +1391,7 @@ The organization of information on the screens was clear. & 3.88 & Neutral \\
 \midrule
 \textbf{Category Mean} & \textbf{3.02} & \textbf{Somewhat Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Respondents' Ratings on Information Quality}
@@ -1519,11 +1400,13 @@ The organization of information on the screens was clear. & 3.88 & Neutral \\
 
 \vspace{-1.5\baselineskip}
 
+\subsubsection{Interface Quality}
+
+Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. The category mean of 2.87 falls under Somewhat Agree and is higher (less favorable) than the PSSUQ reference norm of 2.49 for INTERQUAL. Testers found the interface pleasant (2.13, 2.52, Agree), but liking the interface (2.14, 3.25) and having the functions and capabilities they expect (2.15, 2.85) were rated Somewhat Agree. Only 9 of 40 testers (22.5\%) rated liking the interface 1 or 2, which makes it the weakest item in this category. Overall satisfaction with the system (2.16), which is part of the Overall score and is not counted in the Interface Quality mean, was rated Agree at 1.98, with 29 of 40 testers (72.5\%) rating it 1 or 2. This indicates that although testers were satisfied with the system overall, the interface design and available features did not fully meet their expectations and should be refined.
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.4}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Statement} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
@@ -1534,7 +1417,7 @@ Overall, I am satisfied with this system. & 1.98 & Agree \\
 \midrule
 \textbf{Category Mean} & \textbf{2.87} & \textbf{Somewhat Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Respondents' Ratings on Interface Quality}
@@ -1543,11 +1426,13 @@ Overall, I am satisfied with this system. & 1.98 & Agree \\
 
 \vspace{-1.5\baselineskip}
 
+\subsubsection{Overall User Acceptance Testing Results}
+
+Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The overall mean for usability was 2.80, interpreted as Somewhat Agree, which is about the same as the PSSUQ overall norm of 2.82 (lower, or better, by only 0.02). System Usefulness was the most favorably rated category (2.68, Agree), followed by Interface Quality (2.87) and Information Quality (3.02), both Somewhat Agree. Compared with the PSSUQ norms, System Usefulness was better than the norm (2.80), Information Quality was equal to the norm (3.02), and Interface Quality was less favorable than the norm (2.49). Overall satisfaction with the system (2.16) received a mean of 1.98 (Agree), with 29 of 40 testers (72.5\%) rating it 1 or 2. These results indicate a moderately favorable perception of the system's usability, with the interface and the information provided as the areas with the most room for improvement.
 
 \begin{table}[H]
 \centering
-\renewcommand{\arraystretch}{1.4}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Category} & \textbf{Mean} & \textbf{Interpretation} \\
 \midrule
@@ -1557,7 +1442,7 @@ Interface Quality & 2.87 & Somewhat Agree \\
 \midrule
 \textbf{Overall Mean} & \textbf{2.80} & \textbf{Somewhat Agree} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Overall Summary on Software Evaluation}
@@ -1565,8 +1450,6 @@ Interface Quality & 2.87 & Somewhat Agree \\
 \end{table}
 
 \vspace{-1.5\baselineskip}
-
-\clearpage
 
 %-----------------------------
 % Chapter 4
