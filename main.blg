@@ -1,17 +1,17 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'main.blg'
-[241] biber-MSWIN64:342> INFO - === 
-[314] Biber.pm:421> INFO - Reading 'main.bcf'
-[796] Biber.pm:999> INFO - Using all citekeys in bib section 0
-[827] Biber.pm:4487> INFO - Processing section 0
-[856] Biber.pm:4678> INFO - Looking for bibtex file 'references.bib' for section 0
-[946] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1158] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
-[1795] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1795] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1795] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
-[1795] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[1847] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[1894] bbl.pm:779> INFO - Output to main.bbl
-[1895] Biber.pm:132> WARN - legacy month field 'apr' in entry 'ref69' is not an integer - this will probably not sort properly.
-[1895] Biber.pm:134> INFO - WARNINGS: 1
+[158] biber-MSWIN64:342> INFO - === 
+[208] Biber.pm:421> INFO - Reading 'main.bcf'
+[886] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[906] Biber.pm:4487> INFO - Processing section 0
+[919] Biber.pm:4678> INFO - Looking for bibtex file 'references.bib' for section 0
+[991] bibtex.pm:1713> INFO - LaTeX decoding ...
+[1089] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[6340] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[6340] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[6341] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[6341] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[6404] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[6456] bbl.pm:779> INFO - Output to main.bbl
+[6456] Biber.pm:132> WARN - legacy month field 'apr' in entry 'ref69' is not an integer - this will probably not sort properly.
+[6456] Biber.pm:134> INFO - WARNINGS: 1

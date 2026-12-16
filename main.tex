@@ -101,34 +101,38 @@
 \end{center}
 
 \noindent\hspace{0.5in}This capstone project of \textbf{IAN V. BRUZO, DOMINNICA SL. NARVATO, KRISTINE CARLA I. PARAISO, and EJ ANDREI J. VILLAMER} entitled \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE SYSTEM''} prepared and submitted in partial fulfillment of the requirements for the degree of \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM} has been examined and is recommended for acceptance and approval for oral examination.
+\vfill
 
-\vspace{0.08in}
 \sig{FRITZGERALD ENRIC T. IMPERIAL, MIT}{Adviser}
+\vfill
 
 \begin{center}\textbf{THESIS COMMITTEE}\end{center}
-\vspace{-0.1in}
+\vfill
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
+\vfill
 \noindent
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-\vspace{0.06in}
-\sig{LIELA B. GARDOSE, MBA}{Panel Scribe}
+\vfill
+\sig{LIELA B. GARDOSE, MBA}{Panel Secretary}
+\vfill
 
-\begin{center}\textbf{APPROVAL}\end{center}
-\vspace{-0.1in}
-\noindent\hspace{0.5in}Accepted and approved by the Committee on Oral Examinations on December 3, 2026.
+\begin{center}\textbf{PANEL OF EXAMINERS}\end{center}
+\noindent\hspace{0.5in}Approved by the Committee on Oral Examinations on December 3, 2026.
+\vfill
 
-\vspace{0.04in}
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
+\vfill
 \noindent
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-
-\vspace{0.08in}
+\vfill
+\par\vspace{0.25in}
 \noindent\hspace{0.5in}Accepted and approved in partial fulfillment of the requirement for the degree \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM}.
+\vfill
 
-\vspace{0.04in}
 \sig{ANNA LORETTA C. ROMULO, PhD}{Dean}
+\par
 \endgroup
 
 \clearpage
@@ -693,7 +697,7 @@ frequency of each response, the weighted mean was calculated using this formula:
     \label{tab:likert_acceptability}
     \small
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{cllll}
+    \begin{tabularx}{\textwidth}{@{}l *{4}{>{\raggedright\arraybackslash}X}@{}}
         \toprule
         \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\
         \midrule
@@ -703,7 +707,7 @@ frequency of each response, the weighted mean was calculated using this formula:
         1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\
         1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\
         \bottomrule
-    \end{tabular}
+    \end{tabularx}
 \end{table}
 
 \begin{table}[H]
@@ -779,29 +783,105 @@ Table~\ref{tab:pssuq_norms} presents the standardized scale norms for the PSSUQ,
     \end{tabular}
 \end{table}
 
-%  \section{Statistical Treatment of Data}
+\section{Statistical Treatment of Data}
 
-% The data gathered will be interpreted using a five-point Likert scale to measure the respondents' attitudes, opinions, perceptions, and preferences regarding the user-centered telemedicine system. 
-	
-% Interpretation Scale. To interpret the weighted mean values obtained from Likert-scale questions, the following scale will be used
+In this study, a 5-point Likert scale was used to measure the respondents' level of acceptability in terms of usability, reliability, and data security of the system, with 1 being the lowest and 5 being the highest to determine the overall rating. Table~\ref{tab:likert_acceptability} presents the verbal interpretation of the mean ranges.
 
-% \begin{table}[h]
-%     \centering
-%     \caption{Frequency Distribution}
-%     \label{tab:frequency_distribution}
-%     \begin{tabular}{|l|c|c|} % Removed vertical bars (|) and adjusted alignment for clean look
-%         \toprule
-%         \textbf{Response Category} & \textbf{Number of Respondents} & \textbf{Percentage} \\ \hline
-%         \midrule % This line sits directly under the header row
-%         Very Satisfied      & 5  & 8.3\%  \\ \hline
-%         Satisfied           & 25 & 41.7\% \\ \hline
-%         Neutral             & 15 & 25.0\% \\ \hline
-%         Dissatisfied        & 10 & 16.7\% \\ \hline
-%         Very Dissatisfied   & 5  & 8.3\%  \\ \hline
-%         \textbf{Total}      & \textbf{60} & \textbf{100\%} \\ \hline
-%         \bottomrule % This is the final closing line at the very bottom
-%     \end{tabular}
-% \end{table}
+\clearpage
+
+\begin{table}[H]
+    \centering
+    \caption{Likert Scale Mean Range and Verbal Interpretation}
+    \label{tab:likert_acceptability}
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabularx}{\textwidth}{@{}l *{4}{>{\raggedright\arraybackslash}X}@{}}
+        \toprule
+        \textbf{Mean Range} & \textbf{Verbal Rating} & \textbf{Usability} & \textbf{Reliability} & \textbf{Data Security} \\
+        \midrule
+        4.21--5.00 & Completely Agree & Highly Usable      & Highly Reliable      & Highly Secure \\
+        3.41--4.20 & Agree            & Usable             & Reliable             & Secure \\
+        2.61--3.40 & Somewhat Agree   & Moderately Usable  & Moderately Reliable  & Moderately Secure \\
+        1.81--2.60 & Slightly Agree   & Slightly Usable    & Slightly Reliable    & Slightly Secure \\
+        1.00--1.80 & Not at All Agree & Not Usable         & Not Reliable         & Not Secure \\
+        \bottomrule
+    \end{tabularx}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Likert Scale for Frequency of Occurrence}
+    \label{tab:likert_frequency}
+    \begin{tabular}{cc}
+        \toprule
+        \textbf{Range} & \textbf{Verbal Rating} \\
+        \midrule
+        4.21--5.00 & Always \\
+        3.41--4.20 & Often \\
+        2.61--3.40 & Sometimes \\
+        1.81--2.60 & Rarely \\
+        1.00--1.80 & Never \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Likert Scale for Functionality}
+    \label{tab:likert_functionality}
+    \begin{tabular}{cc}
+        \toprule
+        \textbf{Range} & \textbf{Verbal Rating} \\
+        \midrule
+        4.21--5.00 & Very Functional \\
+        3.41--4.20 & Functional \\
+        2.61--3.40 & Moderately Functional \\
+        1.81--2.60 & Slightly Functional \\
+        1.00--1.80 & Not Functional \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\textbf{PSSUQ Scale.} The Post-Study System Usability Questionnaire (PSSUQ) was used to evaluate the perceived usability of the proposed system \cite{ref73,ref74}. Table~\ref{tab:pssuq_scale} presents the 7-point Likert scale employed to interpret the perceptions of the end users towards the developed system, covering perceived system usefulness, information quality, and interface quality.
+
+\clearpage
+
+\begin{table}[H]
+    \centering
+    \caption{PSSUQ Scale Range}
+    \label{tab:pssuq_scale}
+    \begin{tabular}{ccl}
+        \toprule
+        \textbf{Scale} & \textbf{Range} & \textbf{Interpretation} \\
+        \midrule
+        1 & 1.00--1.85 & Strongly Agree \\
+        2 & 1.86--2.71 & Agree \\
+        3 & 2.72--3.57 & Somewhat Agree \\
+        4 & 3.58--4.42 & Neutral \\
+        5 & 4.43--5.28 & Somewhat Disagree \\
+        6 & 5.29--6.14 & Disagree \\
+        7 & 6.15--7.00 & Strongly Disagree \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Table~\ref{tab:pssuq_norms} presents the standardized scale norms for the PSSUQ, derived from the benchmark studies established by Sauro and Lewis \cite{ref75}. These metrics provide an empirical baseline against which the evaluated system's usability scores can be directly compared.
+
+\begin{table}[H]
+    \centering
+    \caption{PSSUQ Scale Norms and Confidence Intervals}
+    \label{tab:pssuq_norms}
+    \begin{tabular}{lcc}
+        \toprule
+        \textbf{PSSUQ Scale} & \textbf{Mean Score Norms} & \textbf{99\% Confidence Interval} \\
+        \midrule
+        System Usefulness   & 2.80 & 2.62 -- 3.02 \\
+        Information Quality & 3.02 & 2.57 -- 3.02 \\
+        Interface Quality   & 2.49 & 2.79 -- 3.24 \\
+        Overall             & 2.82 & 2.28 -- 2.71 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
 
 \section{System Design and Architecture}
 
@@ -964,21 +1044,21 @@ These demographics align with the Task--Technology Fit (TTF) theory's premise th
 \centering
 \small
 \renewcommand{\arraystretch}{1.15}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
 \midrule
-\multicolumn{3}{l}{\textbf{Respondent Type}} \\
+\multicolumn{3}{@{}l}{\textbf{Respondent Type}} \\
 \quad Health Facility & 13 & 13.98\% \\
 \quad Resident & 80 & 86.02\% \\
 \quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{A. Sex}} \\
+\multicolumn{3}{@{}l}{\textbf{A. Sex}} \\
 \quad Female & 54 & 58.06\% \\
 \quad Male & 39 & 41.94\% \\
 \quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{B. Age Bracket}} \\
+\multicolumn{3}{@{}l}{\textbf{B. Age Bracket}} \\
 \quad Below 25 years old & 10 & 10.75\% \\
 \quad 25--34 years old & 25 & 26.88\% \\
 \quad 35--44 years old & 39 & 41.94\% \\
@@ -986,27 +1066,27 @@ These demographics align with the Task--Technology Fit (TTF) theory's premise th
 \quad 65 years old and above & 2 & 2.15\% \\
 \quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\
+\multicolumn{3}{@{}l}{\textbf{C. Frequency of Visits to Brgy. Panicuason RHU}} \\
 \quad Once at a time & 11 & 11.83\% \\
 \quad 2--3 times & 33 & 35.48\% \\
 \quad 4--6 times & 34 & 36.56\% \\
 \quad More than 6 times & 15 & 16.13\% \\
 \quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{D. Access to Mobile Data and Internet}} \\
+\multicolumn{3}{@{}l}{\textbf{D. Access to Mobile Data and Internet}} \\
 \quad Yes, I own a smartphone with mobile data & 48 & 51.61\% \\
 \quad Yes, but I rely on Wi-Fi/shared data & 37 & 39.78\% \\
 \quad No personal smartphone & 8 & 8.60\% \\
 \quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
 \midrule
-\multicolumn{3}{l}{\textbf{E. Travel Time to RHU}} \\
+\multicolumn{3}{@{}l}{\textbf{E. Travel Time to RHU}} \\
 \quad Less than 15 mins & 25 & 26.88\% \\
 \quad 15--30 mins & 39 & 41.94\% \\
 \quad 30--60 mins & 13 & 13.98\% \\
 \quad More than 1 hour & 16 & 17.20\% \\
 \quad \textbf{Total} & \textbf{93} & \textbf{100\%} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \caption{Demographic Profile of Survey Respondents}
@@ -1022,7 +1102,7 @@ Table~\ref{tab:cp_records} to~\ref{tab:cp_appt} presents the weighted mean score
 \centering
 \caption{Current Practices in terms of Patient Records Management}
 \label{tab:cp_records}
-\begin{tabular}{>{\raggedright\arraybackslash}p{9cm}cc}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
 \toprule
 \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
 \midrule
@@ -1034,7 +1114,7 @@ Table~\ref{tab:cp_records} to~\ref{tab:cp_appt} presents the weighted mean score
 \midrule
 \textbf{Overall Weighted Mean --- Patient Records Management} & \textbf{3.43} & \textbf{Often} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 
 \vspace{4pt}
 \footnotesize\textit{Note: Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20), 3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
@@ -1385,12 +1465,9 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \textbf{Overall (WM = 4.10, Agree).} Testers agreed that all main features work as intended (WM = 4.03) and that the system helps solve records, scheduling, and appointment problems (WM = 4.18). This is consistent with the Technology Acceptance Model's view that perceived usefulness drives adoption \cite{ref71}.
 
-\subsection{User Acceptance Testing Results}
+\subsection*{User Acceptance Testing Results}
 
 \indent Software Evaluation instrument was used to the testers to assess the user's acceptance of the prototype in terms of System Usefulness, Information Quality, and Interface Quality.
-\subsubsection{System Usefulness}
-
-Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. The category mean of 2.68 falls under Agree and is lower (better) than the PSSUQ reference norm of 2.80 for SYSUSE. System Usefulness was the most favorably rated of the three categories. Testers rated ease of learning (Item 2.5) most favorably at 2.00, followed by simplicity of use (2.2) and overall satisfaction with ease of use (2.1), each at 2.25, and the belief that they could become productive quickly (2.6) at 2.63, all rated Agree. Quick task completion (2.3) was rated Somewhat Agree at 3.08, and comfort of use (2.4) had the least favorable mean at 3.90 (Neutral), with 13 of 40 testers (32.5\%) rating it 5 or 6. These results suggest that testers found the system easy to learn and use, but some did not feel fully comfortable using it, which points to a need for a short guided tutorial and a simpler flow for everyday tasks.
 
 \begin{table}[H]
 \centering
@@ -1417,10 +1494,6 @@ I believe I could become productive quickly using this system. & 2.63 & Agree \\
 
 \vspace{-1.5\baselineskip}
 
-\subsubsection{Information Quality}
-
-Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Quality. The category mean of 3.02 falls under Somewhat Agree and is equal to the PSSUQ reference norm of 3.02 for INFOQUAL. This was the least favorably rated category. Easy recovery from mistakes (2.8) received the strongest rating at 2.25 (Agree), with 27 of 40 testers (67.5\%) rating it 1 or 2, followed by the clarity of the information provided with the system (2.9, 2.55) and the usefulness of the information in completing tasks (2.11, 2.70), both rated Agree. Ease of finding needed information (2.10, 3.15) was rated Somewhat Agree. The clarity of error messages in telling users how to fix problems (2.7, 3.58) and the clarity of screen organization (2.12, 3.88) were rated Neutral, and 12 and 13 of 40 testers (30.0\% and 32.5\%), respectively, rated them 5 or higher. This points to the error messages and screen layout as areas for refinement. Overall, testers found the system's information fairly clear and helpful, but the wording of error messages and the organization of screens need improvement.
-
 \begin{table}[H]
 \centering
 \renewcommand{\arraystretch}{1.4}
@@ -1446,9 +1519,6 @@ The organization of information on the screens was clear. & 3.88 & Neutral \\
 
 \vspace{-1.5\baselineskip}
 
-\subsubsection{Interface Quality}
-
-Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. The category mean of 2.87 falls under Somewhat Agree and is higher (less favorable) than the PSSUQ reference norm of 2.49 for INTERQUAL. Testers found the interface pleasant (2.13, 2.52, Agree), but liking the interface (2.14, 3.25) and having the functions and capabilities they expect (2.15, 2.85) were rated Somewhat Agree. Only 9 of 40 testers (22.5\%) rated liking the interface 1 or 2, which makes it the weakest item in this category. Overall satisfaction with the system (2.16), which is part of the Overall score and is not counted in the Interface Quality mean, was rated Agree at 1.98, with 29 of 40 testers (72.5\%) rating it 1 or 2. This indicates that although testers were satisfied with the system overall, the interface design and available features did not fully meet their expectations and should be refined.
 
 \begin{table}[H]
 \centering
@@ -1473,9 +1543,6 @@ Overall, I am satisfied with this system. & 1.98 & Agree \\
 
 \vspace{-1.5\baselineskip}
 
-\subsubsection{Overall User Acceptance Testing Results}
-
-Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The overall mean for usability was 2.80, interpreted as Somewhat Agree, which is about the same as the PSSUQ overall norm of 2.82 (lower, or better, by only 0.02). System Usefulness was the most favorably rated category (2.68, Agree), followed by Interface Quality (2.87) and Information Quality (3.02), both Somewhat Agree. Compared with the PSSUQ norms, System Usefulness was better than the norm (2.80), Information Quality was equal to the norm (3.02), and Interface Quality was less favorable than the norm (2.49). Overall satisfaction with the system (2.16) received a mean of 1.98 (Agree), with 29 of 40 testers (72.5\%) rating it 1 or 2. These results indicate a moderately favorable perception of the system's usability, with the interface and the information provided as the areas with the most room for improvement.
 
 \begin{table}[H]
 \centering
