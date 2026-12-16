@@ -83,44 +83,50 @@
 
 \clearpage
 % ---------- Approval Sheet ----------
-\newcommand{\sig}[2]{\begin{center}\textbf{#1}\\#2\end{center}\vspace{0.15in}}
+\newcommand{\sig}[2]{\begin{center}\textbf{#1}\\#2\end{center}\vspace{0.04in}}
 \thispagestyle{empty}
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\renewcommand{\baselinestretch}{0.95}\selectfont
 \begin{center}
   \textbf{NAGA COLLEGE FOUNDATION, INC.}\\
   College of Computer Studies\\
-  City of Naga\\[0.3in]
+  City of Naga\\[0.12in]
   \textbf{APPROVAL SHEET}
 \end{center}
 
 \noindent\hspace{0.5in}This capstone project of \textbf{IAN V. BRUZO, DOMINNICA SL. NARVATO, KRISTINE CARLA I. PARAISO, and EJ ANDREI J. VILLAMER} entitled \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE SYSTEM''} prepared and submitted in partial fulfillment of the requirements for the degree of \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM} has been examined and is recommended for acceptance and approval for oral examination.
 
-\vspace{0.2in}
+\vspace{0.08in}
 \sig{FRITZGERALD ENRIC T. IMPERIAL, MIT}{Adviser}
 
 \begin{center}\textbf{THESIS COMMITTEE}\end{center}
+\vspace{-0.1in}
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
 \noindent
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-\vspace{0.15in}
+\vspace{0.06in}
 \sig{LIELA B. GARDOSE, MBA}{Panel Scribe}
 
 \begin{center}\textbf{APPROVAL}\end{center}
+\vspace{-0.1in}
 \noindent\hspace{0.5in}Accepted and approved by the Committee on Oral Examinations on December 3, 2026.
 
-\vspace{0.1in}
+\vspace{0.04in}
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
 \noindent
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
 \begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
 
-\vspace{0.2in}
+\vspace{0.08in}
 \noindent\hspace{0.5in}Accepted and approved in partial fulfillment of the requirement for the degree \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM}.
 
-\vspace{0.1in}
+\vspace{0.04in}
 \sig{ANNA LORETTA C. ROMULO, PhD}{Dean}
+\endgroup
 
-\thispagestyle{empty}   % hides the page number on the overflow page
 \clearpage
 
 % ---------- Secretary's Certification ----------
@@ -862,10 +868,11 @@ The DFD Level 1 data flow diagram further breaks down the system into its main f
 \clearpage
 \begin{figure}[H]
     \centering
+    \captionsetup{justification=raggedright,singlelinecheck=false}
     \makebox[\textwidth][c]{%
-        \rotatebox{90}{\parbox{0.9\textheight}{\captionsetup{justification=raggedright,singlelinecheck=false}\captionof{figure}{DFD Level 1}\label{fig:dfd_level1}\par\vspace{4pt}\noindent Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.}}%
-        \hspace{0.5em}%
-        \includegraphics[width=0.9\textheight,height=1.15\textwidth,keepaspectratio,angle=90]{dfd_level1_fixed}%
+        \rotatebox{90}{\parbox{0.97\textheight}{\captionof{figure}{DFD Level 1}\label{fig:dfd_level1}\par\vspace{4pt}\noindent Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.}}%
+        \hspace{0.2em}%
+        \includegraphics[width=0.97\textheight,height=1.1\textwidth,keepaspectratio,angle=90]{new update dfd level 1.jpg}%
     }
 \end{figure}
 \clearpage
@@ -1919,6 +1926,53 @@ Based on the findings and conclusions of the study, the following recommendation
     \includegraphics[width=0.95\textwidth]{#2}
   \end{figure}%
 }
+
+% ---- smaller version (single photo) ----
+\newcommand{\appxfigsmall}[2][]{%
+  \stepcounter{appxitem}%
+  \begin{figure}[H]
+    \ifdefempty{\appxpending}{}{%
+      \edef\appxtmp{\noexpand\addcontentsline{toc}{section}{Appendix \Alph{appxgroup}: \appxpending}}%
+      \appxtmp
+      \gdef\appxpending{}%
+    }%
+    \ifstrempty{#1}%
+      {\caption*{Appendix \Alph{appxgroup}-\arabic{appxitem}: \appxtitle}}%
+      {\caption*{Appendix \Alph{appxgroup}-\arabic{appxitem}: #1}}
+    \centering
+    \includegraphics[width=0.6\textwidth,height=0.4\textheight,keepaspectratio]{#2}
+  \end{figure}%
+}
+
+% ---- two photos side by side, caption centered above, labels above photos ----
+% usage: \appxpair{file1}{Label 1}{file2}{Label 2}
+\newcommand{\appxpair}[4]{%
+  \stepcounter{appxitem}%
+  \begin{figure}[H]
+    \ifdefempty{\appxpending}{}{%
+      \edef\appxtmp{\noexpand\addcontentsline{toc}{section}{Appendix \Alph{appxgroup}: \appxpending}}%
+      \appxtmp
+      \gdef\appxpending{}%
+    }%
+    \centering
+    \ifnumequal{\value{appxitem}}{1}%
+      {\captionsetup{justification=centering}%
+       \captionof*{figure}{Appendix \Alph{appxgroup}-\arabic{appxitem}: \appxtitle}\par\vspace{10pt}}%
+      {}%
+    \begin{minipage}[t]{0.49\textwidth}
+      \centering
+      \vspace{6pt}\textbf{#2}\par\vspace{10pt}
+      \includegraphics[width=\linewidth,height=0.40\textheight,keepaspectratio]{#1}
+    \end{minipage}%
+    \hfill
+    \stepcounter{appxitem}%
+    \begin{minipage}[t]{0.49\textwidth}
+      \centering
+      \vspace{6pt}\textbf{#4}\par\vspace{10pt}
+      \includegraphics[width=\linewidth,height=0.40\textheight,keepaspectratio]{#3}
+    \end{minipage}
+  \end{figure}%
+}
 % ----------------------------------------------------
 
 \appxgroup{Letter of Invitation to Respondent's}
@@ -1947,6 +2001,10 @@ Based on the findings and conclusions of the study, the following recommendation
 \appxgroup{Questionnaire for User Acceptance Testing}
 \appxfig{System Usefulness.png}
 \appxfig{System Usefulness2.png}
+
+\appxgroup{Interface and Design}
+\appxpair{health 1.jpg}{Welcome Page}{health 2.jpg}{Dashboard}
+\appxpair{health 3.jpg}{Login}{health 4.jpg}{Doctor Portal}
 
 \nocite{ref70}
 \nocite{ref71}

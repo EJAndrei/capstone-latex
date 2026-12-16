@@ -214,8 +214,9 @@ INPUT .\System_Workflows.jpg
 INPUT .\System_Workflows.jpg
 INPUT .\dfd_level0.png
 INPUT .\dfd_level0.png
-INPUT .\dfd_level1_fixed.png
-INPUT .\dfd_level1_fixed.png
+INPUT .\new update dfd level 1.jpg
+INPUT .\new update dfd level 1.jpg
+INPUT .\new update dfd level 1.jpg
 INPUT .\User-DrivenHealthcare.png
 INPUT .\User-DrivenHealthcare.png
 INPUT .\data schema.png
@@ -277,6 +278,18 @@ INPUT .\System Usefulness.png
 INPUT .\System Usefulness2.png
 INPUT .\System Usefulness2.png
 INPUT .\System Usefulness2.png
+INPUT .\health 1.jpg
+INPUT .\health 1.jpg
+INPUT .\health 1.jpg
+INPUT .\health 2.jpg
+INPUT .\health 2.jpg
+INPUT .\health 2.jpg
+INPUT .\health 3.jpg
+INPUT .\health 3.jpg
+INPUT .\health 3.jpg
+INPUT .\health 4.jpg
+INPUT .\health 4.jpg
+INPUT .\health 4.jpg
 INPUT main.aux
 INPUT main.run.xml
 OUTPUT main.run.xml

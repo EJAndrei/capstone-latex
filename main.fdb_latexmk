@@ -1,17 +1,17 @@
 # Fdb version 4
-["biber main"] 1797342710.09483 "main.bcf" "main.bbl" "main" 1797346090.97124 0
-  "main.bcf" 1797346083 115729 29e7cc9daaf0c824efb57abeeae234e3 "xelatex"
+["biber main"] 0 "main.bcf" "main.bbl" "main" 1797385026.39968 -1
+  "main.bcf" 1797385017 115729 29e7cc9daaf0c824efb57abeeae234e3 "xelatex"
   "references.bib" 1796796623 26234 8c3141f6eed2af3a826bd1925fcec0dc ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["xdvipdfmx"] 1797346084.21383 "main.xdv" "main.pdf" "main" 1797346090.98003 0
-  "main.xdv" 1797346083 1323552 98ba565e54e2373eb2864e07680df498 "xelatex"
+["xdvipdfmx"] 1797385017.91051 "main.xdv" "main.pdf" "main" 1797385026.40827 0
+  "main.xdv" 1797385017 1325920 3a82f7511c703ca69f0204280a2b83eb "xelatex"
   (generated)
   "main.pdf"
   (rewritten before read)
-["xelatex"] 1797346078.64556 "c:/capstone-latex/main.tex" "main.xdv" "main" 1797346090.97157 0
+["xelatex"] 1797385012.6063 "c:/capstone-latex/main.tex" "main.xdv" "main" 1797385026.40002 0
   "1 survey(2).png" 1796796622 36486 994501e4b8057f881ce63ef9b5db6bc3 ""
   "1.jpg" 1796796622 1535487 e73a551a3bebf726f7ed5d0715d443dc ""
   "12.jpg" 1796796622 1633932 b6386ec75d806a5613635183ac8519c5 ""
@@ -123,19 +123,23 @@
   "Theoretical_Paradigm.jpg" 1796796623 42028 59a1db713635eec4481345f35ae4eb39 ""
   "UseCaseDiagram.jpg" 1796796623 66435 e453a8517170c9075675895c91d3c2fc ""
   "User-DrivenHealthcare.png" 1796796623 2197659 79e342e791d2b2cdaa9ce5c26b044f63 ""
-  "c:/capstone-latex/main.tex" 1797346066 141452 4b6373859434d558bebc24e70bbaa8a7 ""
+  "c:/capstone-latex/main.tex" 1797385005 143424 091b89792f9fdcd58d181bbcaf0d6fc1 ""
   "data schema.png" 1796796623 543903 d7edfa15be2d20f2c51c6bba40f541ea ""
   "dfd_level0.png" 1796796623 171497 420ae96c6b369895cc10d9ca74042e5c ""
-  "dfd_level1_fixed.png" 1796796623 261050 ff4a5fbc7a480f22eb695cbe13a1706f ""
   "functionality.png" 1796796623 51825 da81409d5215f5a3bd85a34b0ca58fe9 ""
   "functionality2.png" 1796796623 28030 ac9727b130a1f7c1d3d4f2653fc9c66a ""
-  "main.aux" 1797346083 25684 9621ee793552cbeb3fe73f3bacc1eb8c "xelatex"
-  "main.bbl" 1797342716 120691 7e7e4d5061be63c61ff9172d338e3a51 "biber main"
-  "main.lof" 1797346083 774 b9e91ede3b7271dd4b3274079791341f "xelatex"
-  "main.lot" 1797346083 2378 d4bc1c69fb4358ba16d54e65098eee89 "xelatex"
-  "main.run.xml" 1797346083 2340 0a7a38a0fb9c3fe2eef034f32ea27684 "xelatex"
-  "main.tex" 1797346066 141452 4b6373859434d558bebc24e70bbaa8a7 ""
-  "main.toc" 1797346083 4019 c14260806b00d4363be1ab0ee9893353 "xelatex"
+  "health 1.jpg" 1797349631 48765 5d7b5877589776888e0a217630b5dab7 ""
+  "health 2.jpg" 1797349673 91985 113ed1ac79add50b171a82ce20d7dd7a ""
+  "health 3.jpg" 1797349708 61872 8d3ce824ab2db2b438677a0798bc50fd ""
+  "health 4.jpg" 1797349725 94491 e832b54edb67e13a4d91d76db2343163 ""
+  "main.aux" 1797385017 25790 06b79efac9c7087c4c4c4b7c086e4c3e "xelatex"
+  "main.bbl" 1797383443 120691 7e7e4d5061be63c61ff9172d338e3a51 "biber main"
+  "main.lof" 1797385017 774 b9e91ede3b7271dd4b3274079791341f "xelatex"
+  "main.lot" 1797385017 2378 d4bc1c69fb4358ba16d54e65098eee89 "xelatex"
+  "main.run.xml" 1797385017 2340 0a7a38a0fb9c3fe2eef034f32ea27684 "xelatex"
+  "main.tex" 1797385005 143424 091b89792f9fdcd58d181bbcaf0d6fc1 ""
+  "main.toc" 1797385017 4084 99b32b4830053b90d2f715e409a908db "xelatex"
+  "new update dfd level 1.jpg" 1797384413 717937 045a94c9b0d49cccecba809fc8517c74 ""
   "research.cls" 1797051204 2568 edf2762e9d97bc5b57f797533ebbdcb7 ""
   (generated)
   "main.aux"

@@ -54,3 +54,4 @@
 \contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{74}{}%
 \contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{76}{}%
 \contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{78}{}%
+\contentsline {section}{Appendix G: Interface and Design}{80}{}%
