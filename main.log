@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  17 DEC 2026 11:49
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.2) (preloaded format=xelatex 2026.5.13)  17 DEC 2026 12:03
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -746,14 +746,14 @@ Overfull \hbox (5.6502pt too wide) in paragraph at lines 116--117
 ] [3
 
 ]
-Overfull \hbox (10.03276pt too wide) in paragraph at lines 168--169
+Overfull \hbox (10.03276pt too wide) in paragraph at lines 169--170
 \TU/lmr/bx/n/12 DREI J. VILLAMER \TU/lmr/m/n/12 entitled \TU/lmr/bx/n/12 “E-HEALTH FOR ALL: A USER-CENTERED
  []
 
 [4
 
 ]
-Overfull \hbox (5.45602pt too wide) in paragraph at lines 192--193
+Overfull \hbox (5.45602pt too wide) in paragraph at lines 193--194
 \TU/lmr/m/n/12 submitted by \TU/lmr/bx/n/12 Ian V. Bruzo, Dominnica SL. Narvato, Kristine Carla I. Paraiso,
  []
 
@@ -762,7 +762,7 @@ Overfull \hbox (5.45602pt too wide) in paragraph at lines 192--193
 ] [5
 
 ] (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd) (C:\Users\Jan Iris Bruzo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 265--265
+Underfull \hbox (badness 10000) in paragraph at lines 266--266
 []|\TU/lmr/bx/n/10.95 Host/Accrediting
  []
 
@@ -792,12 +792,12 @@ Chapter 1.
 
 
 ]
-Overfull \hbox (4.85901pt too wide) in paragraph at lines 317--318
+Overfull \hbox (4.85901pt too wide) in paragraph at lines 318--319
 []\TU/lmr/m/n/12 Research shows that telemedicine consultations promote better clinical decision-
  []
 
 [2]
-Overfull \hbox (3.18388pt too wide) in paragraph at lines 332--333
+Overfull \hbox (3.18388pt too wide) in paragraph at lines 333--334
 []\TU/lmr/m/n/12 In the Philippines, EMR adoption shows both progress and challenges. COVID-
  []
 
@@ -812,7 +812,7 @@ Chapter 2.
 [12
 
 ]
-Overfull \hbox (11.99634pt too wide) in paragraph at lines 525--529
+Overfull \hbox (11.99634pt too wide) in paragraph at lines 526--530
 []\TU/lmr/bx/n/12 Preparation Phase. \TU/lmr/m/n/12 The researchers secured formal permissions from barangay
  []
 
@@ -840,19 +840,19 @@ File: E-Health_for_All_System_design_Architecture.jpg Graphic file (type bmp)
  [25] [26] [27]
 Chapter 3.
 
-Overfull \hbox (7.23773pt too wide) in paragraph at lines 917--918
+Overfull \hbox (7.23773pt too wide) in paragraph at lines 918--919
 []\TU/lmr/m/n/12 These demographics align with the Task–Technology Fit (TTF) theory’s premise
  []
 
 
-Overfull \hbox (11.89296pt too wide) in paragraph at lines 971--971
+Overfull \hbox (11.89296pt too wide) in paragraph at lines 972--972
 |[]\TU/lmr/bx/n/17.28 Current Practices of Rural Healthcare Providers| 
  []
 
 [28
 
 ] [29] [30] [31] [32] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42] [43] [44]
-Overfull \hbox (8.9393pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (8.9393pt too wide) in paragraph at lines 1492--1492
 []\TU/lmr/m/n/12 R. S. Domingo, A. B. Santos, and L. M. Reyes. “Offline capabilities in telemedicine
  []
 
@@ -860,32 +860,32 @@ Overfull \hbox (8.9393pt too wide) in paragraph at lines 1491--1491
 
 
 ] [46]
-Overfull \hbox (2.12354pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (2.12354pt too wide) in paragraph at lines 1492--1492
 []\TU/lmr/m/n/12 J. Adler-Milstein and E. Pfeifer. “Pre-pandemic assessment: A decade of progress
  []
 
 [47]
-Overfull \hbox (3.02066pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (3.02066pt too wide) in paragraph at lines 1492--1492
 \TU/lmr/m/it/12 HEALTH \TU/lmr/m/n/12 10 (2024), p. 20552076231224605. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
 [48]
-Overfull \hbox (3.63152pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (3.63152pt too wide) in paragraph at lines 1492--1492
 [][][][][] [] [] [] [] [][] [][][] [] [][] [] [][][][] [] [][][][][][][][][][][][] [][] [][][][][][] [][] [][][][][][][][][][] [][] [][][][][][][][][][][][]$\TU/lmr/m/n/12 .
  []
 
 
-Overfull \hbox (1.92067pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (1.92067pt too wide) in paragraph at lines 1492--1492
 \TU/lmr/m/it/12 Computer Interaction \TU/lmr/m/n/12 7.1 (1995), pp. 57–78. \TU/lmr/m/sc/12 doi\TU/lmr/m/n/12 : $[][] [] [][][][] [] [][][][][][][][][][][][][][][][][]$. 
  []
 
 
-Overfull \hbox (2.85284pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (2.85284pt too wide) in paragraph at lines 1492--1492
 \TU/lmr/m/n/12 MAiBest project”. In: \TU/lmr/m/it/12 Implementation Science Communications \TU/lmr/m/n/12 5.1 (2024), p. 74.
  []
 
 
-Overfull \hbox (1.95953pt too wide) in paragraph at lines 1491--1491
+Overfull \hbox (1.95953pt too wide) in paragraph at lines 1492--1492
 \TU/lmr/m/it/12 gional Development Plan 2023–2028\TU/lmr/m/n/12 . $[][][][][] [] [] [] [][][][] [] [][][] [] [][] [] [][][][][] [][] [][][][][][][][] [][]
  []
 
@@ -907,12 +907,12 @@ Overfull \hbox (1.95953pt too wide) in paragraph at lines 1491--1491
 File: Nica Pic.jpeg Graphic file (type bmp)
 <Nica Pic.jpeg>
 
-Underfull \hbox (badness 10000) in paragraph at lines 1625--1626
+Underfull \hbox (badness 10000) in paragraph at lines 1626--1627
 []\TU/lmr/m/n/12 Dedicated and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1627--1628
+Underfull \hbox (badness 10000) in paragraph at lines 1628--1629
 []\TU/lmr/m/n/12 Collaboration and
  []
 
@@ -930,7 +930,7 @@ File: Ian Pic.jpeg Graphic file (type bmp)
  [53
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 1750--1750
+Underfull \hbox (badness 10000) in paragraph at lines 1751--1751
 []\TU/lmr/bx/n/20 KRISTINE CARLA I.
  []
 
