@@ -34,17 +34,17 @@
 \contentsline {section}{\numberline {3.2}Challenges Encountered in the Current System}{31}{}%
 \contentsline {section}{\numberline {3.3}System Design and Plans for the Prototype}{33}{}%
 \contentsline {section}{\numberline {3.4}Perceived Level of Acceptability of the Prototype}{34}{}%
-\contentsline {section}{\numberline {3.5}Summary of Findings}{40}{}%
-\contentsline {section}{\numberline {3.6}Conclusions}{42}{}%
-\contentsline {section}{\numberline {3.7}Recommendations}{42}{}%
+\contentsline {section}{\numberline {3.5}Summary of Findings}{41}{}%
+\contentsline {section}{\numberline {3.6}Conclusions}{43}{}%
+\contentsline {section}{\numberline {3.7}Recommendations}{43}{}%
 \newpage 
-\contentsline {chapter}{Bibliography}{44}{}%
-\contentsline {chapter}{Curriculum Vitae}{50}{}%
-\contentsline {chapter}{Appendices}{54}{}%
-\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{54}{}%
-\contentsline {section}{Appendix B: Letter of Informed Consent}{56}{}%
-\contentsline {section}{Appendix C: Survey Questionnaire}{58}{}%
-\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{63}{}%
-\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{65}{}%
-\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{67}{}%
-\contentsline {section}{Appendix G: Interface and Design}{69}{}%
+\contentsline {chapter}{Bibliography}{45}{}%
+\contentsline {chapter}{Curriculum Vitae}{51}{}%
+\contentsline {chapter}{Appendices}{55}{}%
+\contentsline {section}{Appendix A: Letter of Invitation to Respondent's}{55}{}%
+\contentsline {section}{Appendix B: Letter of Informed Consent}{57}{}%
+\contentsline {section}{Appendix C: Survey Questionnaire}{59}{}%
+\contentsline {section}{Appendix D: Request Letter to Conduct Observational Study}{64}{}%
+\contentsline {section}{Appendix E: Survey Questionnaire for Functionality Testing}{66}{}%
+\contentsline {section}{Appendix F: Questionnaire for User Acceptance Testing}{68}{}%
+\contentsline {section}{Appendix G: Interface and Design}{70}{}%

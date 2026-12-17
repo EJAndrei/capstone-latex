@@ -29,6 +29,8 @@
 \usepackage{xcolor}
 \usepackage{fontspec}
 \usepackage{tocloft}
+\usepackage{indentfirst}
+\newcommand{\figdesc}[1]{\begin{center}#1\end{center}}
 \setlength{\cftsecindent}{1.5em}
 \setlength{\cftsubsecindent}{1.5em}
 \setlength{\cftsubsubsecindent}{1.5em}
@@ -94,7 +96,11 @@
 
 \clearpage
 % ---------- Approval Sheet ----------
-\newcommand{\sig}[2]{\begin{center}\textbf{#1}\\#2\end{center}\vspace{0.04in}}
+% \sig leaves a little room above each name for the signature
+\newcommand{\sig}[2]{\vspace{0.16in}\begin{center}\textbf{#1}\\#2\end{center}}
+\newcommand{\sigpair}[4]{\vspace{0.16in}\noindent
+  \begin{minipage}[t]{0.5\textwidth}\centering\textbf{#1}\\#2\end{minipage}%
+  \begin{minipage}[t]{0.5\textwidth}\centering\textbf{#3}\\#4\end{minipage}\par}
 \thispagestyle{empty}
 \begingroup
 \small
@@ -102,39 +108,32 @@
 \begin{center}
   \textbf{NAGA COLLEGE FOUNDATION, INC.}\\
   College of Computer Studies\\
-  City of Naga\\[0.12in]
+  City of Naga\\[0.1in]
   \textbf{APPROVAL SHEET}
 \end{center}
-\vfill
+\vspace{0.1in}
 
-\noindent\hspace{0.5in}This capstone project of \textbf{IAN V. BRUZO, DOMINNICA SL. NARVATO, KRISTINE CARLA I. PARAISO, and EJ ANDREI J. VILLAMER} entitled \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE SYSTEM''} prepared and submitted in partial fulfillment of the requirements for the degree of \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM} has been examined and is recommended for acceptance and approval for oral examination.
-\vfill
+\noindent\hspace{0.5in}This capstone project of \textbf{IAN V. BRUZO, DOMINNICA SL. NARVATO, KRISTINE CARLA I. PARAISO, and EJ ANDREI J. VILLAMER} entitled \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE SYSTEM''} prepared and submitted in partial fulfillment of the requirements for the degree of \textbf{\mbox{BACHELOR} OF SCIENCE IN INFORMATION SYSTEM} has been examined and is recommended for acceptance and approval for oral examination.
 
 \sig{FRITZGERALD ENRIC T. IMPERIAL, MIT}{Adviser}
-\vfill
+
+\vspace{0.1in}
 \begin{center}\textbf{THESIS COMMITTEE}\end{center}
-\vfill
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
-\vfill
-\noindent
-\begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
-\begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-\par\vfill\vspace{0.2in}
+\sigpair{JUNICE I. JAPA}{Panel Member}{ANDY DURANTE}{Panel Member}
 \sig{LIELA B. GARDOSE, MBA}{Panel Secretary}
-\vfill
+
+\vspace{0.1in}
 \begin{center}\textbf{PANEL OF EXAMINERS}\end{center}
 \noindent\hspace{0.5in}Approved by the Committee on Oral Examinations on December 3, 2026.
-\vfill
 
 \sig{RONALDO O. BALDEMORO, MIT}{Chairman}
-\vfill
-\noindent
-\begin{minipage}[t]{0.5\textwidth}\centering\textbf{JUNICE I. JAPA}\\Panel Member\end{minipage}%
-\begin{minipage}[t]{0.5\textwidth}\centering\textbf{ANDY DURANTE}\\Panel Member\end{minipage}
-\par\vfill\vspace{0.2in}
-\noindent\hspace{0.5in}Accepted and approved in partial fulfillment of the requirement for the degree \textbf{BACHELOR OF SCIENCE IN INFORMATION SYSTEM}.
-\vfill
+\sigpair{JUNICE I. JAPA}{Panel Member}{ANDY DURANTE}{Panel Member}
 
+\vspace{0.15in}
+\noindent\hspace{0.5in}Accepted and approved in partial fulfillment of the requirement for the degree \textbf{\mbox{BACHELOR'S} OF SCIENCE IN INFORMATION SYSTEM}.
+
+\vspace{0.1in}
 \sig{ANNA LORETTA C. ROMULO, PhD}{Dean}
 \par
 \endgroup
@@ -190,7 +189,7 @@
   \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE SYSTEM''}
 \end{center}
 
-\noindent\hspace{0.5in}submitted by \textbf{Ian V. Bruzo, Dominnica SL. Narvato, Kristine Carla I. Paraiso, and EJ Andrei J. Villamer} in partial fulfillment of the requirements for the degree of \textbf{Bachelor of Science in Information Systems} at the College of Computer Studies, Naga College Foundation, Inc.
+\noindent submitted by \textbf{Ian V. Bruzo, Dominnica SL. Narvato, Kristine Carla I. Paraiso, and EJ Andrei J. Villamer} in partial fulfillment of the requirements for the degree of \textbf{Bachelor of Science in Information Systems} at the College of Computer Studies, Naga College Foundation, Inc.
 
 \medskip
 \noindent\hspace{0.5in}As the Consulting Statistician for this study, I have verified the following components:
@@ -269,7 +268,7 @@ Keywords:                  & E-Health, E-health for All, Healthcare Accessibilit
 
 This study developed E-Health for All, a user-centered telemedicine system for the Barangay Panicuason Rural Health Unit in Naga City, using a developmental-descriptive design. A needs assessment survey involved 93 respondents (13 health facility personnel and 80 residents). The system was built with Dart, Flutter, and Supabase, with a mobile app for residents and a web interface for health workers. It was evaluated by 40 testers (8 health facility personnel and 32 residents) through functionality testing and user acceptance testing using the Post-Study System Usability Questionnaire (PSSUQ). Data were analyzed using frequency, percentage, and weighted mean.
 
-Records management was practiced \textit{Often} (WM = 3.43), while scheduling (WM = 3.22) and appointments (WM = 3.13) were practiced only \textit{Sometimes}. Appointment challenges were the most severe (WM = 3.58, Often), led by the lack of an organized tracking system and double-bookings. Respondents rated all five proposed features \textit{Very Important} (WM = 4.67). The system's overall functionality rating was \textit{Agree} (WM = 3.63), with Reliability and Offline Capability rated lowest (WM = 3.18). The PSSUQ mean was 2.80 (Somewhat Agree), close to the norm of 2.82.
+Findings revealed that the records management was practiced \textit{Often} (WM = 3.43), while scheduling (WM = 3.22) and appointments (WM = 3.13) were practiced only \textit{Sometimes}. Appointment challenges were the most severe (WM = 3.58, Often), led by the lack of an organized tracking system and double-bookings. Respondents rated all five proposed features \textit{Very Important} (WM = 4.67). The system's overall functionality rating was \textit{Agree} (WM = 3.63), with Reliability and Offline Capability rated lowest (WM = 3.18). The PSSUQ mean was 2.80 (Somewhat Agree), close to the norm of 2.82.
 
 E-Health for All is a feasible solution to the Rural Health Unit's records, scheduling, and appointment problems. Residents can book appointments, consult health workers by video call, and view their records, while health workers manage schedules, records, and vital signs, with offline saving and role-based access. Testers found it useful and easy to learn. However, slot blocking, error-free operation, offline synchronization, error messages, and screen layout need improvement before deployment.
 }
@@ -374,7 +373,7 @@ This study is anchored on the following theories: the Task Technology Fit (TTF) 
     ]{Theoretical_Paradigm}
 \end{figure}
 
-Figure~\ref{fig:theoretical} illustrates the theoretical foundations guiding the development of the E-Health for All telemedicine system for improving access in rural communities.
+\figdesc{Figure~\ref{fig:theoretical} illustrates the theoretical foundations guiding the development of the E-Health for All telemedicine system for improving access in rural communities.}
 
 Technology is most effectively utilized when its capabilities align with the tasks users must perform. Thanthrige et al. \cite{ref67} reinforced this principle in a 2025 systematic review, confirming that task-technology alignment remains a critical determinant of healthcare technology adoption. This theory anchors the study by evaluating whether the three core features of E-Health for All digital patient records management, automated health worker scheduling, and online appointment booking fit the actual daily tasks of Panicuason health facility personnel, as a technically sound system that lacks this fit will be underused or abandoned.
 
@@ -396,7 +395,7 @@ The Input-Process-Output (IPO) Framework, added with Feedback loop as the fourth
     ]{ConceptualParadigm1}
 \end{figure}
 
-Figure~\ref{fig:conceptual} presents the enhanced system paradigm is the approach utilized in the conceptualization of this study.
+\figdesc{Figure~\ref{fig:conceptual} presents the enhanced system paradigm is the approach utilized in the conceptualization of this study.}
 
 The input came from various sources to gain a complete understanding of rural healthcare needs and readiness for technology, such as document analysis of health records, observations of healthcare-seeking behaviors and travel times, surveys on evaluating user satisfaction and technology skills, and interviews gathering in-depth information about access challenges and provider readiness for telemedicine services. The processes involved includes, systems analysis and specification for system design, functional testing to ensure adherence to system requirements, usability testing to ensure the system meets the user needs, and acceptability evaluation to validate the system feasibility for deployment. The study's output is a web application with the following features like computer vision, security, authentication, verification, patient check-up history. The continues feedback mechanism will ensure iterative refinement of the system to remain user friendly, operational and align with rural healthcare. 
 
@@ -795,7 +794,7 @@ application.
     \label{fig:use_case_diagram}
     \makebox[\textwidth][c]{\includegraphics[width=1.15\textwidth,height=0.60\textheight,keepaspectratio]{UseCaseDiagram.jpg}}
 \end{figure}
-Figure~\ref{fig:use_case_diagram} illustrates the interactions of the three actors, the patient, doctor, and system administrator, with the E-Health for All system.
+\figdesc{Figure~\ref{fig:use_case_diagram} illustrates the interactions of the three actors, the patient, doctor, and system administrator, with the E-Health for All system.}
 
 \subsubsection{System Workflows}
 
@@ -808,7 +807,7 @@ The system workflows illustrate the sequential processes and decision points for
     \label{fig:workflows}
     \includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{System_Workflows}
 \end{figure}
-Figure~\ref{fig:workflows} illustrates the sequential processes and decision points of the patient, health worker, and admin workflows, from login to booking, record updating, and system management.
+\figdesc{Figure~\ref{fig:workflows} illustrates the sequential processes and decision points of the patient, health worker, and admin workflows, from login to booking, record updating, and system management.}
 
 \textbf{Patient Flow.} The patient workflow begins with login or registration. After authentication, patients select services through a color-coded appointment calendar that shows only open dates and times. They then confirm a booking, whose professional fee stays hidden until the provider accepts the request and then appears only in the in-app chat. Once the booking is accepted, patients receive a pop-up notification to join the video consultation directly, with an in-call chat box showing join and waiting status messages. This streamlined process ensures efficient, transparent, and timely access to healthcare services.
 
@@ -827,7 +826,7 @@ The Context Diagram shows the entire data flow of the E-Health for All Telemedic
     \label{fig:dfd_level0}
     \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.60\textheight,keepaspectratio]{dfd_level0}}
 \end{figure}
-Figure~\ref{fig:dfd_level0} illustrates the context diagram, showing the data exchanged between the system and its four external entities: the patient, doctor, BHW, and admin.
+\figdesc{Figure~\ref{fig:dfd_level0} illustrates the context diagram, showing the data exchanged between the system and its four external entities: the patient, doctor, BHW, and admin.}
 \subsubsection{DFD Level 1}
 
 The DFD Level 1 data flow diagram further breaks down the system into its main functions. For now we're comprising eight major processes that Health Connect features on its web and mobile platforms, which included Registration \& Authentication, Appointment Management, Video Consultation, Medical Record Management, e-Prescription, Vitals Management, Notification Management, and Audit \& Security. The processes outline the movement of information among the various external entities and databases within the Video Consultation process, call sessions are pop-up notified and logged with status tags waiting, joined, and in-call that populate the call history, while the e-Prescription process supports one-at-a-time prescription release together with pharmacist or Pharmacy Assistant input notes.
@@ -837,10 +836,11 @@ The DFD Level 1 data flow diagram further breaks down the system into its main f
     \captionsetup{justification=raggedright,singlelinecheck=false,labelsep=newline,labelfont=bf,textfont=it}
     \caption{Data Flow Diagram Level 1}
     \label{fig:dfd_level1}
-    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.66\textheight,keepaspectratio]{new update dfd level 1.jpg}}
+    \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{new update dfd level 1.jpg}}
 \end{figure}
-Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.
+\figdesc{Figure~\ref{fig:dfd_level1} illustrates the eight major processes of the system and how data moves among the external entities, the processes, and the nine data stores.}
 
+The processes outline the movement of information among the various external entities and databases within the Video Consultation process, call sessions are pop-up notified and logged with status tags waiting, joined, and in-call that populate the call history, while the e-Prescription process supports one-at-a-time prescription release together with pharmacist or Pharmacy Assistant input notes.
 % \section{Software Development Process}
 
 \subsubsection{Entity Relationship Diagram}
@@ -853,7 +853,7 @@ The ERD visualizes each entity within the database design of the system, which i
     \label{fig:erd}
     \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{User-DrivenHealthcare}}
 \end{figure}
-Figure~\ref{fig:erd} illustrates the nine database entities and the primary and foreign keys that link them.
+\figdesc{Figure~\ref{fig:erd} illustrates the nine database entities and the primary and foreign keys that link them.}
 
 
 \subsubsection{Data Schema}
@@ -865,7 +865,7 @@ The Data Schema presents the complete database structure of the E-Health for All
     \label{fig:dataschema}
     \makebox[\textwidth][c]{\includegraphics[width=\textwidth,height=0.65\textheight,keepaspectratio]{new data schema.jpeg}}
 \end{figure}
-Figure~\ref{fig:dataschema} presents the database tables with their fields, data types, and constraints, which expand the ERD into its technical structure.
+\figdesc{Figure~\ref{fig:dataschema} presents the database tables with their fields, data types, and constraints, which expand the ERD into its technical structure.}
 
 \section*{System Architecture}	
 
@@ -1345,6 +1345,7 @@ Overall, these findings suggest that confidence in technical security mechanisms
 
 \indent Software Evaluation instrument was used to the testers to assess the user's acceptance of the prototype in terms of System Usefulness, Information Quality, and Interface Quality.
 
+Table~\ref{tab:uat_usefulness} presents the mean ratings for System Usefulness. The category mean of 2.68 falls under Agree and is lower (better) than the PSSUQ reference norm of 2.80 for SYSUSE. System Usefulness was the most favorably rated of the three categories. Testers rated ease of learning most favorably at 2.00, followed by simplicity of use and overall satisfaction with ease of use, each at 2.25, and the belief that they could become productive quickly at 2.63, all rated Agree. Quick task completion was rated Somewhat Agree at 3.08, and comfort of use had the least favorable mean at 3.90 (Neutral), with 13 of 40 testers (32.5\%) rating it 5 or 6. These results suggest that testers found the system easy to learn and use, but some did not feel fully comfortable using it, which points to a need for a short guided tutorial and a simpler flow for everyday tasks.
 \begin{table}[H]
 \centering
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
@@ -1366,10 +1367,7 @@ I believe I could become productive quickly using this system. & 2.63 & Agree \\
 \caption{Respondents' Ratings on System Usefulness}
 \label{tab:uat_usefulness}
 \end{table}
-
-\vspace{-1.5\baselineskip}
-
-
+Table~\ref{tab:uat_infoquality} presents the mean ratings for Information Quality. The category mean of 3.02 falls under Somewhat Agree and is equal to the PSSUQ reference norm of 3.02 for INFOQUAL. This was the least favorably rated category. Easy recovery from mistakes received the strongest rating at 2.25 (Agree), with 27 of 40 testers (67.5\%) rating it 1 or 2, followed by the clarity of the information provided with the system (2.55) and the usefulness of the information in completing tasks (2.70), both rated Agree. Ease of finding needed information (3.15) was rated Somewhat Agree. The clarity of error messages in telling users how to fix problems (3.58) and the clarity of screen organization (3.88) were rated Neutral, and 12 and 13 of 40 testers (30.0\% and 32.5\%), respectively, rated them 5 or higher. This points to the error messages and screen layout as areas for refinement. Overall, testers found the system's information fairly clear and helpful, but the wording of error messages and the organization of screens need improvement.
 \begin{table}[H]
 \centering
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
@@ -1392,9 +1390,7 @@ The organization of information on the screens was clear. & 3.88 & Neutral \\
 \label{tab:uat_infoquality}
 \end{table}
 
-\vspace{-1.5\baselineskip}
-
-
+Table~\ref{tab:uat_interface} presents the mean ratings for Interface Quality. The category mean of 2.87 falls under Somewhat Agree and is higher (less favorable) than the PSSUQ reference norm of 2.49 for INTERQUAL. Testers found the interface pleasant (2.52, Agree), but liking the interface (3.25) and having the functions and capabilities they expect (2.85) were rated Somewhat Agree. Only 9 of 40 testers (22.5\%) rated liking the interface 1 or 2, which makes it the weakest item in this category. Overall satisfaction with the system, which is part of the Overall score and is not counted in the Interface Quality mean, was rated Agree at 1.98, with 29 of 40 testers (72.5\%) rating it 1 or 2. This indicates that although testers were satisfied with the system overall, the interface design and available features did not fully meet their expectations and should be refined.
 \begin{table}[H]
 \centering
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
@@ -1415,9 +1411,7 @@ Overall, I am satisfied with this system. & 1.98 & Agree \\
 \label{tab:uat_interface}
 \end{table}
 
-\vspace{-1.5\baselineskip}
-
-
+Table~\ref{tab:uat_overall} presents the overall summary of the UAT results. The overall mean for usability was 2.80, interpreted as Somewhat Agree, which is about the same as the PSSUQ overall norm of 2.82 (lower, or better, by only 0.02). System Usefulness was the most favorably rated category (2.68, Agree), followed by Interface Quality (2.87) and Information Quality (3.02), both Somewhat Agree. Compared with the PSSUQ norms, System Usefulness was better than the norm (2.80), Information Quality was equal to the norm (3.02), and Interface Quality was less favorable than the norm (2.49). Overall satisfaction with the system received a mean of 1.98 (Agree), with 29 of 40 testers (72.5\%) rating it 1 or 2. These results indicate a moderately favorable perception of the system's usability, with the interface and the information provided as the areas with the most room for improvement.
 \begin{table}[H]
 \centering
 \begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xcc@{}}
@@ -1445,8 +1439,6 @@ Interface Quality & 2.87 & Somewhat Agree \\
 \section{Summary of Findings}
 
 The Rural Health Unit's current practices work better for staff than for patients. Patient records management was practiced Often (WM = 3.43), with records documented immediately after each consultation (WM = 3.86) and retrieved quickly and accurately (WM = 3.69). Patients' ability to view or receive a copy of their own records was rated lowest (WM = 2.92). Doctor and health worker scheduling was practiced only Sometimes (WM = 3.22). Schedules were managed to minimize conflicts (WM = 3.42), but availability was not consistently recorded (WM = 3.08) or planned and communicated in advance (WM = 3.11). Appointment systems were also practiced Sometimes (WM = 3.13). Appointments arranged in an orderly and systematic manner was rated highest (WM = 3.37), while convenient booking and confirmation was rated lowest (WM = 2.98).
-
-\subsection*{Challenges Encountered in the Current System}
 
 Challenges were experienced in all three areas. Patient records management challenges averaged Sometimes (WM = 3.29), and scheduling challenges averaged Sometimes (WM = 3.26). In scheduling, the lack of a clear or updated availability record (WM = 3.62) and health workers being assigned to multiple duties at the same time (WM = 3.72) were rated Often. Appointment system challenges were the most severe, averaging Often (WM = 3.58). They were led by the absence of an organized system for tracking or confirming appointments (WM = 3.73) and by double-bookings or missed appointments (WM = 3.69).
 
